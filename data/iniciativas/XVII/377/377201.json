@@ -432,7 +432,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a59305a574d324e3256684c5449774d6d49744e4467794e7930344e4463314c574d314d54426a4e54566a596d4d34596935775a47593d&fich=64ec67ea-202b-4827-8475-c510c55cbc8b.pdf&Inline=true",
+     "anexoNome": "Parecer"
+    }
+   ],
    "CodigoFase": "173",
    "Comissao": null,
    "DataFase": "2026-10-14",
@@ -572,7 +577,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c3255794f546b354d575a6c4c544a6c4e5751744e444535597930345a6d49314c54646a4f5449344f4745334d4759314e4335775a47593d&fich=e29991fe-2e5d-419c-8fb5-7c9288a70f54.pdf&Inline=true",
+     "anexoNome": "Requerimento JPP"
+    }
+   ],
    "CodigoFase": "237",
    "Comissao": null,
    "DataFase": "2026-10-21",

@@ -3,6 +3,17 @@
   {
    "ActP": [
     {
+     "ActAs": "De Saudação pelo centenário da criação do Distrito de Setúbal",
+     "ActDtdeb": null,
+     "ActDtent": "30-11-2026",
+     "ActId": "248931",
+     "ActNr": "836",
+     "ActSelLg": "XVII",
+     "ActSelNr": "2",
+     "ActTp": "VOT",
+     "ActTpdesc": "Voto"
+    },
+    {
      "ActAs": "De solidariedade com o povo venezuelano e a comunidade portuguesa e lusodescendente, na sequência dos sismos que devastaram o país",
      "ActDtdeb": null,
      "ActDtent": "25-06-2026",
@@ -3210,6 +3221,24 @@
    ],
    "Audiencias": [
     {
+     "AccDtaud": "2026-12-02",
+     "ActAs": "Audiência com a Direção da Comissão de Concorrência da ICC Portugal sobre a aplicação e impacto no tecido empresarial português das regras nacionais e da União Europeia respeitantes à defesa e promoção da concorrência",
+     "ActDtdes1": null,
+     "ActDtdes2": null,
+     "ActDtent": null,
+     "ActId": "127845",
+     "ActLg": "XVII",
+     "ActLoc": null,
+     "ActNr": "25-CECT-XVII",
+     "ActSl": null,
+     "ActTp": "AUD",
+     "ActTpdesc": "Audiência",
+     "CmsAb": "CECT",
+     "CmsNo": "Comissão de Economia e Coesão Territorial ",
+     "NomeEntidadeExterna": "Comissão de Concorrência da ICC Portugal",
+     "TevTp": null
+    },
+    {
      "AccDtaud": "2026-10-29",
      "ActAs": "Audiência da Angelini Pharma Portugal, Unipessoal, Lda., no âmbito da apreciação, na especialidade da Proposta de Lei n.º 110/XVII/2.ª (GOV) – Orçamento do Estado para 2027.",
      "ActDtdes1": null,
@@ -3593,6 +3622,15 @@
      "IniTi": "Promove medidas de prestação de contas em matéria fiscal e orçamental",
      "IniTp": "J",
      "IniTpdesc": "Projeto de Lei"
+    },
+    {
+     "IniId": "377443",
+     "IniNr": "1365",
+     "IniSelLg": "XVII",
+     "IniSelNr": "2",
+     "IniTi": "Profissionalização dos membros dos Conselhos de Administração dos Hospitais EPE ou Unidades Locais de Saúde (ULS)",
+     "IniTp": "R",
+     "IniTpdesc": "Projeto de Resolução"
     },
     {
      "IniId": "377338",
@@ -4122,13 +4160,25 @@
      "IntId": "505982",
      "IntSu": "Recomenda ao Governo que implemente um programa alargado de rastreamento precoce de doenças oncológicas; Recomenda ao Governo medidas urgentes e estruturais com o objetivo de melhorar as condições de vida das pessoas com Esclerose Lateral Amiotrófica.",
      "IntTe": null,
-     "PubDar": "103-103",
+     "PubDar": "103-104",
      "PubDtreu": "2026-10-09",
      "PubLg": "XVII",
      "PubNr": "10",
      "PubSl": "2",
      "PubTp": "D",
      "TinDs": "Declaração de voto"
+    },
+    {
+     "IntId": "506078",
+     "IntSu": "Decreto-Lei n.º 143/2026, de 16 de julho, que aprova a orgânica do INEM – Autoridade Nacional de Emergência Médica I.P.",
+     "IntTe": "À Ministra da Saúde Ana Paula Martins",
+     "PubDar": "41-42",
+     "PubDtreu": "2026-09-30",
+     "PubLg": "XVII",
+     "PubNr": "7",
+     "PubSl": "2",
+     "PubTp": "D",
+     "TinDs": "Pedido de esclarecimento"
     },
     {
      "IntId": "506031",
@@ -4751,6 +4801,26 @@
      "ReqPerTp": "REQ",
      "ReqSl": "1",
      "ReqTp": "EI"
+    },
+    {
+     "ReqAs": "Recusa de visto do Tribunal de Contas ao contrato de exploração da Unidade de Radioncologia de Évora e interrupção dos tratamentos de radioterapia no Alentejo",
+     "ReqDt": "2026-11-27 00:00:00.0",
+     "ReqId": "232101",
+     "ReqLg": "XVII",
+     "ReqNr": "453",
+     "ReqPerTp": "PER",
+     "ReqSl": "2",
+     "ReqTp": null
+    },
+    {
+     "ReqAs": "Afastamento de coordenadoras das áreas de diagnóstico e terapêutica na ULS do Algarve por um conselho de administração demissionário",
+     "ReqDt": "2026-11-27 00:00:00.0",
+     "ReqId": "232100",
+     "ReqLg": "XVII",
+     "ReqNr": "452",
+     "ReqPerTp": "PER",
+     "ReqSl": "2",
+     "ReqTp": null
     },
     {
      "ReqAs": "Esclarecimentos sobre a candidatura da Europe Startup Nations Alliance (ESNA) ao estatuto de consórcio europeu e garantias de manutenção da sua sede em Portugal",
@@ -6660,7 +6730,7 @@
   "DepCargo": null,
   "DepGP": [
    {
-    "GpDtFim": "2026-11-27",
+    "GpDtFim": "2026-12-03",
     "GpDtInicio": "2025-06-03",
     "GpId": 7263.0,
     "GpSigla": "PS"

@@ -116,7 +116,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a56685a6a63354f44566a4c544d7a4e6d45744e444a684e4331684d3245344c5759794e546b784d57557859324e6d5979356b62324e34&fich=5af7985c-336a-42a4-a3a8-f25911e1ccfc.docx&Inline=true",
+     "anexoNome": "Nota de Admissibilidade"
+    }
+   ],
    "CodigoFase": "20",
    "Comissao": null,
    "DataFase": "2026-10-21",
@@ -196,6 +201,59 @@
    "Links": null,
    "ObsFase": null,
    "OevId": "1754291",
+   "OevTextId": null,
+   "PcpublicasConjuntas": null,
+   "PeticoesConjuntas": null,
+   "PublicacaoFase": null,
+   "RecursoDeputados": null,
+   "RecursoGP": null,
+   "TextosAprovados": null,
+   "Votacao": null
+  },
+  {
+   "ActId": "82815",
+   "ActividadesConjuntas": null,
+   "AnexosFase": null,
+   "CodigoFase": "190",
+   "Comissao": null,
+   "DataFase": "2026-12-03",
+   "EvtId": "10",
+   "Fase": "Discussão generalidade",
+   "IniciativasConjuntas": [
+    {
+     "autor": "CH",
+     "dataEntrada": null,
+     "descTipo": "Projeto de Lei",
+     "id": "377423",
+     "leg": "XVII",
+     "nr": "833",
+     "publicacao": null,
+     "sel": "2",
+     "tipo": "J",
+     "titulo": "Altera o Decreto-Lei n.º 199/2026, de 7 de outubro, promovendo uma maior transparência no preço dos combustíveis\n\n"
+    },
+    {
+     "autor": "PAN",
+     "dataEntrada": null,
+     "descTipo": "Projeto de Lei",
+     "id": "377435",
+     "leg": "XVII",
+     "nr": "840",
+     "publicacao": null,
+     "sel": "2",
+     "tipo": "J",
+     "titulo": "Prevê o direito dos consumidores à informação climática nos postos de abastecimento de combustíveis, procedendo à primeira alteração ao Decreto-Lei n.º 199/2026, de 7 de outubro"
+    }
+   ],
+   "Intervencoesdebates": [
+    {
+     "dataReuniaoPlenaria": "2026-12-03",
+     "oradores": null
+    }
+   ],
+   "Links": null,
+   "ObsFase": null,
+   "OevId": "1754700",
    "OevTextId": null,
    "PcpublicasConjuntas": null,
    "PeticoesConjuntas": null,

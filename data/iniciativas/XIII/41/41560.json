@@ -774,7 +774,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a6733595756684e32497a4c574e684e7a4d744e4749324d7931684e5759794c544e684e546b314e7a4934595755324f4335775a47593d&fich=87aea7b3-ca73-4b63-a5f2-3a595728ae68.pdf&Inline=true",
+     "anexoNome": "Texto único apresentado pelo PSD, CDS-PP e PCP em substituição do texto inicial relativo aos PJL n.ºs 570-572-573/XIII"
+    }
+   ],
    "CodigoFase": "250",
    "Comissao": null,
    "DataFase": "2017-07-19",
@@ -852,7 +857,44 @@
      "DatafimApreciacaoPublica": null,
      "DatainicioApreciacaoPublica": null,
      "DistribuicaoSubcomissao": null,
-     "Documentos": null,
+     "Documentos": [
+      {
+       "DataDocumento": "2017-10-12",
+       "TipoDocumento": "Quadro comparativo",
+       "TituloDocumento": "Guião de Votação na Especialidade",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e50545338335130464e4c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a5957387659574e6b596a6b79596d4d744e32466b4e4330304e4451314c5467354d574974593259304d4464694e474a6d4e4745324c6e426b5a673d3d&fich=acdb92bc-7ad4-4445-891b-cf407b4bf4a6.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2017-10-12",
+       "TipoDocumento": "Proposta de alteração",
+       "TituloDocumento": "Proposta de Alteração do PCP",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e50545338335130464e4c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764e7a457959574d34596a41744e7a5933597930305a6d55324c54686d4d6a55744e3255794d475269595468694d6d5a6d4c6c424552673d3d&fich=712ac8b0-767c-4fe6-8f25-7e20dba8b2ff.PDF&Inline=true"
+      },
+      {
+       "DataDocumento": "2017-10-12",
+       "TipoDocumento": "Proposta de alteração",
+       "TituloDocumento": "Proposta de Alteração do PS",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e50545338335130464e4c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764f544179595456695a6a59745a6d4a6a4e6930305a474e6d4c574532596a63744f54426c4d7a466b4f5468684e44466c4c6c424552673d3d&fich=902a5bf6-fbc6-4dcf-a6b7-90e31d98a41e.PDF&Inline=true"
+      },
+      {
+       "DataDocumento": "2017-10-12",
+       "TipoDocumento": "Proposta de alteração",
+       "TituloDocumento": "Proposta de Alteração do PS - 2º envio",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e50545338335130464e4c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764f475a6a4f446b354e3259744e7a63324f4330304e4459304c5746684f5455744e4751324d5455324d5745304d6a55354c6c424552673d3d&fich=8fc8997f-7768-4464-aa95-4d61561a4259.PDF&Inline=true"
+      },
+      {
+       "DataDocumento": "2017-10-12",
+       "TipoDocumento": "Relatório",
+       "TituloDocumento": "Relatório da Votação na Especialidade",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e50545338335130464e4c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738765a474d774e544a6c59574d744f444e6a5a693030595451314c574668595759744f5446684e4756695a6a493459324d344c6c424552673d3d&fich=dc052eac-83cf-4a45-aaaf-91a4ebf28cc8.PDF&Inline=true"
+      },
+      {
+       "DataDocumento": "2017-10-12",
+       "TipoDocumento": "Texto final",
+       "TituloDocumento": "Texto Final",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e50545338335130464e4c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764d5449794d7a426c596a67745a44646859533030593259304c5745794e7a49744e57526c4e544931596a466c4e7a67794c6c424552673d3d&fich=12230eb8-d7aa-4cf4-a272-5de525b1e782.PDF&Inline=true"
+      }
+     ],
      "GpAgendamentoPlenario": null,
      "IdComissao": "4530",
      "Legislatura": null,

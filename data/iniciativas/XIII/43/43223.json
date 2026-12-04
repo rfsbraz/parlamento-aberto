@@ -705,7 +705,14 @@
      "DatafimApreciacaoPublica": null,
      "DatainicioApreciacaoPublica": null,
      "DistribuicaoSubcomissao": null,
-     "Documentos": null,
+     "Documentos": [
+      {
+       "DataDocumento": "2019-06-28",
+       "TipoDocumento": "Redacção final",
+       "TituloDocumento": "Redação Final",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453394452564a5552555a514c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764e545131596d59334e7a55744e6a686a5a5330304e6a67354c54686c4d544d744e6a63774e6a67344f5459324d7a41304c6e426b5a673d3d&fich=545bf775-68ce-4689-8e13-670688966304.pdf&Inline=true"
+      }
+     ],
      "GpAgendamentoPlenario": null,
      "IdComissao": "5024",
      "Legislatura": null,
@@ -813,7 +820,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c3249334f474a69597a59774c575a6a5a5445744e4759784d4330354e7a466b4c5459774f574d344f474579595463324e7935775a47593d&fich=b78bbc60-fce1-4f10-971d-609c88a2a767.pdf&Inline=true",
+     "anexoNome": "Veto"
+    }
+   ],
    "CodigoFase": "409",
    "Comissao": null,
    "DataFase": "2019-07-15",
@@ -1275,7 +1287,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c3259314e445931595441304c5751784f5451744e4452684e4330354e7a67334c5445354f5441774e6a67784f4455774d6935775a47593d&fich=f5465a04-d194-44a4-9787-199006818502.pdf&Inline=true",
+     "anexoNome": "Proposta de alteração apresentada pelo PS e CDS-PP ao Decreto 311/XIII"
+    }
+   ],
    "CodigoFase": "441",
    "Comissao": null,
    "DataFase": "2019-07-19",

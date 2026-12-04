@@ -1,5 +1,5 @@
 {
- "DataFimleg": "2026-09-15",
+ "DataFimleg": "2026-09-14",
  "DataInicioleg": "2025-06-03",
  "IniAnexos": null,
  "IniAutorDeputados": [
@@ -1627,7 +1627,7 @@
        },
        "publicacao": [
         {
-         "URLDiario": "https://debates.parlamento.pt/catalogo/r3/dar/01/17/02/006/2026-09-26/33?pgs=33&org=PLC",
+         "URLDiario": "https://debates.parlamento.pt/catalogo/r3/dar/01/17/02/006/2026-09-26/33?pgs=33-34&org=PLC",
          "debateDtReu": null,
          "idAct": null,
          "idDeb": null,
@@ -1635,7 +1635,7 @@
          "idPag": null,
          "obs": null,
          "pag": [
-          "33-33"
+          "33-34"
          ],
          "pagFinalDiarioSupl": null,
          "pubLeg": "XVII",
@@ -1721,7 +1721,11 @@
        "faseSessao": "P",
        "horaInicio": "10:02",
        "horaTermo": "13:09",
-       "linkVideo": null,
+       "linkVideo": [
+        {
+         "link": "https://av.parlamento.pt/videos/Plenary/17/2/6/45"
+        }
+       ],
        "membrosGoverno": {
         "cargo": null,
         "governo": null,
@@ -2431,7 +2435,7 @@
  ],
  "IniId": "356954",
  "IniLeg": "XVII",
- "IniLinkTexto": "",
+ "IniLinkTexto": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a52684e544d334e7a6c694c546c6b5a5455744e44466d4f4331684e6d59324c5449774e446c6b596d4d794e6d51775a53356b62324e34&fich=4a53779b-9de5-41f8-a6f6-2049dbc26d0e.docx&Inline=true",
  "IniNr": "1086",
  "IniObs": null,
  "IniSel": "1",

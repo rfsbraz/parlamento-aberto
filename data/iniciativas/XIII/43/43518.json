@@ -1,7 +1,12 @@
 {
  "DataFimleg": "2019-10-24",
  "DataInicioleg": "2018-09-15",
- "IniAnexos": null,
+ "IniAnexos": [
+  {
+   "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c324e694f5452694d4449324c5464694f5459744e44426d5a5330344e4459314c5456684e6a4668595441314f4745315a6935775a47593d&fich=cb94b026-7b96-40fe-8465-5a61aa058a5f.pdf&Inline=true",
+   "anexoNome": "A.I.G."
+  }
+ ],
  "IniAutorDeputados": [
   {
    "GP": "PCP",
@@ -219,7 +224,26 @@
      "DatafimApreciacaoPublica": null,
      "DatainicioApreciacaoPublica": null,
      "DistribuicaoSubcomissao": null,
-     "Documentos": null,
+     "Documentos": [
+      {
+       "DataDocumento": "2019-07-24",
+       "TipoDocumento": "Pareceres AP",
+       "TituloDocumento": "Parecer - Conselho Superior da Magistratura",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453387851304644524578484c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738765a5449344d5446684e4759744e6a646a4d5330305a5441344c5745354f474d744d574d33596a686b4d545a6a4d5746684c6e426b5a673d3d&fich=e2811a4f-67c1-4e08-a98c-1c7b8d16c1aa.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2019-05-03",
+       "TipoDocumento": "Pareceres AP",
+       "TituloDocumento": "Parecer - Procuradoria-Geral da República (CSMP)",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453387851304644524578484c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764e5441345a6d566c4e7a5974595759334d6930305a6a51774c57493259546b745a6a4d334f574d334e3251304d474d334c6e426b5a673d3d&fich=508fee76-af72-4f40-b6a9-f379c77d40c7.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2019-04-10",
+       "TipoDocumento": "Parecer",
+       "TituloDocumento": "Parecer e Nota Técnica CACDLG",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453387851304644524578484c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738765a5441315954637a596a4d744f5441324d6930304e544a6c4c57466a4d4749745a6d4a6d4e4749784f474d34595749354c6e426b5a673d3d&fich=e05a73b3-9062-452e-ac0b-fbf4b18c8ab9.pdf&Inline=true"
+      }
+     ],
      "GpAgendamentoPlenario": null,
      "IdComissao": "4524",
      "Legislatura": null,
@@ -5266,7 +5290,7 @@
  ],
  "IniId": "43518",
  "IniLeg": "XIII",
- "IniLinkTexto": "",
+ "IniLinkTexto": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a4d784d6a55784f44566a4c545533596a55744e4459774d4331694f444a694c575a684f5755785a54673459324e6c4e79356b62324d3d&fich=3125185c-57b5-4600-b82b-fa9e1e88cce7.doc&Inline=true",
  "IniNr": "1152",
  "IniObs": null,
  "IniSel": "4",

@@ -1,7 +1,11 @@
 {
- "DataFimleg": "2026-09-15",
+ "DataFimleg": "2026-09-14",
  "DataInicioleg": "2025-06-03",
  "IniAnexos": [
+  {
+   "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a686c4d6a55325a54426c4c5441785a5759744e4459784d6930354f474d334c546b775a444e6d4e4445774d6d4a6b4e69356b62324e34&fich=8e256e0e-01ef-4612-98c7-90d3f4102bd6.docx&Inline=true",
+   "anexoNome": "Texto da iniciativa - Versão 1 de 2025-07-24"
+  },
   {
    "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a6c6d4e57453359546b324c575178597a55744e4759785a5331685a446c694c575a694d7a526c596a67784d544d305a5335775a47593d&fich=9f5a7a96-d1c5-4f1e-ad9b-fb34eb81134e.pdf&Inline=true",
    "anexoNome": "A.I.G."
@@ -256,6 +260,12 @@
        "TipoDocumento": "Nota técnica",
        "TituloDocumento": "Nota Técnica",
        "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c304e50545338784d454e5555314e4a4c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764f444d7a4f575268597a6b744d445a6d597930304d32497a4c546c69596a55744e32497759324532596a41335a6a497a4c6e426b5a673d3d&fich=8339dac9-06fc-43b3-9bb5-7b0ca6b07f23.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2026-12-02",
+       "TipoDocumento": "Relatório",
+       "TituloDocumento": "Relatório",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c304e50545338784d454e5555314e4a4c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764d7a677859574a6b5a6d4d744d5751784d4330304e7a6c6c4c546c6c593255744d574d3159324d774e6a4d794e544d334c6e426b5a673d3d&fich=381abdfc-1d10-479e-9ece-1c5cc0632537.pdf&Inline=true"
       }
      ],
      "GpAgendamentoPlenario": null,
@@ -284,7 +294,20 @@
      "Remessas": null,
      "Sessao": null,
      "Sigla": null,
-     "Votacao": null
+     "Votacao": [
+      {
+       "ausencias": null,
+       "data": "2026-12-02",
+       "descricao": "Ausentes: GP IL, GP PCP e DURP BE",
+       "detalhe": null,
+       "id": "193323",
+       "publicacao": null,
+       "resultado": "Aprovado",
+       "reuniao": "78",
+       "tipoReuniao": null,
+       "unanime": "unanime"
+      }
+     ]
     }
    ],
    "DataFase": "2025-07-25",
@@ -480,18 +503,107 @@
    "RecursoGP": null,
    "TextosAprovados": null,
    "Votacao": null
+  },
+  {
+   "ActId": "82821",
+   "ActividadesConjuntas": null,
+   "AnexosFase": null,
+   "CodigoFase": "190",
+   "Comissao": null,
+   "DataFase": "2026-12-03",
+   "EvtId": "10",
+   "Fase": "Discussão generalidade",
+   "IniciativasConjuntas": [
+    {
+     "autor": "PCP",
+     "dataEntrada": null,
+     "descTipo": "Projeto de Lei",
+     "id": "377407",
+     "leg": "XVII",
+     "nr": "827",
+     "publicacao": null,
+     "sel": "2",
+     "tipo": "J",
+     "titulo": "Reforça os direitos dos trabalhadores em matéria de prevenção e proteção da segurança e saúde no trabalho nas situações de execução de tarefas em condições meteorológicas extremas"
+    },
+    {
+     "autor": "CH",
+     "dataEntrada": null,
+     "descTipo": "Projeto de Lei",
+     "id": "377428",
+     "leg": "XVII",
+     "nr": "837",
+     "publicacao": null,
+     "sel": "2",
+     "tipo": "J",
+     "titulo": "Prioriza a segurança dos trabalhadores em situações de risco meteorológico grave ou de calamidade"
+    },
+    {
+     "autor": "L",
+     "dataEntrada": null,
+     "descTipo": "Projeto de Lei",
+     "id": "315253",
+     "leg": "XVII",
+     "nr": "85",
+     "publicacao": null,
+     "sel": "1",
+     "tipo": "J",
+     "titulo": "Proteção dos trabalhadores: dispensa do trabalho quem executa atividades ao ar livre em condições meteorológicas extremas"
+    },
+    {
+     "autor": "L",
+     "dataEntrada": null,
+     "descTipo": "Projeto de Lei",
+     "id": "356179",
+     "leg": "XVII",
+     "nr": "437",
+     "publicacao": null,
+     "sel": "1",
+     "tipo": "J",
+     "titulo": "Cria a falta justificada e garante a proteção social de trabalhadores cujo posto de trabalho esteja abrangido por declaração de calamidade"
+    },
+    {
+     "autor": "PAN",
+     "dataEntrada": null,
+     "descTipo": "Projeto de Lei",
+     "id": "377176",
+     "leg": "XVII",
+     "nr": "736",
+     "publicacao": null,
+     "sel": "1",
+     "tipo": "J",
+     "titulo": "Estabelece medidas de prevenção da exposição dos trabalhadores ao calor e permite o ajuste temporário do período de laboração em situação de aviso meteorológico"
+    }
+   ],
+   "Intervencoesdebates": [
+    {
+     "dataReuniaoPlenaria": "2026-12-03",
+     "oradores": null
+    }
+   ],
+   "Links": null,
+   "ObsFase": null,
+   "OevId": "1754706",
+   "OevTextId": null,
+   "PcpublicasConjuntas": null,
+   "PeticoesConjuntas": null,
+   "PublicacaoFase": null,
+   "RecursoDeputados": null,
+   "RecursoGP": null,
+   "TextosAprovados": null,
+   "Votacao": null
   }
  ],
  "IniId": "315407",
  "IniLeg": "XVII",
- "IniLinkTexto": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a4a6b595445784d5755314c5752684f444d744e444e684e5331694d546c6c4c544534597a6b344d54597a5a4445354e79356b62324e34&fich=2da111e5-da83-43a5-b19e-18c98163d197.docx&Inline=true",
+ "IniLinkTexto": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c324a6a4e444e695a6d526b4c5755324f5751744e44566c4d5330344e6a466c4c574535597a55304d7a566a4d6a41324e79356b62324e34&fich=bc43bfdd-e69d-45e1-861e-a9c5435c2067.docx&Inline=true",
  "IniNr": "141",
  "IniObs": null,
  "IniSel": "1",
- "IniTextoSubst": "NAO",
- "IniTextoSubstCampo": null,
+ "IniTextoSubst": "SIM",
+ "IniTextoSubstCampo": "Substituição do título e do texto a pedido do autor em 2026-11-30.",
  "IniTipo": "J",
- "IniTitulo": "Estabelece medidas de proteção dos trabalhadores expostos a temperaturas extremas",
+ "IniTitulo": "Estabelece medidas de proteção dos trabalhadores expostos a condições meteorológicas extremas",
  "IniciativasEuropeias": null,
  "IniciativasOrigem": null,
  "IniciativasOriginadas": null,

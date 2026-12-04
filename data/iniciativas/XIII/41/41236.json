@@ -80,7 +80,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c32466c4f5755354d6d557a4c54413259574d744e4759774d6930354f4451334c5746694d325a684e5463344e3249304e7935775a47593d&fich=ae9e92e3-06ac-4f02-9847-ab3fa5787b47.pdf&Inline=true",
+     "anexoNome": "Nota de admissibilidade"
+    }
+   ],
    "CodigoFase": "10",
    "Comissao": null,
    "DataFase": "2017-03-31",
@@ -1086,7 +1091,7 @@
        "DataDocumento": "2019-06-06",
        "TipoDocumento": "Link",
        "TituloDocumento": "Áudio da discussão e votação",
-       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063446f764c334e79646e5a705a4756764d79397a6158526c4c31684a53556c4d525563764e464e4d4c304e50545338784d6c394451304e4b5243394451304e4b5246394856463953536b464b4c304e44513070455830645558314a4b515570664d6a41784f54417a4d5449756258417a&fich=CCCJD_GT_RJAJ_20190312.mp3&Inline=true"
+       "URL": "http://media.parlamento.pt/site/XIIILEG/4SL/COM/12_CCCJD/CCCJD_GT_RJAJ/CCCJD_GT_RJAJ_20190312.mp3"
       },
       {
        "DataDocumento": "2019-02-01",
@@ -1489,7 +1494,7 @@
  ],
  "IniId": "41236",
  "IniLeg": "XIII",
- "IniLinkTexto": "",
+ "IniLinkTexto": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c324979595759334d6d55314c5442694f5463744e44526c5a5331684e6a67324c5749304e5445344d6a5935595749315979356b62324d3d&fich=b2af72e5-0b97-44ee-a686-b4518269ab5c.doc&Inline=true",
  "IniNr": "492",
  "IniObs": null,
  "IniSel": "2",

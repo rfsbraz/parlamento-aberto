@@ -115,7 +115,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c324d354f544a68597a41344c546c685a6a51744e44646d4f4330354d6a466d4c5749324e7a466c4d6a597a4f544a6b4f5335775a47593d&fich=c992ac08-9af4-47f8-921f-b671e26392d9.pdf&Inline=true",
+     "anexoNome": "Nota de Admissibilidade"
+    }
+   ],
    "CodigoFase": "10",
    "Comissao": null,
    "DataFase": "2019-02-04",
@@ -249,7 +254,14 @@
      "DatafimApreciacaoPublica": null,
      "DatainicioApreciacaoPublica": null,
      "DistribuicaoSubcomissao": null,
-     "Documentos": null,
+     "Documentos": [
+      {
+       "DataDocumento": "2019-02-14",
+       "TipoDocumento": "Outro",
+       "TituloDocumento": "Oficio ao PAR",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e5054533834513056444c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764e7a64684d6d55774e5441744d6a41304d7930304e5755774c5467354d6d5174596a41304d5463315a5441304d6a566c4c6e426b5a673d3d&fich=77a2e050-2043-45e0-892d-b04175e0425e.pdf&Inline=true"
+      }
+     ],
      "GpAgendamentoPlenario": null,
      "IdComissao": "4531",
      "Legislatura": null,

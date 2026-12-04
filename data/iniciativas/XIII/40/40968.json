@@ -377,7 +377,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a4d30597a5a694e7a41324c5759354e546b744e474a6d4d7930344d6d46684c575934597a426859545669597a49314f4335775a47593d&fich=34c6b706-f959-4bf3-82aa-f8c0aa5bc258.pdf&Inline=true",
+     "anexoNome": "Texto do Parecer"
+    }
+   ],
    "CodigoFase": "173",
    "Comissao": null,
    "DataFase": "2017-02-22",
@@ -842,7 +847,14 @@
      "DatafimApreciacaoPublica": null,
      "DatainicioApreciacaoPublica": null,
      "DistribuicaoSubcomissao": null,
-     "Documentos": null,
+     "Documentos": [
+      {
+       "DataDocumento": "2017-04-26",
+       "TipoDocumento": "Texto final",
+       "TituloDocumento": "Texto Final e Relatório da discussão e votação na especialidade CACDLG",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453387851304644524578484c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764e545179595756685a4463745a544a6d4f5330305a575a6d4c546b78597a6b744d54646d595442694d7a63794d6a59774c6c424552673d3d&fich=542aead7-e2f9-4eff-91c9-17fa0b372260.PDF&Inline=true"
+      }
+     ],
      "GpAgendamentoPlenario": null,
      "IdComissao": "4524",
      "Legislatura": null,
@@ -946,7 +958,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a49784f544d354d3251334c54646a4d7a41744e475933596931684f5449344c544a685a44566b4e4459325a6d4d354f5335775a47593d&fich=219393d7-7c30-4f7b-a928-2ad5d466fc99.pdf&Inline=true",
+     "anexoNome": "Texto do Parecer"
+    }
+   ],
    "CodigoFase": "172",
    "Comissao": null,
    "DataFase": "2017-03-06",

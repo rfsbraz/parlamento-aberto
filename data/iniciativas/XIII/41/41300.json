@@ -75,7 +75,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c3251774d6a51354d4745784c5452685a5749744e4451344d6930354d7a55774c5468694e5451354d7a67324f574d344f5335775a47593d&fich=d02490a1-4aeb-4482-9350-8b5493869c89.pdf&Inline=true",
+     "anexoNome": "Nota de admissibilidade"
+    }
+   ],
    "CodigoFase": "10",
    "Comissao": null,
    "DataFase": "2017-04-21",
@@ -209,7 +214,14 @@
      "DatafimApreciacaoPublica": null,
      "DatainicioApreciacaoPublica": null,
      "DistribuicaoSubcomissao": null,
-     "Documentos": null,
+     "Documentos": [
+      {
+       "DataDocumento": "2017-05-09",
+       "TipoDocumento": "Parecer",
+       "TituloDocumento": "Parecer sobre o PJL 507/XIII/2 (PSD)",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e50545338784d6b4e44513070454c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764d4441355a6a59344d5449744d57526d4d793030596d517a4c546b314f4451744e44686b596a49304d7a59314d474d7a4c6e426b5a673d3d&fich=009f6812-1df3-4bd3-9584-48db243650c3.pdf&Inline=true"
+      }
+     ],
      "GpAgendamentoPlenario": null,
      "IdComissao": "4535",
      "Legislatura": null,

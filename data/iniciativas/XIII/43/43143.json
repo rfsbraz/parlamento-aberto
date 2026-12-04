@@ -15,7 +15,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a686d4d5463344e6a51354c57517a4e4759744e47466a4e7930344d32566a4c5445304d7a6b335a57566d4d4459785a4335775a47593d&fich=8f178649-d34f-4ac7-83ec-14397eef061d.pdf&Inline=true",
+     "anexoNome": "Nota de Admissibilidade"
+    }
+   ],
    "CodigoFase": "10",
    "Comissao": null,
    "DataFase": "2018-11-12",
@@ -195,7 +200,14 @@
      "DatafimApreciacaoPublica": null,
      "DatainicioApreciacaoPublica": null,
      "DistribuicaoSubcomissao": null,
-     "Documentos": null,
+     "Documentos": [
+      {
+       "DataDocumento": "2019-02-27",
+       "TipoDocumento": "Parecer",
+       "TituloDocumento": "Parecer e Nota Técnica",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453383551314d765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e686279396d4e6d51314f54686c4e53316b5a6d55344c5451305a6d5974595451304e4330304f57453159546b774d4751324d546b756347526d&fich=f6d598e5-dfe8-44ff-a444-49a5a900d619.pdf&Inline=true"
+      }
+     ],
      "GpAgendamentoPlenario": null,
      "IdComissao": "4532",
      "Legislatura": null,
@@ -301,7 +313,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c325535596a4d324e7a5a6a4c5441784e5455744e445131595330344f574d784c5456694d325a684e444a6b4d6a4e684d5335775a47593d&fich=e9b3676c-0155-445a-89c1-5b3fa42d23a1.pdf&Inline=true",
+     "anexoNome": "Texto do Parecer"
+    }
+   ],
    "CodigoFase": "172",
    "Comissao": null,
    "DataFase": "2019-07-12",

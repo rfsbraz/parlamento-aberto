@@ -1,5 +1,5 @@
 {
- "DataFimleg": "2026-09-15",
+ "DataFimleg": "2026-09-14",
  "DataInicioleg": "2025-06-03",
  "IniAnexos": null,
  "IniAutorDeputados": [
@@ -182,7 +182,14 @@
      "DatafimApreciacaoPublica": null,
      "DatainicioApreciacaoPublica": null,
      "DistribuicaoSubcomissao": null,
-     "Documentos": null,
+     "Documentos": [
+      {
+       "DataDocumento": "2026-06-24",
+       "TipoDocumento": "Informação",
+       "TituloDocumento": "Pedido de redistribuição à Comissão de Economia e Coesão Territorial",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c304e505453387851304644524578484c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764f574e6c4d544e6c4d3251744d5463304e5330304f5459344c5746684f4755744e47566c5a4746684f444e694f4455304c6e426b5a673d3d&fich=9ce13e3d-1745-4968-aa8e-4eedaa83b854.pdf&Inline=true"
+      }
+     ],
      "GpAgendamentoPlenario": null,
      "IdComissao": "8447",
      "Legislatura": null,
@@ -324,11 +331,136 @@
    "RecursoGP": null,
    "TextosAprovados": null,
    "Votacao": null
+  },
+  {
+   "ActId": "82811",
+   "ActividadesConjuntas": null,
+   "AnexosFase": null,
+   "CodigoFase": "243",
+   "Comissao": null,
+   "DataFase": "2026-12-03",
+   "EvtId": "64",
+   "Fase": "Apreciação",
+   "IniciativasConjuntas": [
+    {
+     "autor": "L",
+     "dataEntrada": null,
+     "descTipo": "Projeto de Lei",
+     "id": "377205",
+     "leg": "XVII",
+     "nr": "750",
+     "publicacao": null,
+     "sel": "2",
+     "tipo": "J",
+     "titulo": "Reforça o combate à promoção e exploração ilegal de jogos e apostas online"
+    },
+    {
+     "autor": "L",
+     "dataEntrada": null,
+     "descTipo": "Projeto de Lei",
+     "id": "377206",
+     "leg": "XVII",
+     "nr": "751",
+     "publicacao": null,
+     "sel": "2",
+     "tipo": "J",
+     "titulo": "Reforça os mecanismos de proteção dos jogadores nas plataformas de jogos e apostas"
+    },
+    {
+     "autor": "IL",
+     "dataEntrada": null,
+     "descTipo": "Projeto de Lei",
+     "id": "377342",
+     "leg": "XVII",
+     "nr": "803",
+     "publicacao": null,
+     "sel": "2",
+     "tipo": "J",
+     "titulo": "Estabelece a obrigação de serviços mínimos quando se trata de satisfação de necessidades sociais impreteríveis e nas escolas no período letivo\n21.ª alteração à Lei Geral do Trabalho em Funções Públicas \n"
+    },
+    {
+     "autor": "BE",
+     "dataEntrada": null,
+     "descTipo": "Projeto de Lei",
+     "id": "377449",
+     "leg": "XVII",
+     "nr": "847",
+     "publicacao": null,
+     "sel": "2",
+     "tipo": "J",
+     "titulo": "Estabelece um limite de depósito transversal, proíbe os incentivos ao jogo e o jogo a crédito e reforça o financiamento da prevenção e do tratamento da dependência do jogo, alterando o Regime Jurídico dos Jogos e Apostas Online, aprovado em anexo ao Decreto-Lei n.º 66/2015, de 29 de abril"
+    },
+    {
+     "autor": "BE",
+     "dataEntrada": null,
+     "descTipo": "Projeto de Lei",
+     "id": "377450",
+     "leg": "XVII",
+     "nr": "848",
+     "publicacao": null,
+     "sel": "2",
+     "tipo": "J",
+     "titulo": "Estabelece limites à publicidade dos jogos e apostas e previne a adição ao jogo de lotaria instantânea, alterando o Código da Publicidade, aprovado pelo Decreto-Lei n.º 330/90, de 23 de outubro, e o Decreto-Lei n.º 314/94, de 23 de dezembro"
+    },
+    {
+     "autor": "PCP",
+     "dataEntrada": null,
+     "descTipo": "Projeto de Resolução",
+     "id": "377405",
+     "leg": "XVII",
+     "nr": "1347",
+     "publicacao": null,
+     "sel": "2",
+     "tipo": "R",
+     "titulo": "Sobre o controlo do jogo a dinheiro"
+    },
+    {
+     "autor": "PAN",
+     "dataEntrada": null,
+     "descTipo": "Projeto de Resolução",
+     "id": "377439",
+     "leg": "XVII",
+     "nr": "1364",
+     "publicacao": null,
+     "sel": "2",
+     "tipo": "R",
+     "titulo": "Pela devida regulamentação do jogo e apostas online"
+    },
+    {
+     "autor": "PS",
+     "dataEntrada": null,
+     "descTipo": "Projeto de Lei",
+     "id": "356896",
+     "leg": "XVII",
+     "nr": "656",
+     "publicacao": null,
+     "sel": "1",
+     "tipo": "J",
+     "titulo": "Reforça a proteção dos consumidores, a prevenção do jogo compulsivo e o combate ao jogo ilegal online, alterando o Regime Jurídico dos Jogos e Apostas Online"
+    }
+   ],
+   "Intervencoesdebates": [
+    {
+     "dataReuniaoPlenaria": "2026-12-03",
+     "oradores": null
+    }
+   ],
+   "Links": null,
+   "ObsFase": null,
+   "OevId": "1754697",
+   "OevTextId": null,
+   "PcpublicasConjuntas": null,
+   "PeticoesConjuntas": null,
+   "PublicacaoFase": null,
+   "RecursoDeputados": null,
+   "RecursoGP": null,
+   "TextosAprovados": null,
+   "Votacao": null
   }
  ],
  "IniId": "356944",
  "IniLeg": "XVII",
- "IniLinkTexto": "",
+ "IniLinkTexto": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c32566b4d444d7a4d6d4d354c5445784e4755744e4455324d533168595751794c5749344d5755794d7a49314d546b785a53356b62324e34&fich=ed0332c9-114e-4561-aad2-b81e2325191e.docx&Inline=true",
  "IniNr": "1080",
  "IniObs": null,
  "IniSel": "1",

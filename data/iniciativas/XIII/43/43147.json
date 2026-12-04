@@ -1,7 +1,12 @@
 {
  "DataFimleg": "2019-10-24",
  "DataInicioleg": "2018-09-15",
- "IniAnexos": null,
+ "IniAnexos": [
+  {
+   "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a597a4e7a426d5a4468694c546c6c4e6a55744e444d784d4330354e444e684c5745304f544a6a59574d7a4d7a566b597935775a47593d&fich=6370fd8b-9e65-4310-943a-a492cac335dc.pdf&Inline=true",
+   "anexoNome": "A.I.G."
+  }
+ ],
  "IniAutorDeputados": null,
  "IniAutorGruposParlamentares": null,
  "IniAutorOutros": {
@@ -15,7 +20,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a63794d7a55354f47526b4c545a694e444d744e446b32596931684e44466d4c544934596a4579596d45795a44566b4f4335775a47593d&fich=723598dd-6b43-496b-a41f-28b12ba2d5d8.pdf&Inline=true",
+     "anexoNome": "Nota de Admissibilidade"
+    }
+   ],
    "CodigoFase": "10",
    "Comissao": null,
    "DataFase": "2018-11-21",
@@ -151,7 +161,20 @@
      "DatafimApreciacaoPublica": null,
      "DatainicioApreciacaoPublica": null,
      "DistribuicaoSubcomissao": null,
-     "Documentos": null,
+     "Documentos": [
+      {
+       "DataDocumento": "2018-12-20",
+       "TipoDocumento": "Nota técnica",
+       "TituloDocumento": "Nota Técnica",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e50545338784d554e4254315245554578494c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738765a5759344f544e6c5a4467744f47526b5a5330304e7a4e694c574535596d45745a6d466a5a6a4e694e7a41354d54426b4c6d52765933673d&fich=ef893ed8-8dde-473b-a9ba-facf3b70910d.docx&Inline=true"
+      },
+      {
+       "DataDocumento": "2019-01-09",
+       "TipoDocumento": "Parecer",
+       "TituloDocumento": "Parecer da ANMP",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e50545338784d554e4254315245554578494c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764d7a4d355a54426d4d4449744f5745324e7930305a5441784c546c695a6d51744d4463344d47466b4d5455345a6a557a4c6e426b5a673d3d&fich=339e0f02-9a67-4e01-9bfd-0780ad158f53.pdf&Inline=true"
+      }
+     ],
      "GpAgendamentoPlenario": null,
      "IdComissao": "4534",
      "Legislatura": null,
@@ -268,7 +291,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c324d35596a52694e54526a4c54646b4e5759744e4759324f4330354f545a684c574a6c4e5445304e546b7a4d474a6b4e7935775a47593d&fich=c9b4b54c-7d5f-4f68-996a-be5145930bd7.pdf&Inline=true",
+     "anexoNome": "Texto do Parecer"
+    }
+   ],
    "CodigoFase": "172",
    "Comissao": null,
    "DataFase": "2019-01-10",
@@ -314,7 +342,7 @@
  ],
  "IniId": "43147",
  "IniLeg": "XIII",
- "IniLinkTexto": "",
+ "IniLinkTexto": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a56695a54526d5a444d354c5749784d7a6b744e4749324e7931694d4756694c5745784e7a45345a446c6a5a4449314e43356b62324d3d&fich=5be4fd39-b139-4b67-b0eb-a1718d9cd254.doc&Inline=true",
  "IniNr": "165",
  "IniObs": null,
  "IniSel": "4",

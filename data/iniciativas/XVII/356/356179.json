@@ -1,5 +1,5 @@
 {
- "DataFimleg": "2026-09-15",
+ "DataFimleg": "2026-09-14",
  "DataInicioleg": "2025-06-03",
  "IniAnexos": [
   {
@@ -78,7 +78,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a426a4d57557a5932526d4c5445324e3259744e474933595330344d474a6b4c574d344d4449795a4441315a54686d4e53356b62324e34&fich=0c1e3cdf-167f-4b7a-80bd-c8022d05e8f5.docx&Inline=true",
+     "anexoNome": "Nota de Admissibilidade"
+    }
+   ],
    "CodigoFase": "20",
    "Comissao": null,
    "DataFase": "2026-02-19",
@@ -140,6 +145,12 @@
        "TipoDocumento": "Link",
        "TituloDocumento": "Contributos - Apreciação Pública",
        "URL": "https://www.parlamento.pt/sites/COM/XVIILeg/10CTSSI/Paginas/Iniciativas-Apreciacao-Publica.aspx?t=5545704d4947347577726f674e444d334c56685753556b744d533743716941744945784a566c4a46&Path=3ed8HHXs8vVwTiIxkqKhYzeT3pKzxob9hK4AvPWpscsnTI4GtQRmJRRJ5oJfU5DR9V%2f0XTiXYYg%2bVrhHKdFtQE3QgBLX85ENLJyG01RTtdHPA8jSw4Ud5XPcKfJTqP8R5btKviS2ptsN4ZbgduCcSFGvwzqo5u97tB%2f%2bFf%2bU0RxOlmGCmTfnFAptQfILHpZvwP2V%2fPojo4CtIauxIPcoLPr3%2fzM9Yt%2fRCNqU6PDXXa7s4nKV%2bVbfCmLdjCd6olqLpQg%2furq6l0j6lpMUE3RKbd1QMMHHCKQneCZZCF7G7rMfAZgZKZRQ3siYXkt1VyVOouLbYkKvAJCrSPzxaUq1AwvVCkI8aC68S1ydV4VvMeG7CywY3roKqoEgjtLEIvw3WpS0lewt5v2iN0kQWuyylOBcWg5Pi6o6HBgUjZEjMINcm5yLq8XCLIo9e%2fPa%2bSp0fN2m4sUfKgS6g8L1IczfhA%3d%3d"
+      },
+      {
+       "DataDocumento": "2026-12-02",
+       "TipoDocumento": "Relatório",
+       "TituloDocumento": "Relatório",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c304e50545338784d454e5555314e4a4c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764d3249344f475a6a5a6d45744d4455794d7930304e6a426b4c5749304f474574596a45315a6a59334e6a6c6d4e7a686c4c6e426b5a673d3d&fich=3b88fcfa-0523-460d-b48a-b15f6769f78e.pdf&Inline=true"
       }
      ],
      "GpAgendamentoPlenario": null,
@@ -168,7 +179,20 @@
      "Remessas": null,
      "Sessao": null,
      "Sigla": null,
-     "Votacao": null
+     "Votacao": [
+      {
+       "ausencias": null,
+       "data": "2026-12-02",
+       "descricao": "Ausências dos GP IL, GP PCP e DURP BE",
+       "detalhe": null,
+       "id": "193329",
+       "publicacao": null,
+       "resultado": "Aprovado",
+       "reuniao": "78",
+       "tipoReuniao": null,
+       "unanime": "unanime"
+      }
+     ]
     }
    ],
    "DataFase": "2026-02-19",
@@ -248,6 +272,95 @@
      "supl": null
     }
    ],
+   "RecursoDeputados": null,
+   "RecursoGP": null,
+   "TextosAprovados": null,
+   "Votacao": null
+  },
+  {
+   "ActId": "82820",
+   "ActividadesConjuntas": null,
+   "AnexosFase": null,
+   "CodigoFase": "190",
+   "Comissao": null,
+   "DataFase": "2026-12-03",
+   "EvtId": "10",
+   "Fase": "Discussão generalidade",
+   "IniciativasConjuntas": [
+    {
+     "autor": "PCP",
+     "dataEntrada": null,
+     "descTipo": "Projeto de Lei",
+     "id": "377407",
+     "leg": "XVII",
+     "nr": "827",
+     "publicacao": null,
+     "sel": "2",
+     "tipo": "J",
+     "titulo": "Reforça os direitos dos trabalhadores em matéria de prevenção e proteção da segurança e saúde no trabalho nas situações de execução de tarefas em condições meteorológicas extremas"
+    },
+    {
+     "autor": "CH",
+     "dataEntrada": null,
+     "descTipo": "Projeto de Lei",
+     "id": "377428",
+     "leg": "XVII",
+     "nr": "837",
+     "publicacao": null,
+     "sel": "2",
+     "tipo": "J",
+     "titulo": "Prioriza a segurança dos trabalhadores em situações de risco meteorológico grave ou de calamidade"
+    },
+    {
+     "autor": "L",
+     "dataEntrada": null,
+     "descTipo": "Projeto de Lei",
+     "id": "315253",
+     "leg": "XVII",
+     "nr": "85",
+     "publicacao": null,
+     "sel": "1",
+     "tipo": "J",
+     "titulo": "Proteção dos trabalhadores: dispensa do trabalho quem executa atividades ao ar livre em condições meteorológicas extremas"
+    },
+    {
+     "autor": "BE",
+     "dataEntrada": null,
+     "descTipo": "Projeto de Lei",
+     "id": "315407",
+     "leg": "XVII",
+     "nr": "141",
+     "publicacao": null,
+     "sel": "1",
+     "tipo": "J",
+     "titulo": "Estabelece medidas de proteção dos trabalhadores expostos a condições meteorológicas extremas"
+    },
+    {
+     "autor": "PAN",
+     "dataEntrada": null,
+     "descTipo": "Projeto de Lei",
+     "id": "377176",
+     "leg": "XVII",
+     "nr": "736",
+     "publicacao": null,
+     "sel": "1",
+     "tipo": "J",
+     "titulo": "Estabelece medidas de prevenção da exposição dos trabalhadores ao calor e permite o ajuste temporário do período de laboração em situação de aviso meteorológico"
+    }
+   ],
+   "Intervencoesdebates": [
+    {
+     "dataReuniaoPlenaria": "2026-12-03",
+     "oradores": null
+    }
+   ],
+   "Links": null,
+   "ObsFase": null,
+   "OevId": "1754705",
+   "OevTextId": null,
+   "PcpublicasConjuntas": null,
+   "PeticoesConjuntas": null,
+   "PublicacaoFase": null,
    "RecursoDeputados": null,
    "RecursoGP": null,
    "TextosAprovados": null,

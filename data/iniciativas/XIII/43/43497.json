@@ -1,7 +1,12 @@
 {
  "DataFimleg": "2019-10-24",
  "DataInicioleg": "2018-09-15",
- "IniAnexos": null,
+ "IniAnexos": [
+  {
+   "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a51335a5759344e7a55794c57566d4f5759744e47566d4e793168595441774c5445314e7a5a6d4f444e695a5749354e7935775a47593d&fich=47ef8752-ef9f-4ef7-aa00-1576f83beb97.pdf&Inline=true",
+   "anexoNome": "A.I.G."
+  }
+ ],
  "IniAutorDeputados": [
   {
    "GP": "PSD",
@@ -156,7 +161,20 @@
      "DatafimApreciacaoPublica": null,
      "DatainicioApreciacaoPublica": null,
      "DistribuicaoSubcomissao": null,
-     "Documentos": null,
+     "Documentos": [
+      {
+       "DataDocumento": "2019-04-16",
+       "TipoDocumento": "Nota técnica",
+       "TituloDocumento": "Nota Técnica -  Projeto de Lei 1141/XIII (4.ª) ",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e50545338784d6b4e44513070454c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a59573876596d4a6c4e6a466d597a6b74596a67324e4330304d6d4d334c57457a595445744f574e6c4e57566a5a5745784d544d774c6e426b5a673d3d&fich=bbe61fc9-b864-42c7-a3a1-9ce5ecea1130.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2019-04-16",
+       "TipoDocumento": "Parecer",
+       "TituloDocumento": "Parecer - Projeto de lei n.º 1141/XIII (4.ª) (PS)",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e50545338784d6b4e44513070454c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764f5759785a6d49334d545174595456685a533030596a63354c546c6a4e4449744d7a6b304f5755304f47466a5a474e6b4c6c424552673d3d&fich=9f1fb714-a5ae-4b79-9c42-3949e48acdcd.PDF&Inline=true"
+      }
+     ],
      "GpAgendamentoPlenario": null,
      "IdComissao": "4535",
      "Legislatura": null,
@@ -302,7 +320,7 @@
  ],
  "IniId": "43497",
  "IniLeg": "XIII",
- "IniLinkTexto": "",
+ "IniLinkTexto": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c325130596d49324e474e6a4c5441354e5445744e4445354d6931685a6d526a4c574a6a4e4451794e6d59314e544e6c5969356b62324d3d&fich=d4bb64cc-0951-4192-afdc-bc4426f553eb.doc&Inline=true",
  "IniNr": "1141",
  "IniObs": null,
  "IniSel": "4",

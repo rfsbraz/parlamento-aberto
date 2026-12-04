@@ -1,5 +1,5 @@
 {
- "DataFimleg": "2026-09-15",
+ "DataFimleg": "2026-09-14",
  "DataInicioleg": "2025-06-03",
  "IniAnexos": [
   {
@@ -53,7 +53,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a51794e7a6b314e6d5a6b4c574e6d595459744e4745795a5331694d6a51314c57466d5a474d325a4445324e7a51334d43356b62324e34&fich=427956fd-cfa6-4a2e-b245-afdc6d167470.docx&Inline=true",
+     "anexoNome": "Nota de admissibilidade"
+    }
+   ],
    "CodigoFase": "20",
    "Comissao": null,
    "DataFase": "2026-02-18",
@@ -103,6 +108,24 @@
        "TipoDocumento": "Link",
        "TituloDocumento": "Recolha de contributos - Consulta pública",
        "URL": "https://www.parlamento.pt/Cidadania/Paginas/08_ContributosIniciativasII.aspx?ID_Ini=679"
+      },
+      {
+       "DataDocumento": "2026-03-05",
+       "TipoDocumento": "Parecer AP",
+       "TituloDocumento": "Parecer - Conselho Superior da Magistratura",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c304e505453387851304644524578484c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738765a5751794d4445794e4745744f5445314e793030593255794c5468694e324574596a6b3059324d7859546468595463774c6e426b5a673d3d&fich=ed20124a-9157-4ce2-8b7a-b94cc1a7aa70.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2026-04-01",
+       "TipoDocumento": "Parecer AP",
+       "TituloDocumento": "Parecer - Ordem dos Advogados",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c304e505453387851304644524578484c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a5957387659324a6c5a6a42694d5441744f444a6a4d4330304d6d59334c54686b4e4745745a4459795a6a646d4e54466b4d3251334c6e426b5a673d3d&fich=cbef0b10-82c0-42f7-8d4a-d62f7f51d3d7.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2026-04-27",
+       "TipoDocumento": "Parecer AP",
+       "TituloDocumento": "Parecer - Conselho Superior do Ministério Público",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c304e505453387851304644524578484c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a59573876596a4d774e6a45785a4749744e6d59344e7930304d6d45354c54677759324d745a6a566d4d44686b4e5463355a6d49334c6e426b5a673d3d&fich=b30611db-6f87-42a9-80cc-f5f08d579fb7.pdf&Inline=true"
       }
      ],
      "GpAgendamentoPlenario": null,

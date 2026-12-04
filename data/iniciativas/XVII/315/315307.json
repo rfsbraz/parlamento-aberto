@@ -1,5 +1,5 @@
 {
- "DataFimleg": "2026-09-15",
+ "DataFimleg": "2026-09-14",
  "DataInicioleg": "2025-06-03",
  "IniAnexos": [
   {
@@ -3672,7 +3672,7 @@
    ]
   },
   {
-   "ActId": null,
+   "ActId": "82833",
    "ActividadesConjuntas": null,
    "AnexosFase": null,
    "CodigoFase": "320",
@@ -3681,14 +3681,90 @@
    "EvtId": "18",
    "Fase": "Votação final global",
    "IniciativasConjuntas": null,
-   "Intervencoesdebates": null,
+   "Intervencoesdebates": [
+    {
+     "dataReuniaoPlenaria": "2026-07-17",
+     "oradores": [
+      {
+       "convidados": {
+        "cargo": null,
+        "honra": null,
+        "nome": null,
+        "pais": null
+       },
+       "deputadosOradores": [
+        {
+         "GP": "PCP",
+         "idCadastro": "4197",
+         "nome": "Paula Santos"
+        }
+       ],
+       "faseDebate": null,
+       "faseSessao": "P",
+       "horaInicio": "10:00",
+       "horaTermo": "13:25",
+       "linkVideo": null,
+       "membrosGoverno": {
+        "cargo": null,
+        "governo": null,
+        "nome": null
+       },
+       "publicacao": [
+        {
+         "URLDiario": "https://debates.parlamento.pt/catalogo/r3/dar/01/17/01/113/2026-07-18/68?pgs=68-69&org=PLC",
+         "debateDtReu": null,
+         "idAct": null,
+         "idDeb": null,
+         "idInt": "506105",
+         "idPag": null,
+         "obs": null,
+         "pag": [
+          "68-69"
+         ],
+         "pagFinalDiarioSupl": null,
+         "pubLeg": "XVII",
+         "pubNr": "113",
+         "pubSL": "1",
+         "pubTipo": "DAR I série",
+         "pubTp": "D",
+         "pubdt": "2026-07-18",
+         "supl": null
+        }
+       ],
+       "sumario": "Projeto de Lei 106/XVII/1",
+       "teor": null
+      }
+     ]
+    }
+   ],
    "Links": null,
    "ObsFase": null,
    "OevId": "1731845",
    "OevTextId": null,
    "PcpublicasConjuntas": null,
    "PeticoesConjuntas": null,
-   "PublicacaoFase": null,
+   "PublicacaoFase": [
+    {
+     "URLDiario": "https://debates.parlamento.pt/catalogo/r3/dar/01/17/01/113/2026-07-18/68?pgs=68-69&org=PLC",
+     "debateDtReu": null,
+     "idAct": null,
+     "idDeb": null,
+     "idInt": "67572",
+     "idPag": null,
+     "obs": null,
+     "pag": [
+      "68-69"
+     ],
+     "pagFinalDiarioSupl": null,
+     "pubLeg": "XVII",
+     "pubNr": "113",
+     "pubSL": "1",
+     "pubTipo": "DAR I série",
+     "pubTp": "D",
+     "pubdt": "2026-07-18",
+     "supl": null
+    }
+   ],
    "RecursoDeputados": null,
    "RecursoGP": null,
    "TextosAprovados": null,
@@ -3740,7 +3816,14 @@
      "DatafimApreciacaoPublica": null,
      "DatainicioApreciacaoPublica": null,
      "DistribuicaoSubcomissao": null,
-     "Documentos": null,
+     "Documentos": [
+      {
+       "DataDocumento": "2026-07-22",
+       "TipoDocumento": "Redação final",
+       "TituloDocumento": "Indicação de redação final",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c304e505453383551314d765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e68627938304f5464685a4451314d5330354e474d784c54526b4d6a55744f5745794d5330315a6a59785a5445354e4452694e4749756347526d&fich=497ad451-94c1-4d25-9a21-5f61e1944b4b.pdf&Inline=true"
+      }
+     ],
      "GpAgendamentoPlenario": null,
      "IdComissao": "8455",
      "Legislatura": null,

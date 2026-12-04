@@ -203,6 +203,24 @@
    ],
    "Audicoes": [
     {
+     "AccDtaud": "2026-12-02",
+     "ActAs": "Audição do Chefe do Estado-Maior da Força Aérea e Autoridade Aeronáutica Nacional, General Sérgio da Costa Pereira, no âmbito do plano de atividades da Comissão",
+     "ActDtdes1": null,
+     "ActDtdes2": null,
+     "ActDtent": null,
+     "ActId": "190641",
+     "ActLg": "XVII",
+     "ActLoc": null,
+     "ActNr": "27-CDN-XVII",
+     "ActSl": null,
+     "ActTp": "AUP",
+     "ActTpdesc": "Audição",
+     "CmsAb": "CDN",
+     "CmsNo": "Comissão de Defesa Nacional ",
+     "NomeEntidadeExterna": "Chefe do Estado-Maior da Força Aérea e Autoridade Aeronáutica Nacional, General Sérgio Pereira",
+     "TevTp": null
+    },
+    {
      "AccDtaud": "2026-11-05",
      "ActAs": "Audição do Ministro da Defesa Nacional, no âmbito da apreciação, na especialidade, da Proposta de Lei n.º 110/XVII/2.ª (GOV) – Aprova o Orçamento do Estado para 2027, nos termos do n.º 5 do artigo 104.º e do n.º 2 do artigo 211.º do Regimento da Assembleia da República",
      "ActDtdes1": null,
@@ -3604,6 +3622,15 @@
    ],
    "Ini": [
     {
+     "IniId": "377456",
+     "IniNr": "851",
+     "IniSelLg": "XVII",
+     "IniSelNr": "2",
+     "IniTi": "Inclui o Presidente da Associação Nacional de Assembleias Municipais na lista de precedências do Protocolo do Estado Português, alterando a Lei n.º 40/2006, de 25 de agosto",
+     "IniTp": "J",
+     "IniTpdesc": "Projeto de Lei"
+    },
+    {
      "IniId": "377393",
      "IniNr": "822",
      "IniSelLg": "XVII",
@@ -3647,6 +3674,15 @@
      "IniTi": "Elevação da Povoação de Eiras, no concelho de Coimbra à Categoria de Vila Histórica",
      "IniTp": "J",
      "IniTpdesc": "Projeto de Lei"
+    },
+    {
+     "IniId": "377455",
+     "IniNr": "1372",
+     "IniSelLg": "XVII",
+     "IniSelNr": "2",
+     "IniTi": "Consagra o dia 12 de dezembro como Dia Nacional do Poder Local",
+     "IniTp": "R",
+     "IniTpdesc": "Projeto de Resolução"
     },
     {
      "IniId": "377350",
@@ -4043,6 +4079,16 @@
      "ReqPerTp": "REQ",
      "ReqSl": "2",
      "ReqTp": "AL"
+    },
+    {
+     "ReqAs": "Perguntas à Autoridade da Mobilidade e dos Transportes (AMT) sobre o novo modelo tarifário dos táxis (Regulamento n.º 1324-A/2026)",
+     "ReqDt": "2026-11-27 00:00:00.0",
+     "ReqId": "232091",
+     "ReqLg": "XVII",
+     "ReqNr": "7",
+     "ReqPerTp": "REQ",
+     "ReqSl": "2",
+     "ReqTp": "EI"
     },
     {
      "ReqAs": "Acesso dos Antigos Combatentes aos Equipamentos Municipais.",
@@ -7210,7 +7256,7 @@
   "DepCargo": null,
   "DepGP": [
    {
-    "GpDtFim": "2026-11-27",
+    "GpDtFim": "2026-12-03",
     "GpDtInicio": "2025-06-03",
     "GpId": 7261.0,
     "GpSigla": "PSD"

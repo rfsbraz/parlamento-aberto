@@ -137,6 +137,42 @@
    ],
    "Audicoes": [
     {
+     "AccDtaud": "2026-12-02",
+     "ActAs": "Audição do Chefe do Estado-Maior da Força Aérea e Autoridade Aeronáutica Nacional, General Sérgio da Costa Pereira, no âmbito do plano de atividades da Comissão",
+     "ActDtdes1": null,
+     "ActDtdes2": null,
+     "ActDtent": null,
+     "ActId": "190641",
+     "ActLg": "XVII",
+     "ActLoc": null,
+     "ActNr": "27-CDN-XVII",
+     "ActSl": null,
+     "ActTp": "AUP",
+     "ActTpdesc": "Audição",
+     "CmsAb": "CDN",
+     "CmsNo": "Comissão de Defesa Nacional ",
+     "NomeEntidadeExterna": "Chefe do Estado-Maior da Força Aérea e Autoridade Aeronáutica Nacional, General Sérgio Pereira",
+     "TevTp": null
+    },
+    {
+     "AccDtaud": "2026-12-02",
+     "ActAs": "Audição no âmbito da apreciação do Projeto de Lei n.º 623/XVII/1.ª (PSD) - « Aprova o estatuto do Conselho Nacional de Procriação Medicamente Assistida e procede à nona alteração à Lei n.º 32/2006, de 26 de julho».",
+     "ActDtdes1": null,
+     "ActDtdes2": null,
+     "ActDtent": null,
+     "ActId": "190640",
+     "ActLg": "XVII",
+     "ActLoc": null,
+     "ActNr": "110-CS-XVII",
+     "ActSl": null,
+     "ActTp": "AUP",
+     "ActTpdesc": "Audição",
+     "CmsAb": "CS",
+     "CmsNo": "Comissão de Saúde ",
+     "NomeEntidadeExterna": "Conselho Nacional de Procriação Medicamente Assistida (CNPMA)     ",
+     "TevTp": null
+    },
+    {
      "AccDtaud": "2026-10-30",
      "ActAs": "Audição da Ministra da Saúde, no âmbito da apreciação, na especialidade, da Proposta de Lei n.º 110/XVII/2.ª (GOV) – «Orçamento do Estado para 2027», nos termos do n.º 2 do artigo 211.º do Regimento da Assembleia da República.",
      "ActDtdes1": null,
@@ -1938,6 +1974,30 @@
    ],
    "Intev": [
     {
+     "IntId": "506146",
+     "IntSu": "Aumenta o valor relativo ao Complemento Especial de Pensão dos Antigos Combatentes; Consagra o complemento vitalício de pensão e a pensão mínima de dignidade para os antigos combatentes; Recomenda ao Governo o aumento do valor da pensão dos antigos combatentes e a revisão do complemento especial de pensão",
+     "IntTe": null,
+     "PubDar": "80-81",
+     "PubDtreu": "2026-09-30",
+     "PubLg": "XVII",
+     "PubNr": "7",
+     "PubSl": "2",
+     "PubTp": "D",
+     "TinDs": "Intervenção"
+    },
+    {
+     "IntId": "506148",
+     "IntSu": "Aumenta o valor relativo ao Complemento Especial de Pensão dos Antigos Combatentes; Consagra o complemento vitalício de pensão e a pensão mínima de dignidade para os antigos combatentes; Recomenda ao Governo o aumento do valor da pensão dos antigos combatentes e a revisão do complemento especial de pensão\n",
+     "IntTe": "Respondeu a pedido de esclarecimento do deputado Pedro Pinto (CH)",
+     "PubDar": "81-81",
+     "PubDtreu": "2026-09-30",
+     "PubLg": "XVII",
+     "PubNr": "7",
+     "PubSl": "2",
+     "PubTp": "D",
+     "TinDs": "Intervenção"
+    },
+    {
      "IntId": "493483",
      "IntSu": "Recomenda ao Governo a criação do Programa “Defender Portugal”, estabelecendo um regime de voluntariado jovem para a defesa; Recomenda ao Governo a criação e implementação do Programa mente forte, que reforce a saúde mental nas Forças Armadas.\n\n",
      "IntTe": null,
@@ -2084,6 +2144,16 @@
      "ReqPerTp": "REQ",
      "ReqSl": "2",
      "ReqTp": "AL"
+    },
+    {
+     "ReqAs": "Perguntas à Autoridade da Mobilidade e dos Transportes (AMT) sobre o novo modelo tarifário dos táxis (Regulamento n.º 1324-A/2026)",
+     "ReqDt": "2026-11-27 00:00:00.0",
+     "ReqId": "232091",
+     "ReqLg": "XVII",
+     "ReqNr": "7",
+     "ReqPerTp": "REQ",
+     "ReqSl": "2",
+     "ReqTp": "EI"
     },
     {
      "ReqAs": "Acesso a documentos que sustentem a decisão anunciada pela Comissão de Coordenação e Desenvolvimento Regional (CCDR) do Alentejo sobre a restruturação do financiamento  do apoio previsto para o projeto de modernização, requalificação e eletrificação da linha ferroviária Casa Branca - Beja.",
@@ -5263,7 +5333,7 @@
   "DepCargo": null,
   "DepGP": [
    {
-    "GpDtFim": "2026-11-27",
+    "GpDtFim": "2026-12-03",
     "GpDtInicio": "2025-06-03",
     "GpId": 7261.0,
     "GpSigla": "PSD"

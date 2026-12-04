@@ -1,7 +1,12 @@
 {
  "DataFimleg": "2019-10-24",
  "DataInicioleg": "2018-09-15",
- "IniAnexos": null,
+ "IniAnexos": [
+  {
+   "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a6b315a544d334e54426b4c5759784f444d744e445a69595331684e6a4d324c5451774e474d324d5463775a574e6b4f4335775a47593d&fich=95e3750d-f183-46ba-a636-404c6170ecd8.pdf&Inline=true",
+   "anexoNome": "A.I.G."
+  }
+ ],
  "IniAutorDeputados": [
   {
    "GP": "BE",
@@ -2310,7 +2315,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a59334d6a6b305a6a6b324c544a6a4f5755744e474d335a6930344e47466d4c57497a5a5749785a6d597a4d6d4e694e4335775a47593d&fich=67294f96-2c9e-4c7f-84af-b3eb1ff32cb4.pdf&Inline=true",
+     "anexoNome": "Requerimento de Avocação apresentado pelo BE"
+    }
+   ],
    "CodigoFase": "280",
    "Comissao": null,
    "DataFase": "2019-07-19",
@@ -2806,7 +2816,14 @@
      "DatafimApreciacaoPublica": null,
      "DatainicioApreciacaoPublica": null,
      "DistribuicaoSubcomissao": null,
-     "Documentos": null,
+     "Documentos": [
+      {
+       "DataDocumento": "2019-08-01",
+       "TipoDocumento": "Redacção final",
+       "TituloDocumento": "Redação Final da 9.ª CS",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453383551314d765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e686279396a4e4455354e4442694f43316d4d7a55774c54526c4d6a51744f44526d5a5330794f546b334d44646c5932557a4d4755756347526d&fich=c45940b8-f350-4e24-84fe-299707ece30e.pdf&Inline=true"
+      }
+     ],
      "GpAgendamentoPlenario": null,
      "IdComissao": "4532",
      "Legislatura": null,
@@ -2870,7 +2887,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a4a684f54637a4f4756684c544e6b4e3245744e4451304f4330345954557a4c544d355a6a4d315a5467354d6a6c6c4e5335775a47593d&fich=2a9738ea-3d7a-4448-8a53-39f35e8929e5.pdf&Inline=true",
+     "anexoNome": "Veto"
+    }
+   ],
    "CodigoFase": "409",
    "Comissao": null,
    "DataFase": "2019-09-20",
@@ -2994,7 +3016,7 @@
  ],
  "IniId": "43154",
  "IniLeg": "XIII",
- "IniLinkTexto": "",
+ "IniLinkTexto": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c324a6d4e7a55344e5467324c5451304e4449744e4456694d5331685a575a6b4c5452685a44513159545535596a4a6d5953356b62324d3d&fich=bf758586-4442-45b1-aefd-4ad45a59b2fa.doc&Inline=true",
  "IniNr": "1030",
  "IniObs": null,
  "IniSel": "4",

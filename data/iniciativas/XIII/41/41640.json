@@ -30,7 +30,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a6377597a5130597a6b784c54466b4e474d744e445535596930344d4751334c544578596d49784e6a526c59544e6a4e6935775a47593d&fich=70c44c91-1d4c-459b-80d7-11bb164ea3c6.pdf&Inline=true",
+     "anexoNome": "Nota de admissibilidade"
+    }
+   ],
    "CodigoFase": "10",
    "Comissao": null,
    "DataFase": "2017-07-20",
@@ -237,7 +242,7 @@
  ],
  "IniId": "41640",
  "IniLeg": "XIII",
- "IniLinkTexto": "",
+ "IniLinkTexto": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c3259794e3255794d4749314c5746684e6d49744e474a6d4d4331684e6d4e694c574d334d446c6b4d7a49354e7a63794e79356b62324d3d&fich=f27e20b5-aa6b-4bf0-a6cb-c709d3297727.doc&Inline=true",
  "IniNr": "592",
  "IniObs": null,
  "IniSel": "2",

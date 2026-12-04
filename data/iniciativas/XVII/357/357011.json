@@ -1,5 +1,5 @@
 {
- "DataFimleg": "2026-09-15",
+ "DataFimleg": "2026-09-14",
  "DataInicioleg": "2025-06-03",
  "IniAnexos": [
   {
@@ -434,6 +434,18 @@
        "URL": "https://www.parlamento.pt/Cidadania/Paginas/08_ContributosIniciativasII.aspx?ID_Ini=982"
       },
       {
+       "DataDocumento": "2026-12-02",
+       "TipoDocumento": "Relatório",
+       "TituloDocumento": "Relatório CACDLG",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c304e505453387851304644524578484c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738765a4459784e6d51354d5745744e6a466d59793030595441774c57466a597a51744e4441795a544d795a57526c596a51324c6e426b5a673d3d&fich=d616d91a-61fc-4a00-acc4-402e32edeb46.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2026-12-02",
+       "TipoDocumento": "Nota técnica",
+       "TituloDocumento": "Nota Técnica",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c304e505453387851304644524578484c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a59573876597a426a5a44646a5a545574595752695a6930304d5749354c574a6b5a5441744e7a6b315a57457a597a51354d5441794c6e426b5a673d3d&fich=c0cd7ce5-adbf-41b9-bde0-795ea3c49102.pdf&Inline=true"
+      },
+      {
        "DataDocumento": "2026-09-28",
        "TipoDocumento": "Parecer AP",
        "TituloDocumento": "Parecer - Mecanismo Nacional Anticorrupção",
@@ -505,7 +517,15 @@
       }
      ],
      "RemessaRedaccaoFinal": null,
-     "Remessas": null,
+     "Remessas": [
+      {
+       "dataDocumento": "2026-12-02",
+       "dataRemessa": "2026-12-02",
+       "numeroOficio": null,
+       "observacoes": null,
+       "tipoRemessa": "Relatório/Parecer"
+      }
+     ],
      "Sessao": null,
      "Sigla": null,
      "Votacao": null

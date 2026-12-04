@@ -1,5 +1,5 @@
 {
- "DataFimleg": "2026-09-15",
+ "DataFimleg": "2026-09-14",
  "DataInicioleg": "2025-06-03",
  "IniAnexos": [
   {
@@ -432,6 +432,18 @@
        "URL": "https://www.parlamento.pt/Cidadania/Paginas/08_ContributosIniciativasII.aspx?ID_Ini=995"
       },
       {
+       "DataDocumento": "2026-12-02",
+       "TipoDocumento": "Relatório",
+       "TituloDocumento": "Relatório CACDLG",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c304e505453387851304644524578484c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a59573876595445324e7a49324d5749744d7a41794f433030597a6b334c546b78596a51744d54413359544932595467794e7a646c4c6e426b5a673d3d&fich=a167261b-3028-4c97-91b4-107a26a8277e.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2026-12-02",
+       "TipoDocumento": "Nota técnica",
+       "TituloDocumento": "Nota Técnica",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c304e505453387851304644524578484c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764d4463304e7a45344d574574595467334d433030596d4d354c546c684d474974597a646b4e5441334f4463774d4745334c6e426b5a673d3d&fich=0747181a-a870-4bc9-9a0b-c7d5078700a7.pdf&Inline=true"
+      },
+      {
        "DataDocumento": "2026-09-22",
        "TipoDocumento": "Parecer AP",
        "TituloDocumento": "Informação de não emissão de Parecer -  Conselho Superior da Magistratura",
@@ -483,7 +495,15 @@
       }
      ],
      "RemessaRedaccaoFinal": null,
-     "Remessas": null,
+     "Remessas": [
+      {
+       "dataDocumento": "2026-12-02",
+       "dataRemessa": "2026-12-02",
+       "numeroOficio": null,
+       "observacoes": null,
+       "tipoRemessa": "Relatório/Parecer"
+      }
+     ],
      "Sessao": null,
      "Sigla": null,
      "Votacao": null

@@ -97,7 +97,14 @@
      "DatafimApreciacaoPublica": null,
      "DatainicioApreciacaoPublica": null,
      "DistribuicaoSubcomissao": null,
-     "Documentos": null,
+     "Documentos": [
+      {
+       "DataDocumento": "2017-11-22",
+       "TipoDocumento": "Parecer",
+       "TituloDocumento": "Parecer da CAM e Nota Técnica - PJL 537/XIII/2ª (PEV)",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e50545338335130464e4c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738765a4467325a4751355a6a49744e475268597930304d4746684c5749344f5745744e474d334e6d59784d54497a5a546c684c6e426b5a673d3d&fich=d86dd9f2-4dac-40aa-b89a-4c76f1123e9a.pdf&Inline=true"
+      }
+     ],
      "GpAgendamentoPlenario": null,
      "IdComissao": "4530",
      "Legislatura": null,
@@ -372,7 +379,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c32466d595759354d5751344c5749354d574d744e446377595330354f44426c4c5451344d44566c4d6a55784e6d59334f4335775a47593d&fich=afaf91d8-b91c-470a-980e-4805e2516f78.pdf&Inline=true",
+     "anexoNome": "Texto do Parecer"
+    }
+   ],
    "CodigoFase": "173",
    "Comissao": null,
    "DataFase": "2017-06-22",
@@ -395,7 +407,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c324a6d5a6d466b4e544d304c5467354f4751744e475579596930354e546c684c54453559546b794d474a6b4e32566b4f4335775a47593d&fich=bffad534-898d-4e2b-959a-19a920bd7ed8.pdf&Inline=true",
+     "anexoNome": "Texto do Parecer"
+    }
+   ],
    "CodigoFase": "172",
    "Comissao": null,
    "DataFase": "2017-07-24",
@@ -441,7 +458,7 @@
  ],
  "IniId": "41445",
  "IniLeg": "XIII",
- "IniLinkTexto": "",
+ "IniLinkTexto": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a4d30597a5a6a4d544a6b4c546b794d6a63744e4759314d793169596d45334c575933596a6b344f44417a4e7a63785a53356b62324d3d&fich=34c6c12d-9227-4f53-bba7-f7b98803771e.doc&Inline=true",
  "IniNr": "537",
  "IniObs": null,
  "IniSel": "2",

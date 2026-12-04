@@ -115,7 +115,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a566d4e545931593249314c546b33596a59744e444534595331694e575a694c5463305a6a63774e6a49314f5745324d4335775a47593d&fich=5f565cb5-97b6-418a-b5fb-74f706259a60.pdf&Inline=true",
+     "anexoNome": "Nota de admissibilidade"
+    }
+   ],
    "CodigoFase": "10",
    "Comissao": null,
    "DataFase": "2016-10-12",
@@ -433,7 +438,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a597a4d325a6d4e7a497a4c5446684f4455744e4463304e7931685a5445354c5751344e4441354f4449345a44457a597935775a47593d&fich=633ff723-1a85-4747-ae19-d8409828d13c.pdf&Inline=true",
+     "anexoNome": "Texto do Parecer"
+    }
+   ],
    "CodigoFase": "173",
    "Comissao": null,
    "DataFase": "2016-11-07",
@@ -456,7 +466,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c32526b4f54466b4e7a55784c5745795a6d55744e44526a4f433169596a686a4c57526d4d446b314e6d55344e6a5978595335775a47593d&fich=dd91d751-a2fe-44c8-bb8c-df0956e8661a.pdf&Inline=true",
+     "anexoNome": "Texto do Parecer"
+    }
+   ],
    "CodigoFase": "174",
    "Comissao": null,
    "DataFase": "2016-11-07",
@@ -1158,7 +1173,14 @@
      "DatafimApreciacaoPublica": null,
      "DatainicioApreciacaoPublica": null,
      "DistribuicaoSubcomissao": null,
-     "Documentos": null,
+     "Documentos": [
+      {
+       "DataDocumento": "2017-06-08",
+       "TipoDocumento": "Redacção final",
+       "TituloDocumento": "Redação Final da 6ª CEIOP",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e50545338325130564a543141765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e68627938794e444d794d54566c5979307a4f4749774c5451774e5467744f54646a595330355a4441354d7a466a596a63354d5745756347526d&fich=243215ec-38b0-4058-97ca-9d0931cb791a.pdf&Inline=true"
+      }
+     ],
      "GpAgendamentoPlenario": null,
      "IdComissao": "4529",
      "Legislatura": null,

@@ -667,7 +667,7 @@
  },
  "atividades/XIV": {
   "bytes": 2864176,
-  "fetched": "2026-10-20",
+  "fetched": "2026-12-05",
   "keys": [
    "AtividadesGerais",
    "Audicoes",
@@ -678,10 +678,10 @@
    "OrcamentoContasGerencia"
   ],
   "records": 3150,
-  "sha256": "b462056a98b76a62a0cdc9c1dd11350b9914ff627d67e4ce7f68f9ff7eac5457",
-  "stale": true,
-  "stale_reason": "row drop 3150 to 2825",
-  "stale_since": "2026-12-04"
+  "sha256": "1bbc5d27575c66928a870e4f73e5cef6cbb61e79d45187be4210ab53055716fc",
+  "stale": false,
+  "stale_reason": null,
+  "stale_since": null
  },
  "atividades/XV": {
   "bytes": 2465496,
@@ -3867,7 +3867,7 @@
  },
  "intervencoes/XVI": {
   "bytes": 18178272,
-  "fetched": "2026-10-20",
+  "fetched": "2026-12-05",
   "keys": [
    "ActividadeId",
    "ActividadesRelacionadas",
@@ -3893,11 +3893,12 @@
    "TipoDebate",
    "TipoIntervencao"
   ],
-  "records": 6388,
-  "sha256": "642a74698e32955c3a685f799a9bc60770a614b0fea5fabf6e4055551add8069",
-  "stale": true,
-  "stale_reason": "empty file, last good copy had 6388 records",
-  "stale_since": "2026-12-04"
+  "records": 6360,
+  "sha256": "babf2d4d41e751e9f39aa4cac21dc84638cd14ea98b97e2f5b931cccc4e4d40c",
+  "source_records": 6388,
+  "stale": false,
+  "stale_reason": null,
+  "stale_since": null
  },
  "intervencoes/XVII": {
   "bytes": 22908685,

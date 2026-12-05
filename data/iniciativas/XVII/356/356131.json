@@ -1,5 +1,5 @@
 {
- "DataFimleg": "2026-09-15",
+ "DataFimleg": "2026-09-14",
  "DataInicioleg": "2025-06-03",
  "IniAnexos": [
   {
@@ -348,7 +348,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a5a684e54426d4e44466c4c54646c4f574d744e4745324e5331685a6d59344c5749344e6a55354f546c6b596a56694e53356b62324e34&fich=6a50f41e-7e9c-4a65-aff8-b865999db5b5.docx&Inline=true",
+     "anexoNome": "Nota de admissibilidade"
+    }
+   ],
    "CodigoFase": "20",
    "Comissao": null,
    "DataFase": "2026-02-18",

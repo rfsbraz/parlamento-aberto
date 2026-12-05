@@ -40,7 +40,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c3245324e444d355a574d344c5449345a574d744e47566d4e433034593255344c575668597a51785a6a517a4e7a4d315a4335775a47593d&fich=a6439ec8-28ec-4ef4-8ce8-eac41f43735d.pdf&Inline=true",
+     "anexoNome": "Nota de Admissibilidade"
+    }
+   ],
    "CodigoFase": "10",
    "Comissao": null,
    "DataFase": "2019-01-04",
@@ -151,7 +156,32 @@
      "DatafimApreciacaoPublica": null,
      "DatainicioApreciacaoPublica": null,
      "DistribuicaoSubcomissao": null,
-     "Documentos": null,
+     "Documentos": [
+      {
+       "DataDocumento": "2019-01-29",
+       "TipoDocumento": "Pareceres AP",
+       "TituloDocumento": "Parecer - Conselho Superior da Magistratura",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453387851304644524578484c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738765a5755314e324a6a597a6b744f5745345a5330305a6a51324c5467354d574574595446694e5751344f446b794d7a6c6d4c6e426b5a673d3d&fich=ee57bcc9-9a8e-4f46-891a-a1b5d889239f.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2019-02-06",
+       "TipoDocumento": "Pareceres AP",
+       "TituloDocumento": "Parecer - Conselho Superior dos Tribunais Administrativos e Fiscais",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453387851304644524578484c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764e44557a59324e6b596a497459546732595330304e5445774c5749324d6a63744e444668596a6734597a55785a4464694c6e426b5a673d3d&fich=453ccdb2-a86a-4510-b627-41ab88c51d7b.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2019-02-18",
+       "TipoDocumento": "Pareceres AP",
+       "TituloDocumento": "Parecer - Procuradoria-Geral da República (CSMP)",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453387851304644524578484c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764d325a694d6a4a694f4745745a5449354d5330304d574d314c5749314f444d744e6a6c6d4e6a526a596d4e6d4e47526c4c6e426b5a673d3d&fich=3fb22b8a-e291-41c5-b583-69f64cbcf4de.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2019-01-23",
+       "TipoDocumento": "Parecer",
+       "TituloDocumento": "Parecer e Nota Técnica CACDLG",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453387851304644524578484c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a59573876595755794d7a51354e4459744d474a6d4d7930304e7a4d774c574933597a4d745a44497a4f445a6b4f54466c4d6d45354c6e426b5a673d3d&fich=ae234946-0bf3-4730-b7c3-d2386d91e2a9.pdf&Inline=true"
+      }
+     ],
      "GpAgendamentoPlenario": null,
      "IdComissao": "4524",
      "Legislatura": null,

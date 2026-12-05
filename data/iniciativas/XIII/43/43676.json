@@ -1,7 +1,12 @@
 {
  "DataFimleg": "2019-10-24",
  "DataInicioleg": "2018-09-15",
- "IniAnexos": null,
+ "IniAnexos": [
+  {
+   "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c3259784d3259355a4441324c5759774e574d744e44593159793169597a5a6c4c5749304d47566c5a574d794e546b7a597935775a47593d&fich=f13f9d06-f05c-465c-bc6e-b40eeec2593c.pdf&Inline=true",
+   "anexoNome": "A.I.G."
+  }
+ ],
  "IniAutorDeputados": [
   {
    "GP": "Ninsc",
@@ -21,7 +26,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a526d4d57526b597a457a4c5463334d3251744e4463315a5330355a444e6a4c546b785a54466b595749794e7a686d4d7935775a47593d&fich=4f1ddc13-773d-475e-9d3c-91e1dab278f3.pdf&Inline=true",
+     "anexoNome": "Nota de Admissibilidade"
+    }
+   ],
    "CodigoFase": "10",
    "Comissao": null,
    "DataFase": "2019-04-15",
@@ -132,7 +142,14 @@
      "DatafimApreciacaoPublica": null,
      "DatainicioApreciacaoPublica": null,
      "DistribuicaoSubcomissao": null,
-     "Documentos": null,
+     "Documentos": [
+      {
+       "DataDocumento": "2019-06-11",
+       "TipoDocumento": "Parecer",
+       "TituloDocumento": "Parecer e Nota Técnica 14.ª CERTEFP",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453394452564a5552555a514c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a5957387659574d7a4e5745325a6d51744d57526b4d693030596d45794c574a6c4e5745745a4449784d7a45354e5751315a5445334c6e426b5a673d3d&fich=ac35a6fd-1dd2-4ba2-be5a-d213195d5e17.pdf&Inline=true"
+      }
+     ],
      "GpAgendamentoPlenario": null,
      "IdComissao": "5024",
      "Legislatura": null,
@@ -1888,7 +1905,7 @@
  ],
  "IniId": "43676",
  "IniLeg": "XIII",
- "IniLinkTexto": "",
+ "IniLinkTexto": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a63314e545a6c4e5455354c5463304d5749744e44466a4f4331694d6a41304c575134597a51334e7a4d79595749784f53356b62324d3d&fich=7556e559-741b-41c8-b204-d8c47732ab19.doc&Inline=true",
  "IniNr": "1201",
  "IniObs": null,
  "IniSel": "4",

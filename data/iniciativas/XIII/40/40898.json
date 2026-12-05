@@ -750,7 +750,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a4e6a593249344e6a4a684c5756694d546b744e4751324d793034595451354c546779596d4a684f44686c4e7a557a4e4335775a47593d&fich=3ccb862a-eb19-4d63-8a49-82bba88e7534.pdf&Inline=true",
+     "anexoNome": "Texto do Parecer"
+    }
+   ],
    "CodigoFase": "174",
    "Comissao": null,
    "DataFase": "2017-01-24",
@@ -957,7 +962,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c3255305a6a4d7a597a5a684c545134593249744e4749785a5330344e6a41334c54526b4d474d774e444a6b4f4745774f4335775a47593d&fich=e4f33c6a-48cb-4b1e-8607-4d0c042d8a08.pdf&Inline=true",
+     "anexoNome": "Texto do Parecer"
+    }
+   ],
    "CodigoFase": "172",
    "Comissao": null,
    "DataFase": "2017-02-06",

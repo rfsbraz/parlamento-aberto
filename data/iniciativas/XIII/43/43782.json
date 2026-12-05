@@ -21,7 +21,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a4e6b596a5a6d596d55354c5746684d6a63744e4445794e5331694d544e6d4c546335593255314e4451334d6a5a684d5335775a47593d&fich=3db6fbe9-aa27-4125-b13f-79ce544726a1.pdf&Inline=true",
+     "anexoNome": "Carta do Presidente"
+    }
+   ],
    "CodigoFase": "10",
    "Comissao": null,
    "DataFase": "2019-05-27",
@@ -88,7 +93,14 @@
      "DatafimApreciacaoPublica": null,
      "DatainicioApreciacaoPublica": null,
      "DistribuicaoSubcomissao": null,
-     "Documentos": null,
+     "Documentos": [
+      {
+       "DataDocumento": "2019-05-29",
+       "TipoDocumento": "Parecer",
+       "TituloDocumento": "Parecer da Comissão de Negócios Estrangeiros e Comunidades Portuguesas",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453387951303546513141765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e68627938794f444177597a55304f5330345932566b4c5451304e7a557459545577596930784f544533597a41334e6d5930595449756347526d&fich=2800c549-8ced-4475-a50b-1917c076f4a2.pdf&Inline=true"
+      }
+     ],
      "GpAgendamentoPlenario": null,
      "IdComissao": "4525",
      "Legislatura": null,
@@ -330,7 +342,7 @@
  ],
  "IniId": "43782",
  "IniLeg": "XIII",
- "IniLinkTexto": "",
+ "IniLinkTexto": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c3255305a6a4d784f5467354c5463354e5455744e4745794d7931694e6a457a4c54466d4e325a6d4e6d45795a4759794e69356b62324d3d&fich=e4f31989-7955-4a23-b613-1f7ff6a2df26.doc&Inline=true",
  "IniNr": "2176",
  "IniObs": null,
  "IniSel": "4",

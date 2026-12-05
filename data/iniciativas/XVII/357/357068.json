@@ -1,5 +1,5 @@
 {
- "DataFimleg": "2026-09-15",
+ "DataFimleg": "2026-09-14",
  "DataInicioleg": "2025-06-03",
  "IniAnexos": [
   {
@@ -47,7 +47,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c3249784e6a6b324e6d4d354c5749325a444d744e474e6a4d533034596a55354c5445304e7a5135596d45324e4749304e69356b62324e34&fich=b16966c9-b6d3-4cc1-8b59-14749ba64b46.docx&Inline=true",
+     "anexoNome": "Nota de Admissibilidade"
+    }
+   ],
    "CodigoFase": "20",
    "Comissao": null,
    "DataFase": "2026-07-16",
@@ -165,6 +170,47 @@
    "Links": null,
    "ObsFase": "Com conexão à 1.ª",
    "OevId": "1731668",
+   "OevTextId": null,
+   "PcpublicasConjuntas": null,
+   "PeticoesConjuntas": null,
+   "PublicacaoFase": null,
+   "RecursoDeputados": null,
+   "RecursoGP": null,
+   "TextosAprovados": null,
+   "Votacao": null
+  },
+  {
+   "ActId": "82850",
+   "ActividadesConjuntas": null,
+   "AnexosFase": null,
+   "CodigoFase": "190",
+   "Comissao": null,
+   "DataFase": "2026-12-04",
+   "EvtId": "10",
+   "Fase": "Discussão generalidade",
+   "IniciativasConjuntas": [
+    {
+     "autor": "L",
+     "dataEntrada": null,
+     "descTipo": "Projeto de Lei",
+     "id": "377440",
+     "leg": "XVII",
+     "nr": "843",
+     "publicacao": null,
+     "sel": "2",
+     "tipo": "J",
+     "titulo": "Reforça a prevenção de conflitos de interesses dos membros do Governo quanto a instrumentos financeiros e cria o registo público de impedimentos e escusas "
+    }
+   ],
+   "Intervencoesdebates": [
+    {
+     "dataReuniaoPlenaria": "2026-12-04",
+     "oradores": null
+    }
+   ],
+   "Links": null,
+   "ObsFase": null,
+   "OevId": "1754731",
    "OevTextId": null,
    "PcpublicasConjuntas": null,
    "PeticoesConjuntas": null,

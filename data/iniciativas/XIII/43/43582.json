@@ -15,7 +15,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a566a4f47557a596a67794c5451324d6d45744e4759775a693168596a41324c5441354e44686a4d57566a4e544d324d5335775a47593d&fich=5c8e3b82-462a-4f0f-ab06-0948c1ec5361.pdf&Inline=true",
+     "anexoNome": "Nota de Admissibilidade"
+    }
+   ],
    "CodigoFase": "10",
    "Comissao": null,
    "DataFase": "2019-03-19",
@@ -149,7 +154,44 @@
      "DatafimApreciacaoPublica": null,
      "DatainicioApreciacaoPublica": null,
      "DistribuicaoSubcomissao": null,
-     "Documentos": null,
+     "Documentos": [
+      {
+       "DataDocumento": "2019-04-29",
+       "TipoDocumento": "Parecer",
+       "TituloDocumento": "Contributo da AdC - Autoridade da Concorrência",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453383151303947545545765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e68627938784f5759334f574a694e43316c5a6d4a684c54526b4d6a41744f444d35596930344f446b794d7a45355a6d52694d4463756347526d&fich=19f79bb4-efba-4d20-839b-8892319fdb07.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2019-04-05",
+       "TipoDocumento": "Parecer",
+       "TituloDocumento": "Contributo da AEM - Associação de Empresas Emitentes de Valores Cotados em Mercado",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453383151303947545545765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e68627938775a5745315a54646c4d7930354e5455774c54526d4e324974595751324d793032597a457a4e54646c4d6a6b31596a63756347526d&fich=0ea5e7e3-9550-4f7b-ad63-6c1357e295b7.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2019-04-23",
+       "TipoDocumento": "Parecer",
+       "TituloDocumento": "Contributo da APS - Associação Portuguesa de Seguradores",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453383151303947545545765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e686279396d595463324e5755314d7930344d54426b4c5451784e5751744f57466a4d5330784e6d56694f474532596a6b315a4455756347526d&fich=fa765e53-810d-415d-9ac1-16eb8a6b95d5.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2019-05-15",
+       "TipoDocumento": "Parecer",
+       "TituloDocumento": "Contributo da Comissão de Concorrência da ICC Portugal",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453383151303947545545765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e68627939684e4463794f544e6c4d69307a4d47557a4c5451324e6a67744f4455314e69316d597a67335a4441304e4751344d5467756347526d&fich=a47293e2-30e3-4668-8556-fc87d044d818.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2019-06-05",
+       "TipoDocumento": "Nota técnica",
+       "TituloDocumento": "Nota Técnica",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453383151303947545545765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e68627938304e7a49334d6a466b4f5330324f5755354c5451304e7a41744f5445315a6930354f4755784f444d3359544a6b4e6a45756347526d&fich=472721d9-69e9-4470-915f-98e1837a2d61.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2019-06-05",
+       "TipoDocumento": "Parecer",
+       "TituloDocumento": "Parecer",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453383151303947545545765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e686279396d4d7a63354f4745314e433079596a417a4c545130596a49744f475131595330324e7a6b784e6a5a69595445785a6a41756347526d&fich=f3798a54-2b03-44b2-8d5a-679166ba11f0.pdf&Inline=true"
+      }
+     ],
      "GpAgendamentoPlenario": null,
      "IdComissao": "4528",
      "Legislatura": null,

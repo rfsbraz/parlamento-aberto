@@ -1,5 +1,5 @@
 {
- "DataFimleg": "2026-09-15",
+ "DataFimleg": "2026-09-14",
  "DataInicioleg": "2025-06-03",
  "IniAnexos": [
   {
@@ -70,7 +70,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a49345a546b785a5463344c5463305a4745744e445a694d6931694d474e6b4c54593559574d3059575978597a4e694e69356b62324e34&fich=28e91e78-74da-46b2-b0cd-69ac4af1c3b6.docx&Inline=true",
+     "anexoNome": "Nota de Admissibilidade"
+    }
+   ],
    "CodigoFase": "20",
    "Comissao": null,
    "DataFase": "2026-05-28",
@@ -120,6 +125,18 @@
        "TipoDocumento": "Link",
        "TituloDocumento": "Contributos - Consulta Pública",
        "URL": "https://www.parlamento.pt/Cidadania/Paginas/08_ContributosIniciativasII.aspx?ID_Ini=889"
+      },
+      {
+       "DataDocumento": "2026-06-12",
+       "TipoDocumento": "Nota técnica",
+       "TituloDocumento": "Nota Técnica",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c304e5054533833513046515a584d765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e68627938355a474a695a44466b4d7931684f4745774c5451344d5455744f5759785a6930354e6d5a684d5463314d5751784f5449756347526d&fich=9dbbd1d3-a8a0-4815-9f1f-96fa1751d192.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2026-07-01",
+       "TipoDocumento": "Relatório",
+       "TituloDocumento": "Relatório",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c304e5054533833513046515a584d765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e68627938314d5756694d544e684e43316a4f4749354c5451334d6a67744f575a6d595330324d6a4a6a5a444d354e5745315a6a51756347526d&fich=51eb13a4-c8b9-4728-9ffa-622cd395a5f4.pdf&Inline=true"
       }
      ],
      "GpAgendamentoPlenario": null,
@@ -159,6 +176,71 @@
    "Links": null,
    "ObsFase": null,
    "OevId": "1729710",
+   "OevTextId": null,
+   "PcpublicasConjuntas": null,
+   "PeticoesConjuntas": null,
+   "PublicacaoFase": null,
+   "RecursoDeputados": null,
+   "RecursoGP": null,
+   "TextosAprovados": null,
+   "Votacao": null
+  },
+  {
+   "ActId": "82842",
+   "ActividadesConjuntas": null,
+   "AnexosFase": null,
+   "CodigoFase": "190",
+   "Comissao": null,
+   "DataFase": "2026-12-04",
+   "EvtId": "10",
+   "Fase": "Discussão generalidade",
+   "IniciativasConjuntas": [
+    {
+     "autor": "JPP",
+     "dataEntrada": null,
+     "descTipo": "Projeto de Resolução",
+     "id": "377409",
+     "leg": "XVII",
+     "nr": "1349",
+     "publicacao": null,
+     "sel": "2",
+     "tipo": "R",
+     "titulo": "Recomenda ao Governo a criação de um programa de apoio à regularização e à adequação ambiental das pequenas e médias explorações pecuárias"
+    },
+    {
+     "autor": "L",
+     "dataEntrada": null,
+     "descTipo": "Projeto de Resolução",
+     "id": "377418",
+     "leg": "XVII",
+     "nr": "1356",
+     "publicacao": null,
+     "sel": "2",
+     "tipo": "R",
+     "titulo": "Recomenda a valorização dos efluentes agropecuários para apoiar a transição energética"
+    },
+    {
+     "autor": "PAN",
+     "dataEntrada": null,
+     "descTipo": "Projeto de Resolução",
+     "id": "377438",
+     "leg": "XVII",
+     "nr": "1363",
+     "publicacao": null,
+     "sel": "2",
+     "tipo": "R",
+     "titulo": "Pela salvaguarda ambiental na regularização das explorações pecuárias e por uma gestão adequada dos efluentes pecuários"
+    }
+   ],
+   "Intervencoesdebates": [
+    {
+     "dataReuniaoPlenaria": "2026-12-04",
+     "oradores": null
+    }
+   ],
+   "Links": null,
+   "ObsFase": null,
+   "OevId": "1754723",
    "OevTextId": null,
    "PcpublicasConjuntas": null,
    "PeticoesConjuntas": null,

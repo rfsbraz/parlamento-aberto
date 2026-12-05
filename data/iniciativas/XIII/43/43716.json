@@ -1,7 +1,12 @@
 {
  "DataFimleg": "2019-10-24",
  "DataInicioleg": "2018-09-15",
- "IniAnexos": null,
+ "IniAnexos": [
+  {
+   "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c3259355a4455324f5751314c54566b593255744e4749774e4330344e44466a4c5441334e4455784d6d5a694d574e69597935775a47593d&fich=f9d569d5-5dce-4b04-841c-074512fb1cbc.pdf&Inline=true",
+   "anexoNome": "A.I.G."
+  }
+ ],
  "IniAutorDeputados": null,
  "IniAutorGruposParlamentares": null,
  "IniAutorOutros": {
@@ -15,7 +20,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a64684f546c684d57466b4c574d34597a41744e47526a5a4330344d57466d4c54526b4e3259774e475a684d5751785a4335775a47593d&fich=7a99a1ad-c8c0-4dcd-81af-4d7f04fa1d1d.pdf&Inline=true",
+     "anexoNome": "Nota de Admissibilidade"
+    }
+   ],
    "CodigoFase": "10",
    "Comissao": null,
    "DataFase": "2019-04-30",
@@ -126,7 +136,14 @@
      "DatafimApreciacaoPublica": null,
      "DatainicioApreciacaoPublica": null,
      "DistribuicaoSubcomissao": null,
-     "Documentos": null,
+     "Documentos": [
+      {
+       "DataDocumento": "2019-06-06",
+       "TipoDocumento": "Parecer",
+       "TituloDocumento": "Parecer da CAM e Nota Técnica - PPL 198/XIII/4ª (GOV)",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e50545338335130464e4c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764d4463304e7a51774e4759744d6d55774f4330305a444e6a4c546b354f546774596d59324e6a63774f57526b596a45344c6e426b5a673d3d&fich=0747404f-2e08-4d3c-9998-bf66709ddb18.pdf&Inline=true"
+      }
+     ],
      "GpAgendamentoPlenario": null,
      "IdComissao": "4530",
      "Legislatura": null,
@@ -938,7 +955,14 @@
      "DatafimApreciacaoPublica": null,
      "DatainicioApreciacaoPublica": null,
      "DistribuicaoSubcomissao": null,
-     "Documentos": null,
+     "Documentos": [
+      {
+       "DataDocumento": "2019-06-28",
+       "TipoDocumento": "Redacção final",
+       "TituloDocumento": "Redação Final - PPL 198/XIII/4ª (GOV)",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e50545338335130464e4c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a59573876595745334d446c6c4f4463744f474d794d6930304e4463314c54686d4f5749744d4451344d5449784f47526b4f5451794c6e426b5a673d3d&fich=aa709e87-8c22-4475-8f9b-0481218dd942.pdf&Inline=true"
+      }
+     ],
      "GpAgendamentoPlenario": null,
      "IdComissao": "4530",
      "Legislatura": null,
@@ -1138,7 +1162,7 @@
  ],
  "IniId": "43716",
  "IniLeg": "XIII",
- "IniLinkTexto": "",
+ "IniLinkTexto": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a63344d6a6733595449784c544d304e4451744e4451794d6931694d444a6c4c5745335a5467344e6a51324d7a51325a43356b62324d3d&fich=78287a21-3444-4422-b02e-a7e88646346d.doc&Inline=true",
  "IniNr": "198",
  "IniObs": null,
  "IniSel": "4",

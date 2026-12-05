@@ -1284,7 +1284,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c3259314d545a6a5a6d51794c5467324e3259744e44466c59693168596a67344c54517a4e324d305a6a5a6b59574935595335775a47593d&fich=f516cfd2-867f-41eb-ab88-437c4f6dab9a.pdf&Inline=true",
+     "anexoNome": "Texto do Parecer"
+    }
+   ],
    "CodigoFase": "175",
    "Comissao": null,
    "DataFase": "2019-01-22",
@@ -1307,7 +1312,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c3245795954466d4f4459344c575935595451744e474a684e693034596a45304c54646a4d5459354f4459345a5459774d7935775a47593d&fich=a2a1f868-f9a4-4ba6-8b14-7c169868e603.pdf&Inline=true",
+     "anexoNome": "Texto do Parecer"
+    }
+   ],
    "CodigoFase": "174",
    "Comissao": null,
    "DataFase": "2019-02-12",
@@ -1330,7 +1340,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a6b324f57457a4d7a59794c5455785a6d4d744e444579596931684e4445774c546c6a4f54566c4d444a6d5a6a52695a6935775a47593d&fich=969a3362-51fc-412b-a410-9c95e02ff4bf.pdf&Inline=true",
+     "anexoNome": "Texto do Parecer"
+    }
+   ],
    "CodigoFase": "172",
    "Comissao": null,
    "DataFase": "2019-04-30",
@@ -1545,7 +1560,20 @@
      "DatafimApreciacaoPublica": null,
      "DatainicioApreciacaoPublica": null,
      "DistribuicaoSubcomissao": null,
-     "Documentos": null,
+     "Documentos": [
+      {
+       "DataDocumento": "2019-08-02",
+       "TipoDocumento": "Redacção final",
+       "TituloDocumento": "Proposta de Decreto",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e50545338784d554e4254315245554578494c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738765a6a49794f445532596d55744d7a557a4e6930304d324d344c5468694e6d49744f4751784e6a6b7a4d5467315a474d794c6d527659773d3d&fich=f22856be-3536-43c8-8b6b-8d1693185dc2.doc&Inline=true"
+      },
+      {
+       "DataDocumento": "2019-08-02",
+       "TipoDocumento": "Redacção final",
+       "TituloDocumento": "Redação Final - Trâmites",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e50545338784d554e4254315245554578494c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738765a574e6a4e545930596a41744d7a4e6c597930304e6d4d794c54686859575174596a41794d444d334f575930596a4e6d4c6e426b5a673d3d&fich=ecc564b0-33ec-46c2-8aad-b020379f4b3f.pdf&Inline=true"
+      }
+     ],
      "GpAgendamentoPlenario": null,
      "IdComissao": "4534",
      "Legislatura": null,

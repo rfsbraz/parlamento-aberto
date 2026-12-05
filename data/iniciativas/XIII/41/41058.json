@@ -21,7 +21,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a67324d325930595451324c546b314d4463744e4445335a6931694d6d4a694c545a6c4d4749344e4759304f544d334d5335775a47593d&fich=863f4a46-9507-417f-b2bb-6e0b84f49371.pdf&Inline=true",
+     "anexoNome": "Carta do Presidente da República"
+    }
+   ],
    "CodigoFase": "10",
    "Comissao": null,
    "DataFase": "2017-03-01",
@@ -109,7 +114,14 @@
      "DatafimApreciacaoPublica": null,
      "DatainicioApreciacaoPublica": null,
      "DistribuicaoSubcomissao": null,
-     "Documentos": null,
+     "Documentos": [
+      {
+       "DataDocumento": "2017-03-14",
+       "TipoDocumento": "Parecer",
+       "TituloDocumento": "Parecer  da Comissão de Neg. Estrangeiros e Comunidades Portuguesas",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453387951303546513141765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e68627938314e32566b4e324d334f5331684e6d4e6c4c5451324f575174596a45774f5330324f544a6c4d6a49774e7a526a4d4755756347526d&fich=57ed7c79-a6ce-469d-b109-692e22074c0e.pdf&Inline=true"
+      }
+     ],
      "GpAgendamentoPlenario": null,
      "IdComissao": "4525",
      "Legislatura": null,
@@ -372,7 +384,7 @@
  ],
  "IniId": "41058",
  "IniLeg": "XIII",
- "IniLinkTexto": "",
+ "IniLinkTexto": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c325532597a4e6d4d44417a4c5455774e5445744e446c684d4330344f4749304c5452684f44566b4d4463784e7a526c5979356b62324d3d&fich=e6c3f003-5051-49a0-88b4-4a85d07174ec.doc&Inline=true",
  "IniNr": "687",
  "IniObs": null,
  "IniSel": "2",

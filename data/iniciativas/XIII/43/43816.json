@@ -1,7 +1,12 @@
 {
  "DataFimleg": "2019-10-24",
  "DataInicioleg": "2018-09-15",
- "IniAnexos": null,
+ "IniAnexos": [
+  {
+   "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a63354e7a41354f4745344c54553359324d744e47466a4f5331684d544d354c5749354e6a55334e6a4e6b4f574a684d5335775a47593d&fich=797098a8-57cc-4ac9-a139-b965763d9ba1.pdf&Inline=true",
+   "anexoNome": "A.I.G."
+  }
+ ],
  "IniAutorDeputados": [
   {
    "GP": "BE",
@@ -249,7 +254,14 @@
      "DatafimApreciacaoPublica": null,
      "DatainicioApreciacaoPublica": null,
      "DistribuicaoSubcomissao": null,
-     "Documentos": null,
+     "Documentos": [
+      {
+       "DataDocumento": "2019-07-02",
+       "TipoDocumento": "Parecer",
+       "TituloDocumento": "Parecer da CAM - PJL 1225/XIII/4ª (BE)",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e50545338335130464e4c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764d474e6b595749344d574574595459354d43303059575a6d4c5745344d6a4d744d7a63344e6d526b4f5463305a6a6b794c6e426b5a673d3d&fich=0cdab81a-a690-4aff-a823-3786dd974f92.pdf&Inline=true"
+      }
+     ],
      "GpAgendamentoPlenario": null,
      "IdComissao": "4530",
      "Legislatura": null,
@@ -861,7 +873,7 @@
  ],
  "IniId": "43816",
  "IniLeg": "XIII",
- "IniLinkTexto": "",
+ "IniLinkTexto": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a6c695954457a4d575a694c5759794f4445744e4451355a5330354d574d314c5463355a444578595751774d446c694d79356b62324d3d&fich=9ba131fb-f281-449e-91c5-79d11ad009b3.doc&Inline=true",
  "IniNr": "1225",
  "IniObs": null,
  "IniSel": "4",

@@ -1,7 +1,12 @@
 {
  "DataFimleg": null,
  "DataInicioleg": "2026-09-15",
- "IniAnexos": null,
+ "IniAnexos": [
+  {
+   "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a68684e6d59334d5756684c575132597a63744e44426a4d7930354e4463324c546b335a574e694d44457a4d7a59324e6935775a47593d&fich=8a6f71ea-d6c7-40c3-9476-97ecb0133666.pdf&Inline=true",
+   "anexoNome": "A.I.G"
+  }
+ ],
  "IniAutorDeputados": [
   {
    "GP": "CH",
@@ -339,11 +344,139 @@
    "RecursoGP": null,
    "TextosAprovados": null,
    "Votacao": null
+  },
+  {
+   "ActId": "82829",
+   "ActividadesConjuntas": null,
+   "AnexosFase": null,
+   "CodigoFase": "190",
+   "Comissao": null,
+   "DataFase": "2026-12-03",
+   "EvtId": "10",
+   "Fase": "Discussão generalidade",
+   "IniciativasConjuntas": [
+    {
+     "autor": "PCP",
+     "dataEntrada": null,
+     "descTipo": "Projeto de Resolução",
+     "id": "377194",
+     "leg": "XVII",
+     "nr": "1235",
+     "publicacao": null,
+     "sel": "2",
+     "tipo": "R",
+     "titulo": "Aumento do Salário Mínimo Nacional"
+    },
+    {
+     "autor": "PSD",
+     "dataEntrada": null,
+     "descTipo": "Projeto de Resolução",
+     "id": "377411",
+     "leg": "XVII",
+     "nr": "1351",
+     "publicacao": null,
+     "sel": "2",
+     "tipo": "R",
+     "titulo": "Pelo reforço dos rendimentos, com enfoque no salário mínimo e no salário médio"
+    },
+    {
+     "autor": "L",
+     "dataEntrada": null,
+     "descTipo": "Projeto de Resolução",
+     "id": "377416",
+     "leg": "XVII",
+     "nr": "1355",
+     "publicacao": null,
+     "sel": "2",
+     "tipo": "R",
+     "titulo": "Aumento do Salário Mínimo Nacional para 1010 euros\n"
+    },
+    {
+     "autor": "BE",
+     "dataEntrada": null,
+     "descTipo": "Projeto de Resolução",
+     "id": "377447",
+     "leg": "XVII",
+     "nr": "1369",
+     "publicacao": null,
+     "sel": "2",
+     "tipo": "R",
+     "titulo": "Aumento do Salário Mínimo Nacional"
+    }
+   ],
+   "Intervencoesdebates": [
+    {
+     "dataReuniaoPlenaria": "2026-12-03",
+     "oradores": null
+    }
+   ],
+   "Links": null,
+   "ObsFase": null,
+   "OevId": "1754712",
+   "OevTextId": null,
+   "PcpublicasConjuntas": null,
+   "PeticoesConjuntas": null,
+   "PublicacaoFase": null,
+   "RecursoDeputados": null,
+   "RecursoGP": null,
+   "TextosAprovados": null,
+   "Votacao": null
+  },
+  {
+   "ActId": null,
+   "ActividadesConjuntas": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c3245334d3255784d6d566d4c5463304e5445744e445a6c4f4331685a6a4e694c5751795a6d4d3559324577596a49784e53356b62324e34&fich=a73e12ef-7451-46e8-af3b-d2fc9ca0b215.docx&Inline=true",
+     "anexoNome": "Nota de Admissibilidade"
+    }
+   ],
+   "CodigoFase": "20",
+   "Comissao": null,
+   "DataFase": "2026-12-03",
+   "EvtId": "2",
+   "Fase": "Admissão",
+   "IniciativasConjuntas": null,
+   "Intervencoesdebates": null,
+   "Links": null,
+   "ObsFase": "Despacho PAR: Ressalvando os limites da norma Travão",
+   "OevId": "1754764",
+   "OevTextId": null,
+   "PcpublicasConjuntas": null,
+   "PeticoesConjuntas": null,
+   "PublicacaoFase": null,
+   "RecursoDeputados": null,
+   "RecursoGP": null,
+   "TextosAprovados": null,
+   "Votacao": null
+  },
+  {
+   "ActId": null,
+   "ActividadesConjuntas": null,
+   "AnexosFase": null,
+   "CodigoFase": "21",
+   "Comissao": null,
+   "DataFase": "2026-12-04",
+   "EvtId": "3",
+   "Fase": "Anúncio",
+   "IniciativasConjuntas": null,
+   "Intervencoesdebates": null,
+   "Links": null,
+   "ObsFase": null,
+   "OevId": "1754765",
+   "OevTextId": null,
+   "PcpublicasConjuntas": null,
+   "PeticoesConjuntas": null,
+   "PublicacaoFase": null,
+   "RecursoDeputados": null,
+   "RecursoGP": null,
+   "TextosAprovados": null,
+   "Votacao": null
   }
  ],
  "IniId": "377429",
  "IniLeg": "XVII",
- "IniLinkTexto": "",
+ "IniLinkTexto": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a41304e7a466a5a6a63314c5755334d7a6b744e444a6d4d433034596a646c4c546b774f54686a4d546b784d6d56684e79356b62324e34&fich=0471cf75-e739-42f0-8b7e-9098c1912ea7.docx&Inline=true",
  "IniNr": "838",
  "IniObs": null,
  "IniSel": "2",

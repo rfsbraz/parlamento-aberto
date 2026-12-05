@@ -70,7 +70,16 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c3245354e6a56684d325a6c4c545a69596a6b744e4755795a69316959324e694c5459324d4451314d6d59355a4467344f53356b62324e34&fich=a965a3fe-6bb9-4e2f-bccb-660452f9d889.docx&Inline=true",
+     "anexoNome": "Nota de admissibilidade"
+    },
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a497a4e6d51345a444a6d4c5446684d324d744e446b7a4f433034597a6c6a4c5455324d3259305a4759324e5441345a4335775a47593d&fich=236d8d2f-1a3c-4938-8c9c-563f4df6508d.pdf&Inline=true",
+     "anexoNome": "Despacho n.º 318-XVII"
+    }
+   ],
    "CodigoFase": "20",
    "Comissao": null,
    "DataFase": "2026-09-29",
@@ -114,7 +123,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a4d324e6d5a6d4d4749794c5463335a4445744e446b334e4330344d6a56684c546b78596a557a4d6d51355a4755344d5335775a47593d&fich=366ff0b2-77d1-4974-825a-91b532d9de81.pdf&Inline=true",
+     "anexoNome": "Oficio de Conexão à 13.ª Comissão"
+    }
+   ],
    "CodigoFase": "180",
    "Comissao": [
     {
@@ -135,7 +149,14 @@
      "DatafimApreciacaoPublica": null,
      "DatainicioApreciacaoPublica": null,
      "DistribuicaoSubcomissao": null,
-     "Documentos": null,
+     "Documentos": [
+      {
+       "DataDocumento": "2026-10-28",
+       "TipoDocumento": "Parecer AP",
+       "TituloDocumento": "Parecer - Comissão Nacional de Proteção de Dados",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c304e505453387851304644524578484c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764e44566d5957566c597a41745a47466c4e693030595452684c574931596a4d745957526c4e7a45314d6a68694d4745784c6e426b5a673d3d&fich=45faeec0-dae6-4a4a-b5b3-ade71528b0a1.pdf&Inline=true"
+      }
+     ],
      "GpAgendamentoPlenario": null,
      "IdComissao": "8447",
      "Legislatura": null,
@@ -253,6 +274,12 @@
        "TipoDocumento": "Parecer AP",
        "TituloDocumento": "Parecer ANAFRE",
        "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c304e50545338784d304e535256424d4c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764d7a6334595467314f475974596a59334d6930304e7a4d334c546868597a59744d47526a5957466a5a5463784d7a597a4c6e426b5a673d3d&fich=378a858f-b672-4737-8ac6-0dcaace71363.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2026-12-04",
+       "TipoDocumento": "Nota técnica",
+       "TituloDocumento": "Nota Técnica",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c304e50545338784d304e535256424d4c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764f5751334d5455335a5749744d444a6a4d6930304d32566a4c546c695a6a59744e5749794d444d334e6a56685a4451784c6e426b5a673d3d&fich=9d7157eb-02c2-43ec-9bf6-5b203765ad41.pdf&Inline=true"
       }
      ],
      "GpAgendamentoPlenario": null,
@@ -270,6 +297,10 @@
       {
        "link": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c304e50545338784d304e535256424d4c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764d546333596d56694e3255744d4755324d693030597a45314c5749315a6d59744d324a6d4e54566a4f574e694e6a45354c6e426b5a673d3d&fich=177beb7e-0e62-4c15-b5ff-3bf55c9cb619.pdf&Inline=true",
        "nome": "Associação Nacional de Freguesias (ANAFRE) em 2026-11-09"
+      },
+      {
+       "link": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c304e50545338784d304e535256424d4c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764f5751324e47513559546b744e6a6c6c5a6930305a54686a4c57497a4e575974597a46684e6d5a6a596a45334d5745354c6e426b5a673d3d&fich=9d64d9a9-69ef-4e8c-b35f-c1a6fcb171a9.pdf&Inline=true",
+       "nome": "Associação Nacional de Assembleias Municipais (ANAM) em 2026-11-30"
       },
       {
        "link": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c304e50545338784d304e535256424d4c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a59573876597a63775a6d59324d7a63744e6a673359693030596d51324c57466d4d7a4d744d6a4d324f5445304e7a52684f4467784c6e426b5a673d3d&fich=c70ff637-687b-4bd6-af33-23691474a881.pdf&Inline=true",
@@ -310,7 +341,7 @@
        "nome": "Associação Nacional de Freguesias (ANAFRE) em 2026-10-28"
       },
       {
-       "link": "",
+       "link": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c304e50545338784d304e535256424d4c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764f5751324e47513559546b744e6a6c6c5a6930305a54686a4c57497a4e575974597a46684e6d5a6a596a45334d5745354c6e426b5a673d3d&fich=9d64d9a9-69ef-4e8c-b35f-c1a6fcb171a9.pdf&Inline=true",
        "nome": "Associação Nacional de Assembleias Municipais (ANAM) em 2026-10-28"
       },
       {

@@ -731,7 +731,16 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c3259345a54566c4f5441334c5449314e4449744e4463794d7931694d5459784c54526d597a517a5a57566a5a4463784d7935775a47593d&fich=f8e5e907-2542-4723-b161-4fc43eecd713.pdf&Inline=true",
+     "anexoNome": "Propostas de Alteração (BE)"
+    },
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a4a694e544a6d4f5759344c54646b5a5755744e44426a4d5330344d4441794c5749314d546b315a47566a5a5451354d7935775a47593d&fich=2b52f9f8-7dee-40c1-8002-b5195dece493.pdf&Inline=true",
+     "anexoNome": "Propostas de Alteração (PSD)"
+    }
+   ],
    "CodigoFase": "260",
    "Comissao": null,
    "DataFase": "2019-04-12",
@@ -775,7 +784,14 @@
      "DatafimApreciacaoPublica": null,
      "DatainicioApreciacaoPublica": null,
      "DistribuicaoSubcomissao": null,
-     "Documentos": null,
+     "Documentos": [
+      {
+       "DataDocumento": "2019-07-19",
+       "TipoDocumento": "Relatório",
+       "TituloDocumento": "Relatório Discussão Votação da 9.ª CS",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453383551314d765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e68627938314d7a4a6a597a6c6a5a69316d4e6a4a6c4c54526c4d6d45744f54686b4d43316b4d6d52685a6d51344e5452684e5463756347526d&fich=532cc9cf-f62e-4e2a-98d0-d2dafd854a57.pdf&Inline=true"
+      }
+     ],
      "GpAgendamentoPlenario": null,
      "IdComissao": "4532",
      "Legislatura": null,
@@ -902,7 +918,7 @@
  ],
  "IniId": "43542",
  "IniLeg": "XIII",
- "IniLinkTexto": "",
+ "IniLinkTexto": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a51334e6a55324d6a4e6a4c5759304d4755744e4751324e4331684d6a4e694c5751354e6a6c6b597a646b4d4755304f43356b62324d3d&fich=4765623c-f40e-4d64-a23b-d969dc7d0e48.doc&Inline=true",
  "IniNr": "125",
  "IniObs": null,
  "IniSel": "4",

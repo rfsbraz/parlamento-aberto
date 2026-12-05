@@ -1,7 +1,12 @@
 {
  "DataFimleg": "2019-10-24",
  "DataInicioleg": "2018-09-15",
- "IniAnexos": null,
+ "IniAnexos": [
+  {
+   "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a6b774d6a4d35597a646a4c574d7a596a63744e4759344e7930344e6a67784c5441314d325931597a466a5a44497a4e7935775a47593d&fich=90239c7c-c3b7-4f87-8681-053f5c1cd237.pdf&Inline=true",
+   "anexoNome": "Protocolo PT"
+  }
+ ],
  "IniAutorDeputados": null,
  "IniAutorGruposParlamentares": null,
  "IniAutorOutros": {
@@ -149,7 +154,14 @@
      "DatafimApreciacaoPublica": null,
      "DatainicioApreciacaoPublica": null,
      "DistribuicaoSubcomissao": null,
-     "Documentos": null,
+     "Documentos": [
+      {
+       "DataDocumento": "2018-12-20",
+       "TipoDocumento": "Parecer",
+       "TituloDocumento": "Parecer da Comissão de Negócios Estrangeiros e Comunidades Portuguesas",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453387951303546513141765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e68627939684d6d59314d446c694e4331694e6a4d354c54526c5a446774596a55324d4330345a6d5a684d7a49785a54526b4e444d756347526d&fich=a2f509b4-b639-4ed8-b560-8ffa321e4d43.pdf&Inline=true"
+      }
+     ],
      "GpAgendamentoPlenario": null,
      "IdComissao": "4525",
      "Legislatura": null,
@@ -370,7 +382,7 @@
  ],
  "IniId": "43017",
  "IniLeg": "XIII",
- "IniLinkTexto": "",
+ "IniLinkTexto": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a56685a4449344e445a6d4c5745334d474d744e4467315a6931694d5755304c544d794d5451774d4455794d5459305969356b62324d3d&fich=5ad2846f-a70c-485f-b1e4-32140052164b.doc&Inline=true",
  "IniNr": "76",
  "IniObs": null,
  "IniSel": "4",

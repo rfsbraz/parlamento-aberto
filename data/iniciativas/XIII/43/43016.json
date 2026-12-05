@@ -1,7 +1,16 @@
 {
  "DataFimleg": "2019-10-24",
  "DataInicioleg": "2018-09-15",
- "IniAnexos": null,
+ "IniAnexos": [
+  {
+   "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c32597a5a6d45794d6d59774c5745344e474d744e4467315a4331685a6d5a694c5755335a5463784d6d466b5a4749794d4335775a47593d&fich=f3fa22f0-a84c-485d-affb-e7e712addb20.pdf&Inline=true",
+   "anexoNome": "Emendas ING"
+  },
+  {
+   "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c3245344f5441315954686a4c5455315a5745744e446c6b4f4331684f5755304c5441345a54566c595463344e5467775a4335775a47593d&fich=a8905a8c-55ea-49d8-a9e4-08e5ea78580d.pdf&Inline=true",
+   "anexoNome": "Emendas PT"
+  }
+ ],
  "IniAutorDeputados": null,
  "IniAutorGruposParlamentares": null,
  "IniAutorOutros": {
@@ -149,7 +158,14 @@
      "DatafimApreciacaoPublica": null,
      "DatainicioApreciacaoPublica": null,
      "DistribuicaoSubcomissao": null,
-     "Documentos": null,
+     "Documentos": [
+      {
+       "DataDocumento": "2018-11-21",
+       "TipoDocumento": "Parecer",
+       "TituloDocumento": "Parecer da Comissão de Negócios Estrangeiros e Comunidades Portuguesas",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453387951303546513141765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e68627938784f5451784d4445774f4330304f4449344c545178593245745954426a5a5330795a544d7a4d6a49334e7a646a4e6d49756347526d&fich=19410108-4828-41ca-a0ce-2e3322777c6b.pdf&Inline=true"
+      }
+     ],
      "GpAgendamentoPlenario": null,
      "IdComissao": "4525",
      "Legislatura": null,
@@ -412,7 +428,7 @@
  ],
  "IniId": "43016",
  "IniLeg": "XIII",
- "IniLinkTexto": "",
+ "IniLinkTexto": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a49794d54637a595441344c545a6d4d4759744e4756694e4330355a6d46684c546c684e6a63335a54517a4e5751315a53356b62324d3d&fich=22173a08-6f0f-4eb4-9faa-9a677e435d5e.doc&Inline=true",
  "IniNr": "75",
  "IniObs": null,
  "IniSel": "4",

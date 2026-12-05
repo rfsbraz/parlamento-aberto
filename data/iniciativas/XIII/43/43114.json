@@ -503,7 +503,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a45775a4463334d324d774c54597a4d6a51744e4445305a5331684f5755344c5442685a44526b4d7a63315a6a4d7a4d4335775a47593d&fich=10d773c0-6324-414e-a9e8-0ad4d375f330.pdf&Inline=true",
+     "anexoNome": "Texto do Parecer"
+    }
+   ],
    "CodigoFase": "172",
    "Comissao": null,
    "DataFase": "2018-11-20",
@@ -1356,7 +1361,32 @@
      "DatafimApreciacaoPublica": null,
      "DatainicioApreciacaoPublica": null,
      "DistribuicaoSubcomissao": null,
-     "Documentos": null,
+     "Documentos": [
+      {
+       "DataDocumento": "2019-07-03",
+       "TipoDocumento": "Outro",
+       "TituloDocumento": "Guião com as votações indiciárias",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e50545338784d554e4254315245554578494c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a59573876596d45345a44526c4d4459744d54426b5a6930304d4749774c5745314e54497459546b7a5a6d497a595745344e4445314c6e426b5a673d3d&fich=ba8d4e06-10df-40b0-a552-a93fb3aa8415.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2019-09-30",
+       "TipoDocumento": "Outro",
+       "TituloDocumento": "Lei Bases Habitação - Português / Inglês",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e50545338784d554e4254315245554578494c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764d4751334f4745324d5755744e5459344d4330304d5463344c5745784d6d51745a44466d4e474d344e446b775a4449324c6e426b5a673d3d&fich=0d78a61e-5680-4178-a12d-d1f4c8490d26.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2019-07-03",
+       "TipoDocumento": "Relatório",
+       "TituloDocumento": "Relatório da Nova Apreciação / Especialidade",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e50545338784d554e4254315245554578494c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a59573876597a646c5a574d7a596d4d744e6d5a6d4d7930304f444d794c546c6c4e6a45744e4449344d574a6c597a6c6c4d4463774c6e426b5a673d3d&fich=c7eec3bc-6ff3-4832-9e61-4281bec9e070.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2019-07-03",
+       "TipoDocumento": "Texto de Substituição",
+       "TituloDocumento": "Texto de Substituição PJL 843, 11023, 1057-XIII",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e50545338784d554e4254315245554578494c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738765a6d59785a6a41314f5455744e6a63324e7930304d44466d4c546b344f546b744e544d344e444d77595467334d475a684c6e426b5a673d3d&fich=ff1f0595-6767-401f-9899-538430a870fa.pdf&Inline=true"
+      }
+     ],
      "GpAgendamentoPlenario": null,
      "IdComissao": "4534",
      "Legislatura": null,
@@ -1659,7 +1689,20 @@
      "DatafimApreciacaoPublica": null,
      "DatainicioApreciacaoPublica": null,
      "DistribuicaoSubcomissao": null,
-     "Documentos": null,
+     "Documentos": [
+      {
+       "DataDocumento": "2019-08-02",
+       "TipoDocumento": "Redacção final",
+       "TituloDocumento": "Proposta de Decreto",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e50545338784d554e4254315245554578494c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764e6d4a6c5954466b595449744f5464694d6930304d4755344c5745314e7a4d745a44566a5a574d314d446468595446684c6d527659773d3d&fich=6bea1da2-97b2-40e8-a573-d5cec507aa1a.doc&Inline=true"
+      },
+      {
+       "DataDocumento": "2019-08-02",
+       "TipoDocumento": "Redacção final",
+       "TituloDocumento": "Redação Final - Trâmites",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e50545338784d554e4254315245554578494c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738765a5441304f474e6b4e7a6b745a47517a5a5330304e575a6c4c5749794d546b74596a566a4e446469593255784d7a5a6b4c6e426b5a673d3d&fich=e048cd79-dd3e-45fe-b219-b5c47bce136d.pdf&Inline=true"
+      }
+     ],
      "GpAgendamentoPlenario": null,
      "IdComissao": "4534",
      "Legislatura": null,

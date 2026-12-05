@@ -115,7 +115,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a6b324e44493159574d774c575177597a51744e446c6c4d4330354e7a45344c57493359546b32597a51774d4759324e4335775a47593d&fich=96425ac0-d0c4-49e0-9718-b7a96c400f64.pdf&Inline=true",
+     "anexoNome": "Nota de admissibilidade"
+    }
+   ],
    "CodigoFase": "10",
    "Comissao": null,
    "DataFase": "2016-09-16",
@@ -877,7 +882,16 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a417a4f4745784e6d55324c5456694d4749744e4446684f5331694d7a67784c54646a5a6d52684e4749345a575979597935775a47593d&fich=038a16e6-5b0b-41a9-b381-7cfda4b8ef2c.pdf&Inline=true",
+     "anexoNome": "Proposta PCP"
+    },
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a63785a6a677a5a4467324c54566b5a4445744e444d794e5331684e4751304c546b334e6d59324e57526b595455315a6935775a47593d&fich=71f83d86-5dd1-4325-a4d4-976f65dda55f.pdf&Inline=true",
+     "anexoNome": "Propostas BE"
+    }
+   ],
    "CodigoFase": "260",
    "Comissao": null,
    "DataFase": "2016-09-23",
@@ -978,7 +992,14 @@
      "DatafimApreciacaoPublica": null,
      "DatainicioApreciacaoPublica": null,
      "DistribuicaoSubcomissao": null,
-     "Documentos": null,
+     "Documentos": [
+      {
+       "DataDocumento": "2016-11-03",
+       "TipoDocumento": "Redacção final",
+       "TituloDocumento": "Redação final fixada pela COFMA",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453383151303947545545765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e68627938774e6a59304e5746694e69316c59544d344c54526c4e6a49744f5467314e43316d4d3245304e444d304e6a5a6a597a49756347526d&fich=06645ab6-ea38-4e62-9854-f3a443466cc2.pdf&Inline=true"
+      }
+     ],
      "GpAgendamentoPlenario": null,
      "IdComissao": "4528",
      "Legislatura": null,
@@ -1178,7 +1199,7 @@
  ],
  "IniId": "40633",
  "IniLeg": "XIII",
- "IniLinkTexto": "",
+ "IniLinkTexto": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a56694e44426b4e6d4d354c5759774d6d55744e446731596931695a5467334c5451345a5449344f444935596d51334d53356b62324d3d&fich=5b40d6c9-f02e-485b-be87-48e28829bd71.doc&Inline=true",
  "IniNr": "21",
  "IniObs": null,
  "IniSel": "2",

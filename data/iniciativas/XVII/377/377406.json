@@ -1,7 +1,12 @@
 {
  "DataFimleg": null,
  "DataInicioleg": "2026-09-15",
- "IniAnexos": null,
+ "IniAnexos": [
+  {
+   "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c3255345a5752694d6d566a4c5455354e7a51744e44497a4e693169597a59344c546b335a47457a59575a6c59575a684e5335775a47593d&fich=e8edb2ec-5974-4236-bc68-97da3afeafa5.pdf&Inline=true",
+   "anexoNome": "A.I.G"
+  }
+ ],
  "IniAutorDeputados": [
   {
    "GP": "PS",
@@ -134,11 +139,167 @@
    "RecursoGP": null,
    "TextosAprovados": null,
    "Votacao": null
+  },
+  {
+   "ActId": null,
+   "ActividadesConjuntas": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a5a6a596a49304d32457a4c545a6c596a59744e4755354e6930344d575a6b4c546b334f54686d596a64695a6a55334e43356b62324e34&fich=6cb243a3-6eb6-4e96-81fd-9798fb7bf574.docx&Inline=true",
+     "anexoNome": "Nota de Admissibilidade"
+    }
+   ],
+   "CodigoFase": "20",
+   "Comissao": null,
+   "DataFase": "2026-12-03",
+   "EvtId": "2",
+   "Fase": "Admissão",
+   "IniciativasConjuntas": null,
+   "Intervencoesdebates": null,
+   "Links": null,
+   "ObsFase": null,
+   "OevId": "1754766",
+   "OevTextId": null,
+   "PcpublicasConjuntas": null,
+   "PeticoesConjuntas": null,
+   "PublicacaoFase": null,
+   "RecursoDeputados": null,
+   "RecursoGP": null,
+   "TextosAprovados": null,
+   "Votacao": null
+  },
+  {
+   "ActId": null,
+   "ActividadesConjuntas": null,
+   "AnexosFase": null,
+   "CodigoFase": "21",
+   "Comissao": null,
+   "DataFase": "2026-12-04",
+   "EvtId": "3",
+   "Fase": "Anúncio",
+   "IniciativasConjuntas": null,
+   "Intervencoesdebates": null,
+   "Links": null,
+   "ObsFase": null,
+   "OevId": "1754767",
+   "OevTextId": null,
+   "PcpublicasConjuntas": null,
+   "PeticoesConjuntas": null,
+   "PublicacaoFase": null,
+   "RecursoDeputados": null,
+   "RecursoGP": null,
+   "TextosAprovados": null,
+   "Votacao": null
+  },
+  {
+   "ActId": "82838",
+   "ActividadesConjuntas": null,
+   "AnexosFase": null,
+   "CodigoFase": "190",
+   "Comissao": null,
+   "DataFase": "2026-12-04",
+   "EvtId": "10",
+   "Fase": "Discussão generalidade",
+   "IniciativasConjuntas": [
+    {
+     "autor": "L",
+     "dataEntrada": null,
+     "descTipo": "Projeto de Lei",
+     "id": "377417",
+     "leg": "XVII",
+     "nr": "829",
+     "publicacao": null,
+     "sel": "2",
+     "tipo": "J",
+     "titulo": "Reforça a representação equilibrada entre mulheres e homens nos órgãos de gestão de empresas "
+    },
+    {
+     "autor": "JPP",
+     "dataEntrada": null,
+     "descTipo": "Projeto de Resolução",
+     "id": "377408",
+     "leg": "XVII",
+     "nr": "1348",
+     "publicacao": null,
+     "sel": "2",
+     "tipo": "R",
+     "titulo": "Recomenda ao Governo medidas para promover a igualdade efetiva no acesso a cargos de direção e administração das empresas e reforçar o cumprimento dos planos para a igualdade"
+    },
+    {
+     "autor": "PAN",
+     "dataEntrada": null,
+     "descTipo": "Projeto de Lei",
+     "id": "356326",
+     "leg": "XVII",
+     "nr": "499",
+     "publicacao": null,
+     "sel": "1",
+     "tipo": "J",
+     "titulo": "Assegura um maior respeito pela igualdade de género nos órgãos das entidades do setor público empresarial, das empresas cotadas em bolsa, das grandes empresas e das empresas dos setores da banca e dos seguros, alterando a Lei n.º 62/2017, de 1 de agosto"
+    },
+    {
+     "autor": "Governo",
+     "dataEntrada": null,
+     "descTipo": "Proposta de Lei",
+     "id": "356939",
+     "leg": "XVII",
+     "nr": "87",
+     "publicacao": null,
+     "sel": "1",
+     "tipo": "P",
+     "titulo": "Transpõe a Diretiva (UE) 2022/2381, relativa à melhoria do equilíbrio de género nos cargos dirigentes de empresas cotadas e a outras medidas conexas"
+    }
+   ],
+   "Intervencoesdebates": [
+    {
+     "dataReuniaoPlenaria": "2026-12-04",
+     "oradores": null
+    }
+   ],
+   "Links": null,
+   "ObsFase": null,
+   "OevId": "1754719",
+   "OevTextId": null,
+   "PcpublicasConjuntas": null,
+   "PeticoesConjuntas": null,
+   "PublicacaoFase": null,
+   "RecursoDeputados": null,
+   "RecursoGP": null,
+   "TextosAprovados": null,
+   "Votacao": null
+  },
+  {
+   "ActId": null,
+   "ActividadesConjuntas": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a6b77596a4a694d3249784c546b774e7a55744e444e684e5331684d4445794c5451355a4746695a5441344d6d526d4f5335775a47593d&fich=90b2b3b1-9075-43a5-a012-49dabe082df9.pdf&Inline=true",
+     "anexoNome": "Requerimento PS"
+    }
+   ],
+   "CodigoFase": "237",
+   "Comissao": null,
+   "DataFase": "2026-12-04",
+   "EvtId": "122",
+   "Fase": "Requerimento Baixa Comissão sem Votação (Generalidade)",
+   "IniciativasConjuntas": null,
+   "Intervencoesdebates": null,
+   "Links": null,
+   "ObsFase": null,
+   "OevId": "1754887",
+   "OevTextId": null,
+   "PcpublicasConjuntas": null,
+   "PeticoesConjuntas": null,
+   "PublicacaoFase": null,
+   "RecursoDeputados": null,
+   "RecursoGP": null,
+   "TextosAprovados": null,
+   "Votacao": null
   }
  ],
  "IniId": "377406",
  "IniLeg": "XVII",
- "IniLinkTexto": "",
+ "IniLinkTexto": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a6b794e7a55355a4451794c5746684e574d744e474d324d433169596a466c4c5441334d3255334e4759354f574e6d5979356b62324e34&fich=92759d42-aa5c-4c60-bb1e-073e74f99cfc.docx&Inline=true",
  "IniNr": "826",
  "IniObs": null,
  "IniSel": "2",

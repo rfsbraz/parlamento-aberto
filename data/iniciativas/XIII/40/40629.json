@@ -508,7 +508,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a41784f575579596d4e684c57566b4d446b744e4451784e4330345a5749324c544e6b4d5455794e545130596a59304d5335775a47593d&fich=019e2bca-ed09-4414-8eb6-3d152544b641.pdf&Inline=true",
+     "anexoNome": "Texto do Parecer"
+    }
+   ],
    "CodigoFase": "173",
    "Comissao": null,
    "DataFase": "2016-10-06",
@@ -531,7 +536,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c3245354f474e6b4d4456684c575268593249744e474d304d4331684e6d526b4c544e6c4e6a4a6c4d6d5a694e5449345a5335775a47593d&fich=a98cd05a-dacb-4c40-a6dd-3e62e2fb528e.pdf&Inline=true",
+     "anexoNome": "Texto do Parecer"
+    }
+   ],
    "CodigoFase": "174",
    "Comissao": null,
    "DataFase": "2016-10-07",
@@ -1208,9 +1218,63 @@
      "Documentos": [
       {
        "DataDocumento": "2017-07-12",
+       "TipoDocumento": "Parecer",
+       "TituloDocumento": "Contributo ANMP - PJL 300/XIII/2ª (PSD, CDS-PP)",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e50545338335130464e4c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764d5755304f445a684d6d49744e6d49785a4330304d324a6a4c54686a4e5463744e6d4d30593245784e4751344e5445324c6e426b5a673d3d&fich=1e486a2b-6b1d-43bc-8c57-6c4ca14d8516.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2017-07-12",
+       "TipoDocumento": "Parecer",
+       "TituloDocumento": "Contributo CONFAGRI - PJL 300/XIII/2ª (PSD, CDS-PP)",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e50545338335130464e4c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764e4467335a44426b4f5467744e7a466a4d5330304d7a6b334c54686c597a41744e54426a4d544d7a4d7a497a4e3245304c6e426b5a673d3d&fich=487d0d98-71c1-4397-8ec0-50c1333237a4.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2017-07-12",
+       "TipoDocumento": "Parecer",
+       "TituloDocumento": "Contributo EcoRede - PJL 300/XIII/2ª (PSD, CDS-PP)",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e50545338335130464e4c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764e325a685a57497a4e7a51745a474a6a4d4330304e7a4d334c546b7a5a5451744f57566c4e3255305954566b4e7a59344c6e426b5a673d3d&fich=7faeb374-dbc0-4737-93e4-9ee7e4a5d768.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2017-07-12",
+       "TipoDocumento": "Parecer",
+       "TituloDocumento": "Contributo FORESTIS - PJL 300/XIII/2ª (PSD, CDS-PP)",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e50545338335130464e4c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738765a4468685a4759794e3245745a4449304e693030596a63304c546b354d6d49745a6d51354e7a6b7959546b784f5459324c6e426b5a673d3d&fich=d8adf27a-d246-4b74-992b-fd9792a91966.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2017-07-12",
+       "TipoDocumento": "Parecer",
+       "TituloDocumento": "Contributo IRN - PJL 300/XIII/2ª (PSD, CDS-PP)",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e50545338335130464e4c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764d57566d5a6a426c5a54457459325a6a5a6930304e5749334c54686b4e4467744e6a41355a5759314e47517a5932526d4c6e426b5a673d3d&fich=1eff0ee1-cfcf-45b7-8d48-609ef54d3cdf.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2017-07-12",
+       "TipoDocumento": "Parecer",
+       "TituloDocumento": "Contributo IRN_2 - PJL 300/XIII/2ª (PSD, CDS-PP)",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e50545338335130464e4c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738765a54673459574e684d5751744e4746694f5330304e4451324c546b35596a67744f574e6d4d5449794e474a695a6a67324c6e426b5a673d3d&fich=e88aca1d-4ab9-4446-99b8-9cf1224bbf86.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2017-07-18",
+       "TipoDocumento": "Quadro comparativo",
+       "TituloDocumento": "Guião de Votação - PJL 300/XIII/2ª (PSD, CDS-PP)",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e50545338335130464e4c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738765954526a5a445a695a4463744d6a45354e6930304e5752684c546b3459324974596d597a4f4449774e44466b4d5463354c6e426b5a673d3d&fich=a4cd6bd7-2196-45da-98cb-bf382041d179.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2017-07-12",
        "TipoDocumento": "Link",
        "TituloDocumento": "Link para as Audições efetuadas na CAOTDPLH sobre o PJL 300/XIII/2ª (PSD, CDS-PP)",
        "URL": "http://www.parlamento.pt/sites/com/XIIILeg/11CAOTDPLH/Paginas/Audicoes.aspx"
+      },
+      {
+       "DataDocumento": "2017-07-18",
+       "TipoDocumento": "Proposta de alteração",
+       "TituloDocumento": "Proposta de Alteração do PSD e do CDS-PP sobre o PJL 300/XIII/2ª (PSD, CDS-PP)",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e50545338335130464e4c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738765932497a4e7a497a4f44417459546c6b595330304f4759324c5468685a445174596d5a694e47457859545532595755304c6e426b5a673d3d&fich=cb372380-a9da-48f6-8ad4-bfb4a1a56ae4.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2017-07-18",
+       "TipoDocumento": "Relatório",
+       "TituloDocumento": "Relatório da Nova Apreciação - PJL 300/XIII/2ª (PSD, CDS-PP)",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e50545338335130464e4c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764d6d466d595745324d6a5174595749774e793030596d4d334c57457a4d7a45745a4755334f5756694d7a5532595755334c6e426b5a673d3d&fich=2afaa624-ab07-4bc7-a331-de79eb356ae7.pdf&Inline=true"
       }
      ],
      "GpAgendamentoPlenario": null,
@@ -1352,7 +1416,7 @@
  ],
  "IniId": "40629",
  "IniLeg": "XIII",
- "IniLinkTexto": "",
+ "IniLinkTexto": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c3255774d445a6a4e47466a4c5463774f4463744e44646a4f533168597a63324c5756694d4449344e6d49774e6d45334d53356b62324d3d&fich=e006c4ac-7087-47c9-ac76-eb0286b06a71.doc&Inline=true",
  "IniNr": "300",
  "IniObs": null,
  "IniSel": "2",

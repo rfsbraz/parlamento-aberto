@@ -1,7 +1,12 @@
 {
  "DataFimleg": "2019-10-24",
  "DataInicioleg": "2018-09-15",
- "IniAnexos": null,
+ "IniAnexos": [
+  {
+   "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c324d334e4445324f544d344c546b324d7a55744e4467354e7931684e6a67324c5459354f445a6d4f544e6b596a6779596935775a47593d&fich=c7416938-9635-4897-a686-6986f93db82b.pdf&Inline=true",
+   "anexoNome": "A.I.G."
+  }
+ ],
  "IniAutorDeputados": [
   {
    "GP": "PSD",
@@ -470,7 +475,14 @@
      "DatafimApreciacaoPublica": null,
      "DatainicioApreciacaoPublica": null,
      "DistribuicaoSubcomissao": null,
-     "Documentos": null,
+     "Documentos": [
+      {
+       "DataDocumento": "2019-05-29",
+       "TipoDocumento": "Redacção final",
+       "TituloDocumento": "Informação DAPLEN PJL 1189/XIII - aprovado manter versão original",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e50545338784d554e4254315245554578494c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a5957387659574e6d4e444d324d7a4d744e6d4d3059793030597a4e694c574a6a4d544d7459574e684e544d354f574577595449784c6e426b5a673d3d&fich=acf43633-6c4c-4c3b-bc13-aca5399a0a21.pdf&Inline=true"
+      }
+     ],
      "GpAgendamentoPlenario": null,
      "IdComissao": "4534",
      "Legislatura": null,
@@ -662,7 +674,7 @@
  ],
  "IniId": "43643",
  "IniLeg": "XIII",
- "IniLinkTexto": "",
+ "IniLinkTexto": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a566b5a5451775a544d784c5745314d6a67744e4759324f5330344e4749324c54566a4d7a67774e445535597a566c5953356b62324d3d&fich=5de40e31-a528-4f69-84b6-5c380459c5ea.doc&Inline=true",
  "IniNr": "1189",
  "IniObs": null,
  "IniSel": "4",

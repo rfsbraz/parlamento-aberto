@@ -22,7 +22,16 @@
     "RelatoresPeticoes": null
    },
    "Req": null,
-   "Scgt": null
+   "Scgt": [
+    {
+     "CcmDscom": null,
+     "CmsCargo": null,
+     "CmsSituacao": null,
+     "ScmCd": null,
+     "ScmComCd": null,
+     "ScmComLg": null
+    }
+   ]
   }
  ],
  "Deputado": {
@@ -32,7 +41,7 @@
   "DepCargo": null,
   "DepGP": [
    {
-    "GpDtFim": "2026-12-03",
+    "GpDtFim": "2026-12-05",
     "GpDtInicio": "2025-06-03",
     "GpId": 7269.0,
     "GpSigla": "PAN"

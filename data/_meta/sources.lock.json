@@ -70,8 +70,8 @@
   "stale_since": null
  },
  "agenda_parlamentar/XVII": {
-  "bytes": 271317,
-  "fetched": "2026-12-04",
+  "bytes": 212675,
+  "fetched": "2026-12-05",
   "keys": [
    "AllDayEvent",
    "AnexosComissaoPermanente",
@@ -98,8 +98,8 @@
    "ThemeId",
    "Title"
   ],
-  "records": 58,
-  "sha256": "080e20a6f379363f55b0bfd0a377e65574b6935dcf1d65ff06bf6d49f933b766",
+  "records": 54,
+  "sha256": "97097082a8f6d338187fdc3a782b1e6524e3a0ea875bea0299ac65fe3ea29168",
   "stale": false,
   "stale_reason": null,
   "stale_since": null
@@ -383,14 +383,14 @@
   "stale_since": null
  },
  "atividade_deputado/XVII": {
-  "bytes": 48978328,
-  "fetched": "2026-12-04",
+  "bytes": 25948701,
+  "fetched": "2026-12-05",
   "keys": [
    "AtividadeDeputadoList",
    "Deputado"
   ],
   "records": 1446,
-  "sha256": "39c06ba526680fb2cb6c0ef8339defd6ad533d352ce01de7bc01b9aee896c205",
+  "sha256": "f7b406e02dd2f84f4917ed12fc78e26a98066979c45ee99b5e1943b4ba6e9d10",
   "stale": false,
   "stale_reason": null,
   "stale_since": null
@@ -720,8 +720,8 @@
   "stale_since": null
  },
  "atividades/XVII": {
-  "bytes": 2109880,
-  "fetched": "2026-12-04",
+  "bytes": 2120003,
+  "fetched": "2026-12-05",
   "keys": [
    "AtividadesGerais",
    "Audicoes",
@@ -731,8 +731,8 @@
    "Eventos",
    "OrcamentoContasGerencia"
   ],
-  "records": 2769,
-  "sha256": "ad13b06a0b5b7fa8c1e98274b287458304424589f6b2fec31082a18ece10b3fe",
+  "records": 2779,
+  "sha256": "81c916e9642502be6e590b035167a05a7f1789a9acdd2009a508c06579a56b97",
   "stale": false,
   "stale_reason": null,
   "stale_since": null
@@ -1118,8 +1118,8 @@
   "stale_since": null
  },
  "composicao_orgaos/XVII": {
-  "bytes": 5552866,
-  "fetched": "2026-12-04",
+  "bytes": 5610655,
+  "fetched": "2026-12-05",
   "keys": [
    "ComissaoPermanente",
    "Comissoes",
@@ -1131,8 +1131,8 @@
    "Plenario",
    "SubComissoes"
   ],
-  "records": 1750,
-  "sha256": "8fa64e643031be072c3f4e68e00ac8304c0c48866cc1ff77588fb51b81976a7d",
+  "records": 1752,
+  "sha256": "9532386d8e4d97beebdfc874da570e8e02eb714f20f1798f8e7a747f909d13ea",
   "stale": false,
   "stale_reason": null,
   "stale_since": null
@@ -1510,8 +1510,8 @@
   "stale_since": null
  },
  "delegacoes_eventuais/XVII": {
-  "bytes": 57632,
-  "fetched": "2026-12-04",
+  "bytes": 58453,
+  "fetched": "2026-12-05",
   "keys": [
    "DataFim",
    "DataInicio",
@@ -1522,8 +1522,8 @@
    "Participantes",
    "Sessao"
   ],
-  "records": 104,
-  "sha256": "1c7093db5eb8bdd78f39d8106b560a650e3f23ac04a96d22797ffdb7f97380fd",
+  "records": 106,
+  "sha256": "c4c9446fef98cbd007abe93417ad6e031887ba82ae65e897ba5c4b395ffb7dd0",
   "stale": false,
   "stale_reason": null,
   "stale_since": null
@@ -1682,7 +1682,7 @@
  },
  "delegacoes_permanentes/XVII": {
   "bytes": 49732,
-  "fetched": "2026-12-04",
+  "fetched": "2026-12-05",
   "keys": [
    "Comissoes",
    "Composicao",
@@ -1694,7 +1694,7 @@
    "Sessao"
   ],
   "records": 88,
-  "sha256": "bbf327220c1503e8b0f023015b4af31ac35f70f57d23b2fd4b15c445f2acb2be",
+  "sha256": "913e8bf906c38385514c838e48c9ec4a830c571f2b238e686c89c1b23b8861a1",
   "stale": false,
   "stale_reason": null,
   "stale_since": null
@@ -2176,8 +2176,8 @@
   "stale_since": null
  },
  "diplomas_aprovados/XVII": {
-  "bytes": 2182090,
-  "fetched": "2026-12-04",
+  "bytes": 2199195,
+  "fetched": "2026-12-05",
   "keys": [
    "Actividades",
    "Anexos",
@@ -2197,8 +2197,8 @@
    "Tp",
    "Versao"
   ],
-  "records": 1024,
-  "sha256": "2feeb2ac8fc003964e4406a418d32401e469ff3b29eec775e927f134af70b917",
+  "records": 1033,
+  "sha256": "7ae3c7b697c7a9b09a17b7eee37e58c5b06ce46112cc21a58175c73ab998e29c",
   "stale": false,
   "stale_reason": null,
   "stale_since": null
@@ -2433,7 +2433,7 @@
  },
  "grupos_amizade/XVII": {
   "bytes": 148409,
-  "fetched": "2026-12-04",
+  "fetched": "2026-12-05",
   "keys": [
    "Composicao",
    "DataCriacao",
@@ -2445,7 +2445,7 @@
    "Visitas"
   ],
   "records": 67,
-  "sha256": "bfa95d6c2b9b05cb627b109f5999e43335117c5f18ded7aebfec2407ae899143",
+  "sha256": "d05403386d780022698fbce981e77d12c6edb5bd0e77686aebdd615ef1866979",
   "stale": false,
   "stale_reason": null,
   "stale_since": null
@@ -2740,7 +2740,7 @@
  },
  "informacao_base/XVII": {
   "bytes": 566037,
-  "fetched": "2026-12-04",
+  "fetched": "2026-12-05",
   "keys": [
    "CirculosEleitorais",
    "Deputados",
@@ -2749,7 +2749,7 @@
    "SessoesLegislativas"
   ],
   "records": 1480,
-  "sha256": "d8efce9de6f0c9e78c230ff084f990b06cb9a8d26420d5c0ed2782883586479d",
+  "sha256": "68824a87a75e955758620e862f393c22a62661f7733f9efe80699827f546dae1",
   "stale": false,
   "stale_reason": null,
   "stale_since": null
@@ -3377,8 +3377,8 @@
   "stale_since": null
  },
  "iniciativas/XVII": {
-  "bytes": 107076689,
-  "fetched": "2026-12-04",
+  "bytes": 5537242,
+  "fetched": "2026-12-05",
   "keys": [
    "DataFimleg",
    "DataInicioleg",
@@ -3406,9 +3406,9 @@
    "Peticoes",
    "PropostasAlteracao"
   ],
-  "records": 2433,
-  "sha256": "d78e7767452f56a8e06c4e654a2bf602e3c1d3cbc32af779e58503bc95d0b9c8",
-  "source_records": 2433,
+  "records": 2446,
+  "sha256": "1e9f7c1594384d2465386abd83fec5d65d0fc999bf563c09f395977fa9353987",
+  "source_records": 282,
   "stale": false,
   "stale_reason": null,
   "stale_since": null
@@ -3900,8 +3900,8 @@
   "stale_since": "2026-12-04"
  },
  "intervencoes/XVII": {
-  "bytes": 1787973,
-  "fetched": "2026-12-04",
+  "bytes": 22908685,
+  "fetched": "2026-12-05",
   "keys": [
    "ActividadeId",
    "ActividadesRelacionadas",
@@ -3927,9 +3927,9 @@
    "TipoDebate",
    "TipoIntervencao"
   ],
-  "records": 8696,
-  "sha256": "ef7474ca7086a590ff9e7f38f3d369a7803a5db53e1d38ec55fbe1a38790074b",
-  "source_records": 591,
+  "records": 8732,
+  "sha256": "0d99aca373e66d8eff3ea12792c16f3e1374fb683bbf2edc3cd39097f02fc305",
+  "source_records": 8761,
   "stale": false,
   "stale_reason": null,
   "stale_since": null
@@ -4640,9 +4640,9 @@
   ],
   "records": 4455,
   "sha256": "944fb4afa7ae1007312520b68bc048038f2340c6f8dc7fde3770499ce15f12f9",
-  "stale": false,
-  "stale_reason": null,
-  "stale_since": null
+  "stale": true,
+  "stale_reason": "row drop 4455 to 1402",
+  "stale_since": "2026-12-05"
  },
  "peticoes/IX": {
   "bytes": 712788,
@@ -5030,8 +5030,8 @@
   "stale_since": null
  },
  "peticoes/XVII": {
-  "bytes": 894341,
-  "fetched": "2026-12-04",
+  "bytes": 899298,
+  "fetched": "2026-12-05",
   "keys": [
    "DadosComissao",
    "DataDebate",
@@ -5058,8 +5058,8 @@
    "PublicacaoDebate",
    "PublicacaoPeticao"
   ],
-  "records": 277,
-  "sha256": "abbce6fab11445499a4d8b72e51a90315dd83e7ad961b3bbe6013dcd85a50b26",
+  "records": 279,
+  "sha256": "9fa62502c06323528b96141579813d7c2941085d38931c595096d4d67b51f910",
   "stale": false,
   "stale_reason": null,
   "stale_since": null
@@ -5607,9 +5607,9 @@
   ],
   "records": 340,
   "sha256": "9e17395039fe4b76ea31b11276d58213ffe03da7cad07b4aa38b73405664a2de",
-  "stale": false,
-  "stale_reason": null,
-  "stale_since": null
+  "stale": true,
+  "stale_reason": "empty file, last good copy had 340 records",
+  "stale_since": "2026-12-05"
  },
  "registo_interesses/Constituinte": {
   "bytes": 425717,
@@ -6154,8 +6154,8 @@
   "stale_since": null
  },
  "reunioes_visitas/XVII": {
-  "bytes": 87133,
-  "fetched": "2026-12-04",
+  "bytes": 87412,
+  "fetched": "2026-12-05",
   "keys": [
    "DataFim",
    "DataInicio",
@@ -6168,8 +6168,8 @@
    "Sessao",
    "Tipo"
   ],
-  "records": 331,
-  "sha256": "af9e469a9ebd88032d024a40433cea3fb0fcba2cd863f1b883a8869142d90848",
+  "records": 332,
+  "sha256": "493e5064a95d45eebbabd3267e93e1a9716cbe5250c90d6bf1b942d4c8842a17",
   "stale": false,
   "stale_reason": null,
   "stale_since": null

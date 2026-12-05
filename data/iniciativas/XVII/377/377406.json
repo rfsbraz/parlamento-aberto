@@ -169,6 +169,29 @@
    "Votacao": null
   },
   {
+   "ActId": null,
+   "ActividadesConjuntas": null,
+   "AnexosFase": null,
+   "CodigoFase": "21",
+   "Comissao": null,
+   "DataFase": "2026-12-04",
+   "EvtId": "3",
+   "Fase": "Anúncio",
+   "IniciativasConjuntas": null,
+   "Intervencoesdebates": null,
+   "Links": null,
+   "ObsFase": null,
+   "OevId": "1754767",
+   "OevTextId": null,
+   "PcpublicasConjuntas": null,
+   "PeticoesConjuntas": null,
+   "PublicacaoFase": null,
+   "RecursoDeputados": null,
+   "RecursoGP": null,
+   "TextosAprovados": null,
+   "Votacao": null
+  },
+  {
    "ActId": "82838",
    "ActividadesConjuntas": null,
    "AnexosFase": null,
@@ -248,17 +271,22 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
-   "CodigoFase": "21",
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a6b77596a4a694d3249784c546b774e7a55744e444e684e5331684d4445794c5451355a4746695a5441344d6d526d4f5335775a47593d&fich=90b2b3b1-9075-43a5-a012-49dabe082df9.pdf&Inline=true",
+     "anexoNome": "Requerimento PS"
+    }
+   ],
+   "CodigoFase": "237",
    "Comissao": null,
    "DataFase": "2026-12-04",
-   "EvtId": "3",
-   "Fase": "Anúncio",
+   "EvtId": "122",
+   "Fase": "Requerimento Baixa Comissão sem Votação (Generalidade)",
    "IniciativasConjuntas": null,
    "Intervencoesdebates": null,
    "Links": null,
    "ObsFase": null,
-   "OevId": "1754767",
+   "OevId": "1754887",
    "OevTextId": null,
    "PcpublicasConjuntas": null,
    "PeticoesConjuntas": null,

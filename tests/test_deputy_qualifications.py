@@ -94,13 +94,16 @@ def test_codes_are_the_published_values_without_invented_labels(con):
 
 
 def test_qualification_id_is_unique_per_register(con):
-    rows, ids = con.sql(
+    (dupes,) = con.sql(
         """
-        select count(*), count(distinct biography_legislature, qualification_id)
-        from deputy_qualifications
+        select count(*) from (
+            select 1 from deputy_qualifications
+            group by biography_legislature, qualification_id
+            having count(*) > 1
+        )
         """
     ).fetchone()
-    assert rows == ids
+    assert dupes == 0
 
 
 def test_every_row_has_cadastro_and_qualification_id(con):
@@ -124,13 +127,14 @@ def test_a_register_without_entries_has_no_row(con):
 
 @data_only
 def test_counts_per_biography_legislature_are_pinned(con):
-    got = dict(
-        con.sql(
+    got = {
+        legislature: (n, people)
+        for legislature, n, people in con.sql(
             """
             select biography_legislature, count(*), count(distinct cadastro_id)
             from deputy_qualifications
             group by 1
             """
         ).fetchall()
-    )
+    }
     assert got == EXPECTED_FULL

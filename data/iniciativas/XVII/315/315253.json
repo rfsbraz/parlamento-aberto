@@ -1,5 +1,5 @@
 {
- "DataFimleg": "2026-09-15",
+ "DataFimleg": "2026-09-14",
  "DataInicioleg": "2025-06-03",
  "IniAnexos": [
   {
@@ -216,6 +216,12 @@
        "TipoDocumento": "Link",
        "TituloDocumento": "Recolha de Contributos - Consulta Pública",
        "URL": "https://www.parlamento.pt/Cidadania/Paginas/08_ContributosIniciativasII.aspx?ID_Ini=291"
+      },
+      {
+       "DataDocumento": "2026-12-02",
+       "TipoDocumento": "Relatório",
+       "TituloDocumento": "Relatório",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c304e50545338784d454e5555314e4a4c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738765a5455304d6a67344f4759744f575a6d4e5330304d325a694c5467785a544d745a4441324e54417a5a6d566c4d6a59304c6e426b5a673d3d&fich=e542888f-9ff5-43fb-81e3-d06503fee264.pdf&Inline=true"
       }
      ],
      "GpAgendamentoPlenario": null,
@@ -244,7 +250,20 @@
      "Remessas": null,
      "Sessao": null,
      "Sigla": null,
-     "Votacao": null
+     "Votacao": [
+      {
+       "ausencias": null,
+       "data": "2026-12-02",
+       "descricao": "Ausentes: GP IL, GP PCP e DURP BE",
+       "detalhe": null,
+       "id": "193325",
+       "publicacao": null,
+       "resultado": "Aprovado",
+       "reuniao": "78",
+       "tipoReuniao": null,
+       "unanime": "unanime"
+      }
+     ]
     }
    ],
    "DataFase": "2025-07-09",
@@ -301,6 +320,95 @@
      "supl": null
     }
    ],
+   "RecursoDeputados": null,
+   "RecursoGP": null,
+   "TextosAprovados": null,
+   "Votacao": null
+  },
+  {
+   "ActId": "82819",
+   "ActividadesConjuntas": null,
+   "AnexosFase": null,
+   "CodigoFase": "190",
+   "Comissao": null,
+   "DataFase": "2026-12-03",
+   "EvtId": "10",
+   "Fase": "Discussão generalidade",
+   "IniciativasConjuntas": [
+    {
+     "autor": "PCP",
+     "dataEntrada": null,
+     "descTipo": "Projeto de Lei",
+     "id": "377407",
+     "leg": "XVII",
+     "nr": "827",
+     "publicacao": null,
+     "sel": "2",
+     "tipo": "J",
+     "titulo": "Reforça os direitos dos trabalhadores em matéria de prevenção e proteção da segurança e saúde no trabalho nas situações de execução de tarefas em condições meteorológicas extremas"
+    },
+    {
+     "autor": "CH",
+     "dataEntrada": null,
+     "descTipo": "Projeto de Lei",
+     "id": "377428",
+     "leg": "XVII",
+     "nr": "837",
+     "publicacao": null,
+     "sel": "2",
+     "tipo": "J",
+     "titulo": "Prioriza a segurança dos trabalhadores em situações de risco meteorológico grave ou de calamidade"
+    },
+    {
+     "autor": "BE",
+     "dataEntrada": null,
+     "descTipo": "Projeto de Lei",
+     "id": "315407",
+     "leg": "XVII",
+     "nr": "141",
+     "publicacao": null,
+     "sel": "1",
+     "tipo": "J",
+     "titulo": "Estabelece medidas de proteção dos trabalhadores expostos a condições meteorológicas extremas"
+    },
+    {
+     "autor": "L",
+     "dataEntrada": null,
+     "descTipo": "Projeto de Lei",
+     "id": "356179",
+     "leg": "XVII",
+     "nr": "437",
+     "publicacao": null,
+     "sel": "1",
+     "tipo": "J",
+     "titulo": "Cria a falta justificada e garante a proteção social de trabalhadores cujo posto de trabalho esteja abrangido por declaração de calamidade"
+    },
+    {
+     "autor": "PAN",
+     "dataEntrada": null,
+     "descTipo": "Projeto de Lei",
+     "id": "377176",
+     "leg": "XVII",
+     "nr": "736",
+     "publicacao": null,
+     "sel": "1",
+     "tipo": "J",
+     "titulo": "Estabelece medidas de prevenção da exposição dos trabalhadores ao calor e permite o ajuste temporário do período de laboração em situação de aviso meteorológico"
+    }
+   ],
+   "Intervencoesdebates": [
+    {
+     "dataReuniaoPlenaria": "2026-12-03",
+     "oradores": null
+    }
+   ],
+   "Links": null,
+   "ObsFase": null,
+   "OevId": "1754704",
+   "OevTextId": null,
+   "PcpublicasConjuntas": null,
+   "PeticoesConjuntas": null,
+   "PublicacaoFase": null,
    "RecursoDeputados": null,
    "RecursoGP": null,
    "TextosAprovados": null,

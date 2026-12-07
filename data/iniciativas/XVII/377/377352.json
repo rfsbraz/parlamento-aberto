@@ -508,7 +508,26 @@
      "DatafimApreciacaoPublica": null,
      "DatainicioApreciacaoPublica": null,
      "DistribuicaoSubcomissao": null,
-     "Documentos": null,
+     "Documentos": [
+      {
+       "DataDocumento": "2026-10-20",
+       "TipoDocumento": "Parecer",
+       "TituloDocumento": "Parecer sobre a Administração Interna",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c304e505453387851304644524578484c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764d4745774d7a6c6c5a545174596d526d4e4330305a4463344c546b354e6d5174596a466b4d6a59304d4455304e6d4a694c6e426b5a673d3d&fich=0a039ee4-bdf4-4d78-996d-b1d2640546bb.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2026-10-20",
+       "TipoDocumento": "Parecer",
+       "TituloDocumento": "Parecer sobre a Justiça",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c304e505453387851304644524578484c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764e4749325932553259324574595441354d793030596d4d344c5749354d4455744e4755304d4449324e44686c4d445a6d4c6e426b5a673d3d&fich=4b6ce6ca-a093-4bc8-b905-4e402648e06f.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2026-10-20",
+       "TipoDocumento": "Parecer",
+       "TituloDocumento": "Parecer sobre Igualdade e Migrações",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c304e505453387851304644524578484c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764f446c6d4e4459354e4467744d574d32597930305a6a4d7a4c574a6a4d3255745a544e694e6a68684d6d49794f4455794c6e426b5a673d3d&fich=89f46948-1c6c-4f33-bc3e-e3b68a2b2852.pdf&Inline=true"
+      }
+     ],
      "GpAgendamentoPlenario": null,
      "IdComissao": "8447",
      "Legislatura": null,
@@ -551,7 +570,20 @@
      "Remessas": null,
      "Sessao": null,
      "Sigla": null,
-     "Votacao": null
+     "Votacao": [
+      {
+       "ausencias": null,
+       "data": "2026-10-20",
+       "descricao": null,
+       "detalhe": null,
+       "id": "193353",
+       "publicacao": null,
+       "resultado": "Aprovado",
+       "reuniao": "104",
+       "tipoReuniao": null,
+       "unanime": "unanime"
+      }
+     ]
     }
    ],
    "DataFase": "2026-10-08",

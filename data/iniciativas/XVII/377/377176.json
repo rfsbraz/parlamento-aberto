@@ -1,5 +1,5 @@
 {
- "DataFimleg": "2026-09-15",
+ "DataFimleg": "2026-09-14",
  "DataInicioleg": "2025-06-03",
  "IniAnexos": [
   {
@@ -120,6 +120,12 @@
        "TipoDocumento": "Nota técnica",
        "TituloDocumento": "Nota Técnica",
        "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c304e50545338784d454e5555314e4a4c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764d544668596a63354e4459744e444e6c4d793030595449334c5749334f5445744e474a6b5a6a55795957566a4e324d784c6e426b5a673d3d&fich=11ab7946-43e3-4a27-b791-4bdf52aec7c1.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2026-12-02",
+       "TipoDocumento": "Relatório",
+       "TituloDocumento": "Relatório",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c304e50545338784d454e5555314e4a4c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738765a4459314d6a466a4e5751744e6d466b5a5330304d3259344c5467305a6a55744e57566a4e444d304e7a553459324a684c6e426b5a673d3d&fich=d6521c5d-6ade-43f8-84f5-5ec434758cba.pdf&Inline=true"
       }
      ],
      "GpAgendamentoPlenario": null,
@@ -148,7 +154,20 @@
      "Remessas": null,
      "Sessao": null,
      "Sigla": null,
-     "Votacao": null
+     "Votacao": [
+      {
+       "ausencias": null,
+       "data": "2026-12-02",
+       "descricao": "Ausentes: GP IL, GP PCP e DURP BE",
+       "detalhe": null,
+       "id": "193324",
+       "publicacao": null,
+       "resultado": "Aprovado",
+       "reuniao": "78",
+       "tipoReuniao": null,
+       "unanime": "unanime"
+      }
+     ]
     }
    ],
    "DataFase": "2026-09-15",
@@ -205,6 +224,95 @@
      "supl": null
     }
    ],
+   "RecursoDeputados": null,
+   "RecursoGP": null,
+   "TextosAprovados": null,
+   "Votacao": null
+  },
+  {
+   "ActId": "82823",
+   "ActividadesConjuntas": null,
+   "AnexosFase": null,
+   "CodigoFase": "190",
+   "Comissao": null,
+   "DataFase": "2026-12-03",
+   "EvtId": "10",
+   "Fase": "Discussão generalidade",
+   "IniciativasConjuntas": [
+    {
+     "autor": "PCP",
+     "dataEntrada": null,
+     "descTipo": "Projeto de Lei",
+     "id": "377407",
+     "leg": "XVII",
+     "nr": "827",
+     "publicacao": null,
+     "sel": "2",
+     "tipo": "J",
+     "titulo": "Reforça os direitos dos trabalhadores em matéria de prevenção e proteção da segurança e saúde no trabalho nas situações de execução de tarefas em condições meteorológicas extremas"
+    },
+    {
+     "autor": "CH",
+     "dataEntrada": null,
+     "descTipo": "Projeto de Lei",
+     "id": "377428",
+     "leg": "XVII",
+     "nr": "837",
+     "publicacao": null,
+     "sel": "2",
+     "tipo": "J",
+     "titulo": "Prioriza a segurança dos trabalhadores em situações de risco meteorológico grave ou de calamidade"
+    },
+    {
+     "autor": "L",
+     "dataEntrada": null,
+     "descTipo": "Projeto de Lei",
+     "id": "315253",
+     "leg": "XVII",
+     "nr": "85",
+     "publicacao": null,
+     "sel": "1",
+     "tipo": "J",
+     "titulo": "Proteção dos trabalhadores: dispensa do trabalho quem executa atividades ao ar livre em condições meteorológicas extremas"
+    },
+    {
+     "autor": "BE",
+     "dataEntrada": null,
+     "descTipo": "Projeto de Lei",
+     "id": "315407",
+     "leg": "XVII",
+     "nr": "141",
+     "publicacao": null,
+     "sel": "1",
+     "tipo": "J",
+     "titulo": "Estabelece medidas de proteção dos trabalhadores expostos a condições meteorológicas extremas"
+    },
+    {
+     "autor": "L",
+     "dataEntrada": null,
+     "descTipo": "Projeto de Lei",
+     "id": "356179",
+     "leg": "XVII",
+     "nr": "437",
+     "publicacao": null,
+     "sel": "1",
+     "tipo": "J",
+     "titulo": "Cria a falta justificada e garante a proteção social de trabalhadores cujo posto de trabalho esteja abrangido por declaração de calamidade"
+    }
+   ],
+   "Intervencoesdebates": [
+    {
+     "dataReuniaoPlenaria": "2026-12-03",
+     "oradores": null
+    }
+   ],
+   "Links": null,
+   "ObsFase": null,
+   "OevId": "1754707",
+   "OevTextId": null,
+   "PcpublicasConjuntas": null,
+   "PeticoesConjuntas": null,
+   "PublicacaoFase": null,
    "RecursoDeputados": null,
    "RecursoGP": null,
    "TextosAprovados": null,

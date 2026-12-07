@@ -115,7 +115,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a45795a6a686b4e6d597a4c575269595445744e44466a4e693168595759314c575a695a4749324f4751795a4467334f5335775a47593d&fich=12f8d6f3-dba1-41c6-aaf5-fbdb68d2d879.pdf&Inline=true",
+     "anexoNome": "Nota de Admissibilidade"
+    }
+   ],
    "CodigoFase": "10",
    "Comissao": null,
    "DataFase": "2019-03-11",
@@ -249,7 +254,14 @@
      "DatafimApreciacaoPublica": null,
      "DatainicioApreciacaoPublica": null,
      "DistribuicaoSubcomissao": null,
-     "Documentos": null,
+     "Documentos": [
+      {
+       "DataDocumento": "2019-05-14",
+       "TipoDocumento": "Parecer",
+       "TituloDocumento": "Parecer da CAM e Nota Técnica - PJL 1161/XIII/4ª (BE), 1162/XIII/4ª (BE) e 1163/XIII/4ª (BE)",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e50545338335130464e4c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764d6d51344e6a5a6d596d55745a574934595330304e6a67304c574a6c4f4455744e4441315a6a557a59546b77595449784c6e426b5a673d3d&fich=2d866fbe-eb8a-4684-be85-405f53a90a21.pdf&Inline=true"
+      }
+     ],
      "GpAgendamentoPlenario": null,
      "IdComissao": "4530",
      "Legislatura": null,

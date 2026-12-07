@@ -1,7 +1,12 @@
 {
  "DataFimleg": "2019-10-24",
  "DataInicioleg": "2018-09-15",
- "IniAnexos": null,
+ "IniAnexos": [
+  {
+   "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c324a694f445a6c5a444a6a4c5752695a6d51744e4759324e4331684d5452694c54557a4d6a426a4f5455334d32566d4d7935775a47593d&fich=bb86ed2c-dbfd-4f64-a14b-5320c9573ef3.pdf&Inline=true",
+   "anexoNome": "A.I.G."
+  }
+ ],
  "IniAutorDeputados": [
   {
    "GP": "PEV",
@@ -164,7 +169,14 @@
      "DatafimApreciacaoPublica": null,
      "DatainicioApreciacaoPublica": null,
      "DistribuicaoSubcomissao": null,
-     "Documentos": null,
+     "Documentos": [
+      {
+       "DataDocumento": "2018-10-17",
+       "TipoDocumento": "Pareceres AP",
+       "TituloDocumento": "Parecer + Nota Técnica",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e50545338325130564a543141765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e68627938305a5445324f5451334e53316a4d324d344c54526d4f4451744f546b795a5330795a5452694e7a6b784f4467324e3255756347526d&fich=4e169475-c3c8-4f84-992e-2e4b7918867e.pdf&Inline=true"
+      }
+     ],
      "GpAgendamentoPlenario": null,
      "IdComissao": "4529",
      "Legislatura": null,
@@ -1079,7 +1091,7 @@
  ],
  "IniId": "43042",
  "IniLeg": "XIII",
- "IniLinkTexto": "",
+ "IniLinkTexto": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a5131597a4e694e44646b4c544579595459744e445a694f4330354d7a63344c54557a4d5463785a6a55774f5451314d53356b62324d3d&fich=45c3b47d-12a6-46b8-9378-53171f509451.doc&Inline=true",
  "IniNr": "1000",
  "IniObs": null,
  "IniSel": "4",

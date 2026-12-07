@@ -956,7 +956,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a4e6c5a575a6b5a544d324c545931595749744e475a684d6930344e32526d4c57597a4e444e6a597a4d784d6a41334d6935775a47593d&fich=3eefde36-65ab-4fa2-87df-f343cc312072.pdf&Inline=true",
+     "anexoNome": "Texto do Parecer"
+    }
+   ],
    "CodigoFase": "172",
    "Comissao": null,
    "DataFase": "2019-02-08",

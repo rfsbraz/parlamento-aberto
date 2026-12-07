@@ -1,7 +1,12 @@
 {
  "DataFimleg": "2019-10-24",
  "DataInicioleg": "2018-09-15",
- "IniAnexos": null,
+ "IniAnexos": [
+  {
+   "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a49324f475a6b4e475a6a4c57566a5a4455744e4455304d6931684d5759774c544269596d59354e54426a5a545577595335775a47593d&fich=268fd4fc-ecd5-4542-a1f0-0bbf950ce50a.pdf&Inline=true",
+   "anexoNome": "A.I.G."
+  }
+ ],
  "IniAutorDeputados": [
   {
    "GP": "BE",
@@ -115,7 +120,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a457a59325a684d324a6b4c546c694d6a51744e4459784e5331684e5752684c574e6a4d6d4d354e6d4e6b5a6a4d334f5335775a47593d&fich=13cfa3bd-9b24-4615-a5da-cc2c96cdf379.pdf&Inline=true",
+     "anexoNome": "Nota de Admissibilidade"
+    }
+   ],
    "CodigoFase": "10",
    "Comissao": null,
    "DataFase": "2019-03-19",
@@ -297,7 +307,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a45774e444534593252684c544e6d4f5745744e474a684d4330344d54646c4c54686c4e546b334e324e6a4e4755795a4335775a47593d&fich=10418cda-3f9a-4ba0-817e-8e5977cc4e2d.pdf&Inline=true",
+     "anexoNome": "Redistribuição à 10.ª Comissão"
+    }
+   ],
    "CodigoFase": "180",
    "Comissao": [
     {
@@ -424,7 +439,7 @@
  ],
  "IniId": "43577",
  "IniLeg": "XIII",
- "IniLinkTexto": "",
+ "IniLinkTexto": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a41354e6a4a68597a45784c574e6a4f4449744e445a6a4e7930344d4745314c5441354e5751324f54677a4e5456694e79356b62324d3d&fich=0962ac11-cc82-46c7-80a5-095d698355b7.doc&Inline=true",
  "IniNr": "1175",
  "IniObs": null,
  "IniSel": "4",

@@ -218,7 +218,20 @@
      "DatafimApreciacaoPublica": null,
      "DatainicioApreciacaoPublica": null,
      "DistribuicaoSubcomissao": null,
-     "Documentos": null,
+     "Documentos": [
+      {
+       "DataDocumento": "2020-02-12",
+       "TipoDocumento": "Nota técnica",
+       "TituloDocumento": "Nota Técnica - Projeto de Lei 1236/XIII (4.ª) (ILC)",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953565a4d5a5763765130394e4c7a457951304e444c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764d3255344d6d45324e574d744d5459795a433030596a45774c5746695a6a67745a4749344d5441304d7a67794f5451784c6e426b5a673d3d&fich=3e82a65c-162d-4b10-abf8-db8104382941.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2020-02-12",
+       "TipoDocumento": "Parecer",
+       "TituloDocumento": "Parecer - Projeto de Lei 1236/XIII (4.ª) (ILC) ",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953565a4d5a5763765130394e4c7a457951304e444c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764e6a51304d6d4978597a51744e44457a5a4330305a6a63314c54686b4f5745745a4759794d474d314e6a686c4e546b304c6c424552673d3d&fich=6442b1c4-413d-4f75-8d9a-df20c568e594.PDF&Inline=true"
+      }
+     ],
      "GpAgendamentoPlenario": null,
      "IdComissao": "7484",
      "Legislatura": null,
@@ -364,7 +377,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953565a4d5a5763765247396a6457316c626e527663306c7561574e7059585270646d45764d6a5a6959574977595751744d5467344e4330304e7a677a4c57457a4d4755744f5464684f5749345a446b78597a51324c6e426b5a673d3d&fich=26bab0ad-1884-4783-a30e-97a9b8d91c46.pdf&Inline=true",
+     "anexoNome": "Requerimento de renovação"
+    }
+   ],
    "CodigoFase": "225",
    "Comissao": null,
    "DataFase": "2019-11-14",

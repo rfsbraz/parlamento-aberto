@@ -110,7 +110,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c3259335a574a6a596a51314c5745305a544d744e474e694d6931694d474a6b4c5745784e57566d5954637a4e5756694f4335775a47593d&fich=f7ebcb45-a4e3-4cb2-b0bd-a15efa735eb8.pdf&Inline=true",
+     "anexoNome": "Nota de admissibilidade"
+    }
+   ],
    "CodigoFase": "10",
    "Comissao": null,
    "DataFase": "2016-10-06",
@@ -221,7 +226,14 @@
      "DatafimApreciacaoPublica": null,
      "DatainicioApreciacaoPublica": null,
      "DistribuicaoSubcomissao": null,
-     "Documentos": null,
+     "Documentos": [
+      {
+       "DataDocumento": "2017-02-15",
+       "TipoDocumento": "Parecer",
+       "TituloDocumento": "Parecer da COFMA e Nota Técnica",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453383151303947545545765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e686279396c4e446b354e5455324d6931684d6a41784c5451794e6d4574595449324d4330784f546868597a45344d7a566a4d7a417555455247&fich=e4995562-a201-426a-a260-198ac1835c30.PDF&Inline=true"
+      }
+     ],
      "GpAgendamentoPlenario": null,
      "IdComissao": "4528",
      "Legislatura": null,

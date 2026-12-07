@@ -1,7 +1,20 @@
 {
- "DataFimleg": "2026-09-15",
+ "DataFimleg": "2026-09-14",
  "DataInicioleg": "2025-06-03",
- "IniAnexos": null,
+ "IniAnexos": [
+  {
+   "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c324a6a4d324a6d5a6a4d324c5451784e3245744e4455334e7930345a6d5a6a4c5745775a475533595459324d4445344d5335775a47593d&fich=bc3bff36-417a-4577-8ffc-a0de7a660181.pdf&Inline=true",
+   "anexoNome": "A.I.G."
+  },
+  {
+   "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c3245354e545a6c4d3251344c54646c5a544d744e4745325a6930354d7a646a4c5445324d3249305a6a67324f4756685a5335775a47593d&fich=a956e3d8-7ee3-4a6f-937c-163b4f868eae.pdf&Inline=true",
+   "anexoNome": "Anexo 1"
+  },
+  {
+   "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a646b4d324e6d5a6d4d314c545269597a51744e445a69596931684d54497a4c544d335a474d7a4e7a6b784e3255345a6935775a47593d&fich=7d3cffc5-4bc4-46bb-a123-37dc37917e8f.pdf&Inline=true",
+   "anexoNome": "Anexo 2"
+  }
+ ],
  "IniAutorDeputados": [
   {
    "GP": "PSD",
@@ -574,7 +587,26 @@
      "DatafimApreciacaoPublica": null,
      "DatainicioApreciacaoPublica": null,
      "DistribuicaoSubcomissao": null,
-     "Documentos": null,
+     "Documentos": [
+      {
+       "DataDocumento": "2026-07-21",
+       "TipoDocumento": "Redação final",
+       "TituloDocumento": "Redação Final",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c304e50545338784d304e535256424d4c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738765a6a42695954686d595445744f545a6c4d433030597a51304c57497a4f4455744e54466d4d6d52685a57517a4e5441314c6e426b5a673d3d&fich=f0ba8fa1-96e0-4c44-b385-51f2daed3505.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2026-07-21",
+       "TipoDocumento": "Redação final",
+       "TituloDocumento": "Redação Final - Anexo I",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c304e50545338784d304e535256424d4c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764f474e6b4d5449774d5463744d6a59354e793030597a41794c574668597a59745a4459774e6a41354d546778596a6b324c6e426b5a673d3d&fich=8cd12017-2697-4c02-aac6-d60609181b96.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2026-07-21",
+       "TipoDocumento": "Redação final",
+       "TituloDocumento": "Redação Final - Anexo II",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c304e50545338784d304e535256424d4c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a59573876596d56695a47557a4d4759744d324533596930304e4463314c574a6c5a544d745a5749794f574d314e6a55774e7a49784c6e426b5a673d3d&fich=bebde30f-3a7b-4475-bee3-eb29c5650721.pdf&Inline=true"
+      }
+     ],
      "GpAgendamentoPlenario": null,
      "IdComissao": "8459",
      "Legislatura": null,
@@ -770,7 +802,7 @@
  ],
  "IniId": "356115",
  "IniLeg": "XVII",
- "IniLinkTexto": "",
+ "IniLinkTexto": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c3245784e6a45355a444d324c5746684e7a51744e44466b4d5330345932566c4c54466a4e7a5a695a6d4a6d4d7a51354e43356b62324d3d&fich=a1619d36-aa74-41d1-8cee-1c76bfbf3494.doc&Inline=true",
  "IniNr": "415",
  "IniObs": null,
  "IniSel": "1",

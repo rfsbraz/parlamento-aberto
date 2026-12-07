@@ -115,7 +115,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c3252684e7a426a4e44677a4c5441304e6a51744e474d30596930345a6a526b4c546868593249784d6d55304f544d775a5335775a47593d&fich=da70c483-0464-4c4b-8f4d-8acb12e4930e.pdf&Inline=true",
+     "anexoNome": "Nota de admissibilidade"
+    }
+   ],
    "CodigoFase": "10",
    "Comissao": null,
    "DataFase": "2016-09-16",
@@ -251,16 +256,40 @@
      "DistribuicaoSubcomissao": null,
      "Documentos": [
       {
+       "DataDocumento": "2017-06-22",
+       "TipoDocumento": "Proposta de alteração",
+       "TituloDocumento": "Propostas de alteração do PCP",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e5054533834513056444c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764e324e68596a466d4d5749745a546b314d4330305a6a637a4c54686d595445744d6a42694d6d566b4f5751344f57517a4c6e426b5a673d3d&fich=7cab1f1b-e950-4f73-8fa1-20b2ed9d89d3.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2017-06-22",
+       "TipoDocumento": "Proposta de alteração",
+       "TituloDocumento": "Propostas de alteração do PS",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e5054533834513056444c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764f57526c4d7a56694e6a55745a4449774e6930305a57466a4c546c6d5a5467744e3256685a6d4531593249785932466d4c6e426b5a673d3d&fich=9de35b65-d206-4eac-9fe8-7eafa5cb1caf.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2017-06-22",
+       "TipoDocumento": "Proposta de alteração",
+       "TituloDocumento": "Propostas de alteração do PS",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e5054533834513056444c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a59573876593245344d6d566a4d6d55744d6a686c595330305a544d334c574a6a4e324d744d5445325a44466d596a686d4e4455334c6e426b5a673d3d&fich=ca82ec2e-28ea-4e37-bc7c-116d1fb8f457.pdf&Inline=true"
+      },
+      {
        "DataDocumento": "2017-06-14",
        "TipoDocumento": "Link",
        "TituloDocumento": "Registo áudio da votação na reunião de 14 de junho de 2017, (1ª parte - minuto 09.09 ao minuto 31.28) ",
-       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063446f764c334e79646e5a705a4756764d79397a6158526c4c33687061576c735a5763764d6e4e734c324e76625338774f46396a5a574d765932566a587a49774d5463774e6a4530587a45756258417a&fich=cec_20170614_1.mp3&Inline=true"
+       "URL": "http://media.parlamento.pt/site/xiiileg/2sl/com/08_cec/cec_20170614_1.mp3"
       },
       {
        "DataDocumento": "2017-06-14",
        "TipoDocumento": "Link",
        "TituloDocumento": "Registo áudio da votação na reunião de 14 de junho de 2017, (2ª parte - minuto 00.01 ao minuto 04.45.49) ",
-       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063446f764c334e79646e5a705a4756764d79397a6158526c4c31684a53556c4d525563764d6c4e4d4c304e50545338774f46394452554d7651305644587a49774d5463774e6a4530587a49756258417a&fich=CEC_20170614_2.mp3&Inline=true"
+       "URL": "http://media.parlamento.pt/site/XIIILEG/2SL/COM/08_CEC/CEC_20170614_2.mp3"
+      },
+      {
+       "DataDocumento": "2017-06-22",
+       "TipoDocumento": "Texto final",
+       "TituloDocumento": "Texto Final",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e5054533834513056444c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764d574a6b4d6d5a695a5451744e7a41304d5330304e54426b4c5746684d5749744e4445334f5441324d6d4a6a593255304c6e426b5a673d3d&fich=1bd2fbe4-7041-450d-aa1b-4179062bcce4.pdf&Inline=true"
       }
      ],
      "GpAgendamentoPlenario": null,
@@ -768,7 +797,20 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c3255794d4752695a5759314c544d334e7a45744e4749794e7931685a574e694c54686a5a4756695a44597a4e7a67334d7935775a47593d&fich=e20dbef5-3771-4b27-aecb-8cdebd637873.pdf&Inline=true",
+     "anexoNome": "Propostas de alteração do BE"
+    },
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c32557a4e574d784e54637a4c5455344d3249744e474e694e533035596d4d324c546b7a596a67344e4751794e6d4a6a5a4335775a47593d&fich=e35c1573-583b-4cb5-9bc6-93b884d26bcd.pdf&Inline=true",
+     "anexoNome": "Propostas de alteração do PCP"
+    },
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a51784e5749784d5441354c54646d4d4445744e4467324e7931694e446b334c5759795a6a42684d47593259324d355a5335775a47593d&fich=415b1109-7f01-4867-b497-f2f0a0f6cc9e.pdf&Inline=true",
+     "anexoNome": "Propostas de alteração do PS"
+    }
+   ],
    "CodigoFase": "260",
    "Comissao": null,
    "DataFase": "2017-03-24",

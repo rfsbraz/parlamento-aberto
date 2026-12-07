@@ -1,7 +1,20 @@
 {
  "DataFimleg": "2019-10-24",
  "DataInicioleg": "2018-09-15",
- "IniAnexos": null,
+ "IniAnexos": [
+  {
+   "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c3255305a4451774f4455304c544d34596a6b744e474a694d433034593255774c5759344f4759344e474a685a6d5531596935775a47593d&fich=e4d40854-38b9-4bb0-8ce0-f88f84bafe5b.pdf&Inline=true",
+   "anexoNome": "Parecer CES"
+  },
+  {
+   "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a646d4d6d4d784d4755324c5745784e7a6b744e4746685a6931685a4749314c545a6c4f474a6d4d444a6c4d6d45325a4335775a47593d&fich=7f2c10e6-a179-4aaf-adb5-6e8bf02e2a6d.pdf&Inline=true",
+   "anexoNome": "A.I.G."
+  },
+  {
+   "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c324e6c4e5759354d7a526b4c546869597a4d744e474d304f5331684e4755324c5755314d44566c5932566b4e4751324d4335775a47593d&fich=ce5f934d-8bc3-4c49-a4e6-e505eced4d60.pdf&Inline=true",
+   "anexoNome": "Errata"
+  }
+ ],
  "IniAutorDeputados": null,
  "IniAutorGruposParlamentares": null,
  "IniAutorOutros": {
@@ -218,7 +231,14 @@
      "DatafimApreciacaoPublica": null,
      "DatainicioApreciacaoPublica": null,
      "DistribuicaoSubcomissao": null,
-     "Documentos": null,
+     "Documentos": [
+      {
+       "DataDocumento": "2018-10-24",
+       "TipoDocumento": "Parecer",
+       "TituloDocumento": "Pareceres sectoriais CACDLG - Áreas da Justiça; Administração Interna e Igualdade ",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453387851304644524578484c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738765a544268596a497a4e5751744d324535597930304d324a6a4c5745774e44497459544e6a593255324e544d314d7a6b784c6e426b5a673d3d&fich=e0ab235d-3a9c-43bc-a042-a3cce6535391.pdf&Inline=true"
+      }
+     ],
      "GpAgendamentoPlenario": null,
      "IdComissao": "4524",
      "Legislatura": null,
@@ -368,7 +388,14 @@
      "DatafimApreciacaoPublica": null,
      "DatainicioApreciacaoPublica": null,
      "DistribuicaoSubcomissao": null,
-     "Documentos": null,
+     "Documentos": [
+      {
+       "DataDocumento": "2018-10-25",
+       "TipoDocumento": "Parecer",
+       "TituloDocumento": "Parecer da Comissão de Negócios Estrangeiros e Comunidades Portuguesas",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453387951303546513141765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e68627938354f474a684e324a694f5330334d6d4a6b4c54526a4e6d51745954426c5a6930324e7a6b774d4745334f5455345a4467756347526d&fich=98ba7bb9-72bd-4c6d-a0ef-67900a7958d8.pdf&Inline=true"
+      }
+     ],
      "GpAgendamentoPlenario": null,
      "IdComissao": "4525",
      "Legislatura": null,
@@ -489,7 +516,14 @@
      "DatafimApreciacaoPublica": null,
      "DatainicioApreciacaoPublica": null,
      "DistribuicaoSubcomissao": null,
-     "Documentos": null,
+     "Documentos": [
+      {
+       "DataDocumento": "2018-10-24",
+       "TipoDocumento": "Parecer",
+       "TituloDocumento": "Parecer  da 3.ª CDN referente à PPL n.º 155/XIII/4.ª (GOV)",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453387a5130524f4c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764e574534596a686b5a444574597a68694e4330304e32526c4c57466a4f4467744e574d344e574d345a6d4a6b4d446b344c6e426b5a673d3d&fich=5a8b8dd1-c8b4-47de-ac88-5c85c8fbd098.pdf&Inline=true"
+      }
+     ],
      "GpAgendamentoPlenario": null,
      "IdComissao": "4526",
      "Legislatura": null,
@@ -613,7 +647,20 @@
      "DatafimApreciacaoPublica": null,
      "DatainicioApreciacaoPublica": null,
      "DistribuicaoSubcomissao": null,
-     "Documentos": null,
+     "Documentos": [
+      {
+       "DataDocumento": "2018-10-26",
+       "TipoDocumento": "Nota técnica",
+       "TituloDocumento": "Nota Técnica",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453383151303947545545765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e686279396a4e4752684e4442694f53316c5a4456694c54517a4e4455744f544d355a53316a4f4441344f44466a4e6a566d597a59756347526d&fich=c4da40b9-ed5b-4345-939e-c80881c65fc6.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2018-10-26",
+       "TipoDocumento": "Parecer",
+       "TituloDocumento": "Parecer da COFMA",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453383151303947545545765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e68627938334d3255794e7a49785a4330774e6a45344c5451305a5463744f5749355a693169595455304d4455785a6d59304e6a41756347526d&fich=73e2721d-0618-44e7-9b9f-ba54051ff460.pdf&Inline=true"
+      }
+     ],
      "GpAgendamentoPlenario": null,
      "IdComissao": "4528",
      "Legislatura": null,
@@ -783,7 +830,14 @@
      "DatafimApreciacaoPublica": null,
      "DatainicioApreciacaoPublica": null,
      "DistribuicaoSubcomissao": null,
-     "Documentos": null,
+     "Documentos": [
+      {
+       "DataDocumento": "2018-10-24",
+       "TipoDocumento": "Pareceres AP",
+       "TituloDocumento": "Parecer",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e50545338325130564a543141765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e68627938774f54557a4d544e685a5330305a474a6a4c54526c4e54457459544577597930355a6a4d784e574978596d5934597a41756347526d&fich=095313ae-4dbc-4e51-a10c-9f315b1bf8c0.pdf&Inline=true"
+      }
+     ],
      "GpAgendamentoPlenario": null,
      "IdComissao": "4529",
      "Legislatura": null,
@@ -918,7 +972,14 @@
      "DatafimApreciacaoPublica": null,
      "DatainicioApreciacaoPublica": null,
      "DistribuicaoSubcomissao": null,
-     "Documentos": null,
+     "Documentos": [
+      {
+       "DataDocumento": "2018-10-25",
+       "TipoDocumento": "Parecer",
+       "TituloDocumento": "Parecer da CAM - PPL 155/XIII/4ª (GOV)",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e50545338335130464e4c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a59573876597a566a4d6d526a596a63744f5441334e7930304d44517a4c5467334d6a63744d6a68694e6a646b5a6a686d5954646c4c6e426b5a673d3d&fich=c5c2dcb7-9077-4043-8727-28b67df8fa7e.pdf&Inline=true"
+      }
+     ],
      "GpAgendamentoPlenario": null,
      "IdComissao": "4530",
      "Legislatura": null,
@@ -1067,7 +1128,14 @@
      "DatafimApreciacaoPublica": null,
      "DatainicioApreciacaoPublica": null,
      "DistribuicaoSubcomissao": null,
-     "Documentos": null,
+     "Documentos": [
+      {
+       "DataDocumento": "2018-10-23",
+       "TipoDocumento": "Parecer",
+       "TituloDocumento": "OF e Parecer COFMA da PPL 155",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e5054533834513056444c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764d4456694e7a45784f574d744f474e684e4330304e444a6d4c546c6a4f4451744e6a6b784d6d51774d4451784e4463334c6e426b5a673d3d&fich=05b7119c-8ca4-442f-9c84-6912d0041477.pdf&Inline=true"
+      }
+     ],
      "GpAgendamentoPlenario": null,
      "IdComissao": "4531",
      "Legislatura": null,
@@ -1192,7 +1260,14 @@
      "DatafimApreciacaoPublica": null,
      "DatainicioApreciacaoPublica": null,
      "DistribuicaoSubcomissao": null,
-     "Documentos": null,
+     "Documentos": [
+      {
+       "DataDocumento": "2018-10-24",
+       "TipoDocumento": "Parecer",
+       "TituloDocumento": "Parecer das Grandes Opções do Plano para 2019 da 9.ª CS",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453383551314d765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e686279396d4d325a69597a67314d4330355a6d45794c5451354d7a45744f57566c4d7930304e446b335a5449354f4446694d5751756347526d&fich=f3fbc850-9fa2-4931-9ee3-4497e2981b1d.pdf&Inline=true"
+      }
+     ],
      "GpAgendamentoPlenario": null,
      "IdComissao": "4532",
      "Legislatura": null,
@@ -1296,7 +1371,14 @@
      "DatafimApreciacaoPublica": null,
      "DatainicioApreciacaoPublica": null,
      "DistribuicaoSubcomissao": null,
-     "Documentos": null,
+     "Documentos": [
+      {
+       "DataDocumento": "2018-10-24",
+       "TipoDocumento": "Parecer",
+       "TituloDocumento": "Parecer sobre a PPL n.º 155/XIII/4.ª (GOV) - \"Aprova as Grandes Opções do Plano para 2019\"",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e50545338784d454e5555314d765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e686279396d4d6a4d334e6a466b4d79316b4e3259314c54526d4f4451745954646b4e5330314e545a6a4e7a59775a6a51354e6d49756347526d&fich=f23761d3-d7f5-4f84-a7d5-556c760f496b.pdf&Inline=true"
+      }
+     ],
      "GpAgendamentoPlenario": null,
      "IdComissao": "4533",
      "Legislatura": null,
@@ -1430,7 +1512,14 @@
      "DatafimApreciacaoPublica": null,
      "DatainicioApreciacaoPublica": null,
      "DistribuicaoSubcomissao": null,
-     "Documentos": null,
+     "Documentos": [
+      {
+       "DataDocumento": "2018-10-23",
+       "TipoDocumento": "Parecer",
+       "TituloDocumento": "Parecer da CAOTDPLH",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e50545338784d554e4254315245554578494c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738765a5749334d574e6b5a4755745a4751774d6930304e6d566b4c5746694d5745744d6d4d354d474d785a5449334d4755794c6e426b5a673d3d&fich=eb71cdde-dd02-46ed-ab1a-2c90c1e270e2.pdf&Inline=true"
+      }
+     ],
      "GpAgendamentoPlenario": null,
      "IdComissao": "4534",
      "Legislatura": null,
@@ -1547,7 +1636,14 @@
      "DatafimApreciacaoPublica": null,
      "DatainicioApreciacaoPublica": null,
      "DistribuicaoSubcomissao": null,
-     "Documentos": null,
+     "Documentos": [
+      {
+       "DataDocumento": "2018-10-24",
+       "TipoDocumento": "Parecer",
+       "TituloDocumento": "Parecer sobre a proposta de lei n.º 155/XIII (4.ª) ",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e50545338784d6b4e44513070454c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764d474a6c4d6a4a69595751745a5463314e5330304e6d56694c5749324d4755745a446b344f44466a4f5467354f4759334c6c424552673d3d&fich=0be22bad-e755-46eb-b60e-d9881c9898f7.PDF&Inline=true"
+      }
+     ],
      "GpAgendamentoPlenario": null,
      "IdComissao": "4535",
      "Legislatura": null,
@@ -1681,7 +1777,14 @@
      "DatafimApreciacaoPublica": null,
      "DatainicioApreciacaoPublica": null,
      "DistribuicaoSubcomissao": null,
-     "Documentos": null,
+     "Documentos": [
+      {
+       "DataDocumento": "2018-11-07",
+       "TipoDocumento": "Parecer",
+       "TituloDocumento": "Grandes Opções do Plano para 2019",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e5054533830513046464c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a59573876596a51314d444e6c4e5745745a444a684f5330305a5463334c57466a4d7a4d744d7a63345957466959324d774e7a646d4c6e426b5a673d3d&fich=b4503e5a-d2a9-4e77-ac33-378aabcc077f.pdf&Inline=true"
+      }
+     ],
      "GpAgendamentoPlenario": null,
      "IdComissao": "4527",
      "Legislatura": null,
@@ -1809,7 +1912,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a677a4f44466d4d7a59794c5749774e4759744e474a6a4d5330344d324d334c574e694e4455334e6a41324e6a5a685a4335775a47593d&fich=8381f362-b04f-4bc1-83c7-cb45760666ad.pdf&Inline=true",
+     "anexoNome": "Texto do Parecer"
+    }
+   ],
    "CodigoFase": "172",
    "Comissao": null,
    "DataFase": "2018-10-26",
@@ -1832,7 +1940,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a46685954646b4e47466d4c544133595441744e4445334d6930355a5455784c54646a5a6d517a4d6a51344d7a4a694d4335775a47593d&fich=1aa7d4af-07a0-4172-9e51-7cfd324832b0.pdf&Inline=true",
+     "anexoNome": "Texto do Parecer"
+    }
+   ],
    "CodigoFase": "174",
    "Comissao": null,
    "DataFase": "2018-10-26",
@@ -1855,7 +1968,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a51305a6d49775a4459304c5745324d5755744e4441304e7930344d3245334c5451795a6a646b4d7a426b5a44466b597935775a47593d&fich=44fb0d64-a61e-4047-83a7-42f7d30dd1dc.pdf&Inline=true",
+     "anexoNome": "Texto do Parecer"
+    }
+   ],
    "CodigoFase": "175",
    "Comissao": null,
    "DataFase": "2018-10-26",
@@ -1878,7 +1996,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a45354f444a6b4e7a67344c544530595749744e47566c4e6930344e7a4d774c54557a5a44466a4f4751774d7a46694e6935775a47593d&fich=1982d788-14ab-4ee6-8730-53d1c8d031b6.pdf&Inline=true",
+     "anexoNome": "Texto do Parecer"
+    }
+   ],
    "CodigoFase": "173",
    "Comissao": null,
    "DataFase": "2018-10-29",
@@ -2252,7 +2375,32 @@
      "DatafimApreciacaoPublica": null,
      "DatainicioApreciacaoPublica": null,
      "DistribuicaoSubcomissao": null,
-     "Documentos": null,
+     "Documentos": [
+      {
+       "DataDocumento": "2018-11-13",
+       "TipoDocumento": "Parecer",
+       "TituloDocumento": "Parecer do CES",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453383151303947545545765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e686279396d4f5445304e6d49324f43303359574a684c5451325a5749744f574a6c597930314d3246684d54526d4f475931597a41756347526d&fich=f9146b68-7aba-46eb-9bec-53aa14f8f5c0.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2018-11-16",
+       "TipoDocumento": "Proposta de alteração",
+       "TituloDocumento": "Proposta de Alteração GP PS",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453383151303947545545765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e686279396b596d5534596d55795a6930795a4759774c5451794d4463744f4445334e53316a5a6a557a5a6a51774d6a49775a6d55755a47396a65413d3d&fich=dbe8be2f-2df0-4207-8175-cf53f40220fe.docx&Inline=true"
+      },
+      {
+       "DataDocumento": "2018-11-26",
+       "TipoDocumento": "Relatório",
+       "TituloDocumento": "Relatório de Discussão e Votação, na especialidade.",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453383151303947545545765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e6862793831597a67324d7a63784e53307a5954466d4c5451355a5441744f5467784d4331684e544e684d4455314e474977597a51756347526d&fich=5c863715-3a1f-49e0-9810-a53a0554b0c4.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2018-12-07",
+       "TipoDocumento": "Texto final",
+       "TituloDocumento": "Texto final",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453383151303947545545765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e68627938345a6a673259544d7959693032596a42684c5451324f5445744f574a694d533169597a566b4f57526a5a6d4d7a4d7a51756347526d&fich=8f86a32b-6b0a-4691-9bb1-bc5d9dcfc334.pdf&Inline=true"
+      }
+     ],
      "GpAgendamentoPlenario": null,
      "IdComissao": "4528",
      "Legislatura": null,
@@ -5859,7 +6007,14 @@
      "DatafimApreciacaoPublica": null,
      "DatainicioApreciacaoPublica": null,
      "DistribuicaoSubcomissao": null,
-     "Documentos": null,
+     "Documentos": [
+      {
+       "DataDocumento": "2018-12-18",
+       "TipoDocumento": "Redacção final",
+       "TituloDocumento": "Redação final fixada pela COFMA",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453383151303947545545765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e68627938344d7a566a4e5445334d43316a5a546b334c5451794e6d51744f44466c4d79316c4d4467334f445a6b4f4445344d444d756347526d&fich=835c5170-ce97-426d-81e3-e08786d81803.pdf&Inline=true"
+      }
+     ],
      "GpAgendamentoPlenario": null,
      "IdComissao": "4528",
      "Legislatura": null,
@@ -5908,7 +6063,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a4e694d4459355a6a68684c545a6b4d6a63744e446b345a6931694e4755774c57457a597a646c596d55355a4745304e6935775a47593d&fich=3b069f8a-6d27-498f-b4e0-a3c7ebe9da46.pdf&Inline=true",
+     "anexoNome": "Requerimento apresentado pelo PS"
+    }
+   ],
    "CodigoFase": "345",
    "Comissao": null,
    "DataFase": "2018-12-19",
@@ -6082,7 +6242,7 @@
  ],
  "IniId": "43116",
  "IniLeg": "XIII",
- "IniLinkTexto": "",
+ "IniLinkTexto": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a49775a6a4135593259354c5441784e7a55744e474a6c5a6931684e6a5a6c4c57566c4d6d4d774d7a6c6a4e544a6b4f43356b62324d3d&fich=20f09cf9-0175-4bef-a66e-ee2c039c52d8.doc&Inline=true",
  "IniNr": "155",
  "IniObs": null,
  "IniSel": "4",

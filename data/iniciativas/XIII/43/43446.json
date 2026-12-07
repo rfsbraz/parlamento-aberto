@@ -1,7 +1,12 @@
 {
  "DataFimleg": "2019-10-24",
  "DataInicioleg": "2018-09-15",
- "IniAnexos": null,
+ "IniAnexos": [
+  {
+   "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c325a6b4f575934596a67334c574a6c4e5751744e444268596931694f5752694c574534595455325a6a6b774d7a51345a6935775a47593d&fich=fd9f8b87-be5d-40ab-b9db-a8a56f90348f.pdf&Inline=true",
+   "anexoNome": "A.I.G"
+  }
+ ],
  "IniAutorDeputados": null,
  "IniAutorGruposParlamentares": null,
  "IniAutorOutros": {
@@ -15,7 +20,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a41314e44417a4d3259324c574a6a4f574d744e4749325a4331695a44557a4c5451354d574668596a4e68596a5978597935775a47593d&fich=054033f6-bc9c-4b6d-bd53-491aab3ab61c.pdf&Inline=true",
+     "anexoNome": "Nota de Admissibilidade"
+    }
+   ],
    "CodigoFase": "10",
    "Comissao": null,
    "DataFase": "2019-02-15",
@@ -247,6 +257,12 @@
        "TipoDocumento": "Link",
        "TituloDocumento": "Link dos contributos",
        "URL": "https://www.parlamento.pt/sites/COM/XIIILeg/10CTSS/Paginas/IniciativasApreciacaoPublica.aspx?t=535659675532567a63384f6a6279424d5a5764706332786864476c325953394462323530636d6c6964585276633139515545776762693743756941784f44593d&Path=6148523063446f764c324679626d56304c334e706447567a4c31684a53556c4d5a5763765130394e4c7a45775131525455793942636e463161585a765132397461584e7a595738765357357059326c6864476c3259584e4263484a6c59326c68593246765548566962476c6a5953394a566942545a584e7a77364e764945786c5a326c7a6247463061585a684c304e76626e527961574a316447397a58314251544342754c734b36494445344e673d3d"
+      },
+      {
+       "DataDocumento": "2019-03-06",
+       "TipoDocumento": "Parecer",
+       "TituloDocumento": "Parecer e Nota Técnica",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e50545338784d454e5555314d765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e68627938784d7a6c6d5a4441784e433169596d4d344c5451345a6a41744f4467334d43316c4d545a685a5756695a44677a4e6a63756347526d&fich=139fd014-bbc8-48f0-8870-e16aeebd8367.pdf&Inline=true"
       }
      ],
      "GpAgendamentoPlenario": null,
@@ -361,7 +377,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a51314f4441354d44646b4c575a694e6d45744e4463794e6930344e6d557a4c57453159574978597a4d7a4f575178595335775a47593d&fich=4580907d-fb6a-4726-86e3-a5ab1c339d1a.pdf&Inline=true",
+     "anexoNome": "Texto do Parecer"
+    }
+   ],
    "CodigoFase": "173",
    "Comissao": null,
    "DataFase": "2019-03-08",
@@ -384,7 +405,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a4a6d4d324a6d5932466b4c5749345a6a51744e44686a4f5331694e4441344c5751344e574a694d6a59324f4449324f5335775a47593d&fich=2f3bfcad-b8f4-48c9-b408-d85bb2668269.pdf&Inline=true",
+     "anexoNome": "Texto do Parecer"
+    }
+   ],
    "CodigoFase": "175",
    "Comissao": null,
    "DataFase": "2019-03-08",
@@ -1848,7 +1874,26 @@
      "DatafimApreciacaoPublica": "2019-04-11",
      "DatainicioApreciacaoPublica": "2019-03-12",
      "DistribuicaoSubcomissao": null,
-     "Documentos": null,
+     "Documentos": [
+      {
+       "DataDocumento": "2019-05-30",
+       "TipoDocumento": "Texto de Substituição",
+       "TituloDocumento": "Proposta de Texto de Substituição dos GP PS, BE e PCP à PPL n.º 186/XIII/4.ª (GOV) ",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e50545338784d454e5555314d765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e686279396d4f5459795954566b4d43316c4f54526d4c54526a4e474d74595445794d6930334d32466d4d474e6a4e4755354d5749756347526d&fich=f962a5d0-e94f-4c4c-a122-73af0cc4e91b.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2019-05-30",
+       "TipoDocumento": "Proposta de alteração",
+       "TituloDocumento": "Propostas de alteração do GP BE à PPL n.º 186/XIII/4.ª (GOV) ",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e50545338784d454e5555314d765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e68627938314d6d526c596a63784f53316c59574a694c5451354e444974595442684f53307a596a55795a445178595441325a6a49756347526d&fich=52deb719-eabb-4942-a0a9-3b52d41a06f2.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2019-07-04",
+       "TipoDocumento": "Relatório",
+       "TituloDocumento": "Relatório da nova apreciação na generalidade e texto de substituição",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e50545338784d454e5555314d765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e686279396b5a6a55324e444a694e7930354d6d49774c5451324f4451744f5464685a5330784d57597a4d7a493359574a6a596d51756347526d&fich=df5642b7-92b0-4684-97ae-11f3327abcbd.pdf&Inline=true"
+      }
+     ],
      "GpAgendamentoPlenario": null,
      "IdComissao": "4533",
      "Legislatura": null,
@@ -2010,7 +2055,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a49304e44497a5a5745324c574e6a595441744e4451794e6931695a6d4a6d4c5745314f574e684e5749774d6a51324f5335775a47593d&fich=24423ea6-cca0-4426-bfbf-a59ca5b02469.pdf&Inline=true",
+     "anexoNome": "Texto do Parecer"
+    }
+   ],
    "CodigoFase": "174",
    "Comissao": null,
    "DataFase": "2019-04-16",
@@ -2473,7 +2523,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a4177596a426a4f54646c4c545932596a49744e47526a4f5331694d7a686c4c545131595445344d7a41775a5449794f4335775a47593d&fich=00b0c97e-66b2-4dc9-b38e-45a18300e228.pdf&Inline=true",
+     "anexoNome": "Texto do Parecer"
+    }
+   ],
    "CodigoFase": "172",
    "Comissao": null,
    "DataFase": "2019-07-12",
@@ -2517,7 +2572,14 @@
      "DatafimApreciacaoPublica": null,
      "DatainicioApreciacaoPublica": null,
      "DistribuicaoSubcomissao": null,
-     "Documentos": null,
+     "Documentos": [
+      {
+       "DataDocumento": "2019-07-25",
+       "TipoDocumento": "Redacção final",
+       "TituloDocumento": "Redação Final",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e50545338784d454e5555314d765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e68627938345a5755304e54566b4e5330354e7a52684c54513459546774596a5a6b5969316d5a6d5a6d597a51354d445a6d4e4467756347526d&fich=8ee455d5-974a-48a8-b6db-ffffc4906f48.pdf&Inline=true"
+      }
+     ],
      "GpAgendamentoPlenario": null,
      "IdComissao": "4533",
      "Legislatura": null,
@@ -2717,7 +2779,7 @@
  ],
  "IniId": "43446",
  "IniLeg": "XIII",
- "IniLinkTexto": "",
+ "IniLinkTexto": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c3249324e444268597a42694c57526d4d4751744e44677759793035595759334c5749324d475a6b595463334e5449334e53356b62324d3d&fich=b640ac0b-df0d-480c-9af7-b60fda775275.doc&Inline=true",
  "IniNr": "186",
  "IniObs": null,
  "IniSel": "4",

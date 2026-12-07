@@ -110,7 +110,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c32526a4d47526a4d32466d4c54426b596d4d744e44686d597930344e44526b4c546b334d6a45784f4756685a5451334d6935775a47593d&fich=dc0dc3af-0dbc-48fc-844d-972118eae472.pdf&Inline=true",
+     "anexoNome": "Nota de Admissibilidade"
+    }
+   ],
    "CodigoFase": "10",
    "Comissao": null,
    "DataFase": "2019-05-03",
@@ -221,7 +226,32 @@
      "DatafimApreciacaoPublica": null,
      "DatainicioApreciacaoPublica": null,
      "DistribuicaoSubcomissao": null,
-     "Documentos": null,
+     "Documentos": [
+      {
+       "DataDocumento": "2019-06-11",
+       "TipoDocumento": "Pareceres AP",
+       "TituloDocumento": "Contributo - Associação Portuguesa de Mulheres Jurístas",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453387851304644524578484c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a59573876596a597959324e6a4d44457459575577596930304f4451314c5467355a474d744e474e6c5a54526c4e3249784d5459314c6e426b5a673d3d&fich=b62ccc01-ae0b-4845-89dc-4cee4e7b1165.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2019-06-26",
+       "TipoDocumento": "Informação",
+       "TituloDocumento": "Ofício 1.ª-CACDLG - Não emissão de parecer ",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453387851304644524578484c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738765a6a59354f475a6a595751744e7a5132597930304d44426c4c546b354e6d51745a6d5a6a4d544131597a63335a4449774c6e426b5a673d3d&fich=f698fcad-746c-400e-996d-ffc105c77d20.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2019-09-16",
+       "TipoDocumento": "Pareceres AP",
+       "TituloDocumento": "Parecer - Conselho Superior da Magistratura",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453387851304644524578484c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764d5751354e6a67354d7a45744d446869597930304d5755334c546778596d59744d546b3259544a6d4d7a59324e4445334c6e426b5a673d3d&fich=1d968931-08bc-41e7-81bf-196a2f366417.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2019-07-02",
+       "TipoDocumento": "Pareceres AP",
+       "TituloDocumento": "Parecer - Conselho Superior do Ministério Público",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453387851304644524578484c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764d5756685a5759794e4745744f446c6a4e7930304e6a4e684c5749324e7a55745a44457a4f5464694f5459355a4445354c6e426b5a673d3d&fich=1eaef24a-89c7-463a-b675-d1397b969d19.pdf&Inline=true"
+      }
+     ],
      "GpAgendamentoPlenario": null,
      "IdComissao": "4524",
      "Legislatura": null,

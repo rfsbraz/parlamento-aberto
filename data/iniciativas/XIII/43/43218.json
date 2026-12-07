@@ -15,7 +15,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a51344f5441794f44426b4c544d315a4459744e446731595330344e7a45314c5451334e3251794d4445794e44566c597935775a47593d&fich=4890280d-35d6-485a-8715-477d201245ec.pdf&Inline=true",
+     "anexoNome": "Nota de Admissibilidade"
+    }
+   ],
    "CodigoFase": "10",
    "Comissao": null,
    "DataFase": "2018-12-19",
@@ -175,7 +180,14 @@
      "DatafimApreciacaoPublica": null,
      "DatainicioApreciacaoPublica": null,
      "DistribuicaoSubcomissao": null,
-     "Documentos": null,
+     "Documentos": [
+      {
+       "DataDocumento": "2019-01-31",
+       "TipoDocumento": "Parecer",
+       "TituloDocumento": "Parecer  da 3.ª CDN referente à PPL n.º 172/XIII/4.ª (GOV)",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453387a5130524f4c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764e4755325932526d4f4759744d3255784d7930305a5441784c574578593259744e44526d4d6a56685a6a4d784d4449774c6e426b5a673d3d&fich=4e6cdf8f-3e13-4e01-a1cf-44f25af31020.pdf&Inline=true"
+      }
+     ],
      "GpAgendamentoPlenario": null,
      "IdComissao": "4526",
      "Legislatura": null,
@@ -974,7 +986,14 @@
      "DatafimApreciacaoPublica": null,
      "DatainicioApreciacaoPublica": null,
      "DistribuicaoSubcomissao": null,
-     "Documentos": null,
+     "Documentos": [
+      {
+       "DataDocumento": "2019-04-30",
+       "TipoDocumento": "Texto final",
+       "TituloDocumento": "Texto final e relatório da discussão e votação na especialidade relativo à PPL n.º 172-XIII-4.ª GOV da 3.ª CDN",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453387a5130524f4c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a5957387659324a6a5a54646a597a51744d444934596930305a5455784c57466b4d7a6b744d4749335a47566d4e6a686d4d44466a4c6e426b5a673d3d&fich=cbce7cc4-028b-4e51-ad39-0b7def68f01c.pdf&Inline=true"
+      }
+     ],
      "GpAgendamentoPlenario": null,
      "IdComissao": "4526",
      "Legislatura": null,
@@ -1296,7 +1315,14 @@
      "DatafimApreciacaoPublica": null,
      "DatainicioApreciacaoPublica": null,
      "DistribuicaoSubcomissao": null,
-     "Documentos": null,
+     "Documentos": [
+      {
+       "DataDocumento": "2019-05-20",
+       "TipoDocumento": "Redacção final",
+       "TituloDocumento": "Fixação da Redação Final PPL n.º 172/XIII/4.ª GOV - LPM- da 3.ª CDN",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453387a5130524f4c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738765a57517a4d6d4e6b4e3251744e574533595330304e32566a4c5745334e5455744e474d324f4751344d324a6a4e6d59314c6e426b5a673d3d&fich=ed32cd7d-5a7a-47ec-a755-4c68d83bc6f5.pdf&Inline=true"
+      }
+     ],
      "GpAgendamentoPlenario": null,
      "IdComissao": "4526",
      "Legislatura": null,
@@ -1484,7 +1510,7 @@
  ],
  "IniId": "43218",
  "IniLeg": "XIII",
- "IniLinkTexto": "",
+ "IniLinkTexto": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c3259304e7a49784e6d4d784c544d33596d55744e4751304e6930355a5451774c5751354e3259324e3251334d4467335953356b62324d3d&fich=f47216c1-37be-4d46-9e40-d97f67d7087a.doc&Inline=true",
  "IniNr": "172",
  "IniObs": null,
  "IniSel": "4",

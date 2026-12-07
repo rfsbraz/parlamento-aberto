@@ -15,7 +15,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a686b5a5449344d6a4d304c5749344d6a49744e4451794e793168596d59774c54466a4f5463355a574e684d6a566a4d7935775a47593d&fich=8de28234-b822-4427-abf0-1c979eca25c3.pdf&Inline=true",
+     "anexoNome": "Nota de Admissibilidade"
+    }
+   ],
    "CodigoFase": "10",
    "Comissao": null,
    "DataFase": "2019-01-23",
@@ -149,7 +154,20 @@
      "DatafimApreciacaoPublica": null,
      "DatainicioApreciacaoPublica": null,
      "DistribuicaoSubcomissao": null,
-     "Documentos": null,
+     "Documentos": [
+      {
+       "DataDocumento": "2019-03-06",
+       "TipoDocumento": "Nota técnica",
+       "TituloDocumento": "Nota Técnica",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453383151303947545545765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e686279396b5a5456694e4755785a4331684e6d49314c54526a4e6a4d74596a59344d4331694d44426c4e544979597a55304e5459756347526d&fich=de5b4e1d-a6b5-4c63-b680-b00e522c5456.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2019-03-06",
+       "TipoDocumento": "Parecer",
+       "TituloDocumento": "Parecer",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453383151303947545545765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e686279396d596d4d354e6a466c597930775a4441794c54526b4e5751744f5745784e6930314e4751314f475a6d4e4759344e446b756347526d&fich=fbc961ec-0d02-4d5d-9a16-54d58ff4f849.pdf&Inline=true"
+      }
+     ],
      "GpAgendamentoPlenario": null,
      "IdComissao": "4528",
      "Legislatura": null,
@@ -736,7 +754,32 @@
      "DatafimApreciacaoPublica": null,
      "DatainicioApreciacaoPublica": null,
      "DistribuicaoSubcomissao": null,
-     "Documentos": null,
+     "Documentos": [
+      {
+       "DataDocumento": "2019-03-18",
+       "TipoDocumento": "Proposta de alteração",
+       "TituloDocumento": "Proposta de alteração GP PS - Art.º 63",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453383151303947545545765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e68627938304d544a6b596a4a6b4e693032596d49324c545135593249744f54526d4d69316c4f4749794e444a6c4f4467304e6a4d756347526d&fich=412db2d6-6bb6-49cb-94f2-e8b242e88463.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2019-03-18",
+       "TipoDocumento": "Proposta de alteração",
+       "TituloDocumento": "Proposta de alteração GP PS - Art.º 66 e 67",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453383151303947545545765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e686279387a595749334e7a4d334f43316d4e4759344c5452684d5449744f4449324e433034596a63794d7a4e694e4756684d4745756347526d&fich=3ab77378-f4f8-4a12-8264-8b7233b4ea0a.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2019-03-22",
+       "TipoDocumento": "Relatório",
+       "TituloDocumento": "Relatório de votação na especialidade",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453383151303947545545765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e68627938304e7a64695a6d566d4f5330325a544d794c5451354e7a4d74596a5669595330774e54517a4e546c6b5a444a695a4451756347526d&fich=477bfef9-6e32-4973-b5ba-054359dd2bd4.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2019-03-21",
+       "TipoDocumento": "Texto final",
+       "TituloDocumento": "Texto final",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453383151303947545545765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e68627938304f44526c5a5759314e6930304e3245354c5451324e6a41744f5455784d69316b4e5755354d5746694e5467324f5459756347526d&fich=484eef56-47a9-4660-9512-d5e91ab58696.pdf&Inline=true"
+      }
+     ],
      "GpAgendamentoPlenario": null,
      "IdComissao": "4528",
      "Legislatura": null,
@@ -897,7 +940,14 @@
      "DatafimApreciacaoPublica": null,
      "DatainicioApreciacaoPublica": null,
      "DistribuicaoSubcomissao": null,
-     "Documentos": null,
+     "Documentos": [
+      {
+       "DataDocumento": "2019-04-03",
+       "TipoDocumento": "Redacção final",
+       "TituloDocumento": "Redação final fixada pela COFMA",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453383151303947545545765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e68627938324e7a55774d6a63334e53316d4d544e6b4c5451304f5445744f57526b4e5330774d6d4a685a5459354f57466b595451756347526d&fich=67502775-f13d-4491-9dd5-02bae699ada4.pdf&Inline=true"
+      }
+     ],
      "GpAgendamentoPlenario": null,
      "IdComissao": "4528",
      "Legislatura": null,

@@ -25,7 +25,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a4e695a446468595445324c574a6b5a4449744e4451344d6930355a57566c4c5749784e474d324f57457a4e324a6d4d6935775a47593d&fich=3bd7aa16-bdd2-4482-9eee-b14c69a37bf2.pdf&Inline=true",
+     "anexoNome": "Nota de Admissibilidade"
+    }
+   ],
    "CodigoFase": "10",
    "Comissao": null,
    "DataFase": "2019-01-18",
@@ -136,7 +141,20 @@
      "DatafimApreciacaoPublica": null,
      "DatainicioApreciacaoPublica": null,
      "DistribuicaoSubcomissao": null,
-     "Documentos": null,
+     "Documentos": [
+      {
+       "DataDocumento": "2019-02-13",
+       "TipoDocumento": "Nota técnica",
+       "TituloDocumento": "Nota Técnica",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e50545338784d554e4254315245554578494c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764e5746684d6a6c684d3249745a54597a5a4330304d6a42684c546b334d6a67744f54646d597a4e6a595467334f5467324c6d52765933673d&fich=5aa29a3b-e63d-420a-9728-97fc3ca87986.docx&Inline=true"
+      },
+      {
+       "DataDocumento": "2019-03-14",
+       "TipoDocumento": "Parecer",
+       "TituloDocumento": "parecer da CAOTDPLH",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e50545338784d554e4254315245554578494c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738765a6a67344f4456684d6d59744d446b354d43303059544d304c574a684e5445744d5749794d446b335a446379596a55304c6e426b5a673d3d&fich=f8885a2f-0990-4a34-ba51-1b2097d72b54.pdf&Inline=true"
+      }
+     ],
      "GpAgendamentoPlenario": null,
      "IdComissao": "4534",
      "Legislatura": null,

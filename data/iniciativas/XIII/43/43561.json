@@ -231,7 +231,20 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a5579596a426a5a546b354c545577597a45744e4755355a4331684d6d5a684c574a6d4e474e6a595455794d325577597935775a47593d&fich=52b0ce99-50c1-4e9d-a2fa-bf4cca523e0c.pdf&Inline=true",
+     "anexoNome": "Propostas de alteração (PCP)"
+    },
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a41304f54426a4e4449324c54686d597a49744e475a6c4f4331694f444d354c5467775a446c6d4e6d566c596a45314e5335775a47593d&fich=0490c426-8fc2-4fe8-b839-80d9f6eeb155.pdf&Inline=true",
+     "anexoNome": "P*ropostas de alteração (PEV)"
+    },
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a6b355a544a68596d51784c5441334d444d744e4463775a5330344d4467324c57466b4d7a52694f5755774d546b775a5335775a47593d&fich=99e2abd1-0703-470e-8086-ad34b9e0190e.pdf&Inline=true",
+     "anexoNome": "Propostas de alteração (CDS-PP)"
+    }
+   ],
    "CodigoFase": "260",
    "Comissao": null,
    "DataFase": "2019-03-22",
@@ -1262,6 +1275,30 @@
        "TipoDocumento": "Link",
        "TituloDocumento": "4 - gravação audio da discussão na especialidade",
        "URL": "http://media.parlamento.pt/site/XIIILEG/4SL/COM/08_CEC/CEC_20190502_5.mp3"
+      },
+      {
+       "DataDocumento": "2019-05-08",
+       "TipoDocumento": "Outro",
+       "TituloDocumento": "Ofício PAR-AP 126,127,129",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e5054533834513056444c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764d575a6c5a5759784d7a63744e54566d4f4330305a4749334c5749324d5441744d44526d5a545a6859546b774e7a5a6a4c6e426b5a673d3d&fich=1feef137-55f8-4db7-b610-04fe6aa9076c.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2019-05-08",
+       "TipoDocumento": "Proposta de alteração",
+       "TituloDocumento": "PCP-127 - Proposta de Alteração 3A PCP.pdf",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e5054533834513056444c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764d47526d595449314d3259744d47526a4e793030593259344c5468695a5755744d6a426a4f5759345a5746684e474d334c6e426b5a673d3d&fich=0dfa253f-0dc7-4cf8-8bee-20c9f8eaa4c7.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2019-05-08",
+       "TipoDocumento": "Relatório",
+       "TituloDocumento": "Rel Vot-Final- AP 126 127 129-",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e5054533834513056444c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764e7a4e684d57517859324d744e7a646d4d6930304e5745774c546b334f4463744d6a6c6d4e5445794e6a63344e6d51784c6e426b5a673d3d&fich=73a1d1cc-77f2-45a0-9787-29f5126786d1.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2019-05-08",
+       "TipoDocumento": "Texto final",
+       "TituloDocumento": "Texto Final AP 126, 127 e  129",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e5054533834513056444c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764f44686d4d7a686a4f5751745a4442694f5330305a5445354c546b31596a6b744e7a41334f545a6d4d5446695a6d526c4c6e426b5a673d3d&fich=88f38c9d-d0b9-4e19-95b9-70796f11bfde.pdf&Inline=true"
       }
      ],
      "GpAgendamentoPlenario": null,
@@ -1361,7 +1398,16 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a51774e6a466d59544d784c546b304e4759744e474e6c4e4331684f474d324c5452695a6a5932596d566c4e4459314d43356b62324e34&fich=4061fa31-944f-4ce4-a8c6-4bf66bee4650.docx&Inline=true",
+     "anexoNome": "Requerimento de avocação e propostas de alteração apresentadas pelo CDS-PP apreciações parlamentares n.º 126/XIII/4.ª (BE), 127/XIII/4.ª (PCP) e 129/XIII/4.ª (PSD)"
+    },
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a45775a6d51334f446b354c5441354d3249744e4749344d693034595451314c54466b5a4752684e4749334d6d55774d79356b62324e34&fich=10fd7899-093b-4b82-8a45-1ddda4b72e03.docx&Inline=true",
+     "anexoNome": "Requerimento de avocação e propostas de alteração apresentadas pelo PSD apreciações parlamentares n.º 126/XIII/4.ª (BE), 127/XIII/4.ª (PCP) e 129/XIII/4.ª (PSD)"
+    }
+   ],
    "CodigoFase": "280",
    "Comissao": null,
    "DataFase": "2019-05-09",

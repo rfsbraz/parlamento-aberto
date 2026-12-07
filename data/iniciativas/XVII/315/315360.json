@@ -1,5 +1,5 @@
 {
- "DataFimleg": "2026-09-15",
+ "DataFimleg": "2026-09-14",
  "DataInicioleg": "2025-06-03",
  "IniAnexos": [
   {
@@ -165,6 +165,18 @@
        "TipoDocumento": "Link",
        "TituloDocumento": "Consulta pública - recolha de contributos",
        "URL": "https://www.parlamento.pt/Cidadania/Paginas/08_ContributosIniciativasII.aspx?ID_Ini=323"
+      },
+      {
+       "DataDocumento": "2026-02-04",
+       "TipoDocumento": "Nota técnica",
+       "TituloDocumento": "Nota Técnica",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c304e50545338784d454e5555314e4a4c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738765a4755774e47566d4e444d744d7a426d4d6930304d6a49774c5745355a57457459544a6d4e574533596d4d335a6a4e6c4c6e426b5a673d3d&fich=de04ef43-30f2-4220-a9ea-a2f5a7bc7f3e.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2026-02-04",
+       "TipoDocumento": "Relatório",
+       "TituloDocumento": "Relatório ",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c304e50545338784d454e5555314e4a4c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764d5749324e5463784f4441744d444e6c4e5330304d6a466d4c57497a4f5449744d446c6c593245784d574e684e7a466b4c6e426b5a673d3d&fich=1b657180-03e5-421f-b392-09eca11ca71d.pdf&Inline=true"
       }
      ],
      "GpAgendamentoPlenario": null,
@@ -298,7 +310,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a466a4e57517a4d444d344c5441794e7a51744e444a6a4d4330344d54646b4c5446685954517a4d44686a4e5459784e6935775a47593d&fich=1c5d3038-0274-42c0-817d-1aa4308c5616.pdf&Inline=true",
+     "anexoNome": "Parecer"
+    }
+   ],
    "CodigoFase": "174",
    "Comissao": null,
    "DataFase": "2025-07-28",
@@ -349,7 +366,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a6c6d5a446b32595759774c5455314d6d55744e4451334d4330344d5746694c5468694e5464685a5449774e5749795a5335775a47593d&fich=9fd96af0-552e-4470-81ab-8b57ae205b2e.pdf&Inline=true",
+     "anexoNome": "Parecer"
+    }
+   ],
    "CodigoFase": "172",
    "Comissao": null,
    "DataFase": "2025-08-08",
@@ -1348,7 +1370,20 @@
      "DatafimApreciacaoPublica": null,
      "DatainicioApreciacaoPublica": null,
      "DistribuicaoSubcomissao": null,
-     "Documentos": null,
+     "Documentos": [
+      {
+       "DataDocumento": "2026-09-09",
+       "TipoDocumento": "Relatório",
+       "TituloDocumento": "Relatório da discussão e votação na especialidade",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c304e50545338784d454e5555314e4a4c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764e6a497a4d6a64684f446b744d7a5a684d4330304d7a4a6d4c5467325a546b744e4445305a4745304d6a41324d7a6b794c6e426b5a673d3d&fich=62327a89-36a0-432f-86e9-414da4206392.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2026-09-09",
+       "TipoDocumento": "Texto final",
+       "TituloDocumento": "Texto final",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c304e50545338784d454e5555314e4a4c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a59573876596d4d345a5451305a54597459324e694d4330304e47566a4c5467314e7a6b744d4445334d575979596d4e6b5a6a4e6b4c6e426b5a673d3d&fich=bc8e44e6-ccb0-44ec-8579-0171f2bcdf3d.pdf&Inline=true"
+      }
+     ],
      "GpAgendamentoPlenario": null,
      "IdComissao": "8456",
      "Legislatura": null,
@@ -1446,7 +1481,16 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c325a684f4756694f574d354c545131593255744e47466a4d433035595449304c5745334e544e684e6d526d4e6a59314d69356b62324e34&fich=fa8eb9c9-45ce-4ac0-9a24-a753a6df6652.docx&Inline=true",
+     "anexoNome": "Informação de Redação Final"
+    },
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a63304d6a4d784f4755314c545a68597a41744e474e6b4f4330354e6a646b4c575131597a49314d6d4a6d5a446b354d43356b62324e34&fich=742318e5-6ac0-4cd8-967d-d5c252bfd990.docx&Inline=true",
+     "anexoNome": "Projeto de Decreto"
+    }
+   ],
    "CodigoFase": "348",
    "Comissao": [
     {

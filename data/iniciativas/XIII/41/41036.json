@@ -21,7 +21,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a677a4e474a6a4e6a49304c545a6a5a6a4d744e44566b5a5331694e44526b4c54646d4d7a526d4f44686c4f4455355a6935775a47593d&fich=834bc624-6cf3-45de-b44d-7f34f88e859f.pdf&Inline=true",
+     "anexoNome": "Carta do Presidente da República"
+    }
+   ],
    "CodigoFase": "10",
    "Comissao": null,
    "DataFase": "2017-02-21",
@@ -372,7 +377,7 @@
  ],
  "IniId": "41036",
  "IniLeg": "XIII",
- "IniLinkTexto": "",
+ "IniLinkTexto": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a566b4e32517a4d7a426a4c57466a5a5459744e444978595331694f474a6a4c5749324d7a566a4f54646a4d5751795953356b62324d3d&fich=5d7d330c-ace6-421a-b8bc-b635c97c1d2a.doc&Inline=true",
  "IniNr": "676",
  "IniObs": null,
  "IniSel": "2",

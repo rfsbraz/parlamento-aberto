@@ -115,7 +115,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a526c4d6a6c6c5a6d4d794c57497a4e546b744e4452694f433035595463304c5459794d7a51305a546c6b4d444d335a6935775a47593d&fich=4e29efc2-b359-44b8-9a74-62344e9d037f.pdf&Inline=true",
+     "anexoNome": "Nota de admissibilidade"
+    }
+   ],
    "CodigoFase": "10",
    "Comissao": null,
    "DataFase": "2016-10-13",
@@ -226,7 +231,14 @@
      "DatafimApreciacaoPublica": null,
      "DatainicioApreciacaoPublica": null,
      "DistribuicaoSubcomissao": null,
-     "Documentos": null,
+     "Documentos": [
+      {
+       "DataDocumento": "2017-05-18",
+       "TipoDocumento": "Outro",
+       "TituloDocumento": "Parecer_Conj. PJL n.º 77 (PCP) e 324 (PCP).",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e50545338784d454e5555314d765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e686279396b4d575932596d4d335a433032596a67334c545132595455744f57466b4d5330305a4449324d574d784d6a41784d6d497555455247&fich=d1f6bc7d-6b87-46a5-9ad1-4d261c12012b.PDF&Inline=true"
+      }
+     ],
      "GpAgendamentoPlenario": null,
      "IdComissao": "4533",
      "Legislatura": null,
@@ -1290,7 +1302,14 @@
      "DatafimApreciacaoPublica": null,
      "DatainicioApreciacaoPublica": null,
      "DistribuicaoSubcomissao": null,
-     "Documentos": null,
+     "Documentos": [
+      {
+       "DataDocumento": "2019-01-23",
+       "TipoDocumento": "Redacção final",
+       "TituloDocumento": "Redação Final",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e50545338784d454e5555314d765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e68627939684d6a4178597a41304d43316d595456694c54526b5a446b74596a67344d533079596a56684d32566a4e445269596d59756347526d&fich=a201c040-fa5b-4dd9-b881-2b5a3ec44bbf.pdf&Inline=true"
+      }
+     ],
      "GpAgendamentoPlenario": null,
      "IdComissao": "4533",
      "Legislatura": null,

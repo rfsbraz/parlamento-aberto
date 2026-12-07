@@ -1,7 +1,12 @@
 {
  "DataFimleg": "2019-10-24",
  "DataInicioleg": "2018-09-15",
- "IniAnexos": null,
+ "IniAnexos": [
+  {
+   "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c3255314e324d35596a49794c544a6c4e6d51744e4749325a533035597a63324c54566b4e7a4a684f445a6d5a6d5a6d595335775a47593d&fich=e57c9b22-2e6d-4b6e-9c76-5d72a86ffffa.pdf&Inline=true",
+   "anexoNome": "A.I.G."
+  }
+ ],
  "IniAutorDeputados": [
   {
    "GP": "PEV",
@@ -30,7 +35,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c325930597a6b7a597a67774c54566d596d49744e4745784d433034597a6b334c5455784d4751794d3249324d7a55784e5335775a47593d&fich=f4c93c80-5fbb-4a10-8c97-510d23b63515.pdf&Inline=true",
+     "anexoNome": "Nota de Admissibilidade"
+    }
+   ],
    "CodigoFase": "10",
    "Comissao": null,
    "DataFase": "2018-09-27",
@@ -1058,7 +1068,7 @@
  ],
  "IniId": "43044",
  "IniLeg": "XIII",
- "IniLinkTexto": "",
+ "IniLinkTexto": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a4d315a6a55314f44426a4c54466b596a6b744e4467354d6931684f4755354c5455784d6a67795a475130595451785953356b62324d3d&fich=35f5580c-1db9-4892-a8e9-51282dd4a41a.doc&Inline=true",
  "IniNr": "1002",
  "IniObs": null,
  "IniSel": "4",

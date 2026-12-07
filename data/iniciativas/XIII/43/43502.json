@@ -723,7 +723,16 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a426b59545934596d4d354c54417a4d7a63744e4455334d7930344e7a4a6d4c575977596a5a6b59546b774d5463354e5335775a47593d&fich=0da68bc9-0337-4573-872f-f0b6da901795.pdf&Inline=true",
+     "anexoNome": "Porpostas de Alteração (BE)"
+    },
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c3251354d57526b4d6d51304c5749354d7a6b744e44646a4f4331694d54566b4c54426a5a6d49794e324e684e3251304d4335775a47593d&fich=d91dd2d4-b939-47c8-b15d-0cfb27ca7d40.pdf&Inline=true",
+     "anexoNome": "Propostas de Alteração (PCP)"
+    }
+   ],
    "CodigoFase": "260",
    "Comissao": null,
    "DataFase": "2019-04-12",
@@ -808,7 +817,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c3251335a5467775a6d46684c545a69596d51744e44677a4f5330354d544a6d4c54466d5a4745794d6a63794d5459315a5335775a47593d&fich=d7e80faa-6bbd-4839-912f-1fda2272165e.pdf&Inline=true",
+     "anexoNome": "Requerimento de Avocação apresentado pelo PCP"
+    }
+   ],
    "CodigoFase": "280",
    "Comissao": null,
    "DataFase": "2019-07-19",

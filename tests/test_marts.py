@@ -155,6 +155,19 @@ def test_overlapping_effective_and_suspended_periods_are_pinned(con):
     assert dict(rows) == EXPECTED_EFFECTIVE_SUSPENDED_OVERLAPS
 
 
+def _qualification_entries(raw):
+    """Flatten CadHabilitacoes in both published shapes, for the synthetic-text check."""
+    if raw is None:
+        return []
+    if isinstance(raw, dict) and "pt_ar_wsgode_objectos_DadosHabilitacoes" in raw:
+        raw = raw["pt_ar_wsgode_objectos_DadosHabilitacoes"]
+    if isinstance(raw, dict):
+        return [raw]
+    if isinstance(raw, list):
+        return raw
+    return []
+
+
 def test_fixture_biographies_are_synthetic():
     # Real biographies and birth dates must not be committed as fixtures.
     paths = sorted((FIXTURES / "registo_biografico").glob("*/*/*.json"))
@@ -166,6 +179,11 @@ def test_fixture_biographies_are_synthetic():
         born = record.get("CadDtNascimento", record.get("cadDtNascimento"))
         assert name.startswith("Pessoa Sintética"), path
         assert born is None or born.startswith("1900-"), path
+        hab = record.get("CadHabilitacoes") or record.get("cadHabilitacoes")
+        for entry in _qualification_entries(hab):
+            des = entry.get("HabDes") or entry.get("habDes")
+            if des is not None:
+                assert "sintétic" in des, path
 
 
 def test_old_shape_biographies_are_read(con):

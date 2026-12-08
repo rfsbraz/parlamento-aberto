@@ -9,146 +9,20 @@
    "Deslocacoes": null,
    "DlE": null,
    "DlP": null,
-   "Eventos": [
-    {
-     "AccDtaud": null,
-     "ActAs": null,
-     "ActDtdes1": null,
-     "ActDtdes2": null,
-     "ActDtent": null,
-     "ActId": null,
-     "ActLg": null,
-     "ActLoc": null,
-     "ActNr": null,
-     "ActSl": null,
-     "ActTp": null,
-     "ActTpdesc": null,
-     "CmsAb": null,
-     "CmsNo": null,
-     "NomeEntidadeExterna": null,
-     "TevTp": null
-    }
-   ],
-   "Gpa": [
-    {
-     "CgaCrg": null,
-     "CgaDtfim": null,
-     "CgaDtini": null,
-     "GplId": null,
-     "GplNo": null,
-     "GplSelLg": null
-    }
-   ],
-   "Ini": [
-    {
-     "IniId": null,
-     "IniNr": null,
-     "IniSelLg": null,
-     "IniSelNr": null,
-     "IniTi": null,
-     "IniTp": null,
-     "IniTpdesc": null
-    }
-   ],
-   "Intev": [
-    {
-     "IntId": null,
-     "IntSu": null,
-     "IntTe": null,
-     "PubDar": null,
-     "PubDtreu": null,
-     "PubLg": null,
-     "PubNr": null,
-     "PubSl": null,
-     "PubTp": null,
-     "TinDs": null
-    }
-   ],
-   "ParlamentoJovens": [
-    {
-     "CirculoEleitoral": null,
-     "Data": null,
-     "Estabelecimento": null,
-     "Legislatura": null,
-     "Sessao": null,
-     "TipoReuniao": null
-    }
-   ],
+   "Eventos": null,
+   "Gpa": null,
+   "Ini": null,
+   "Intev": null,
+   "ParlamentoJovens": null,
    "Rel": {
-    "AutoresPareceresIncImu": [
-     {
-      "ActAs": null,
-      "ActDt": null,
-      "ActId": null,
-      "ActSelLg": null,
-      "ActTpCod": null,
-      "ActTpDesc": null
-     }
-    ],
-    "RelatoresContasPublicas": [
-     {
-      "ActAs": null,
-      "ActId": null,
-      "ActSelLg": null,
-      "ActTp": null,
-      "ActTpCod": null,
-      "AnoCiv": null,
-      "DtNom": null
-     }
-    ],
-    "RelatoresIniEuropeias": [
-     {
-      "IneDataRelatorio": null,
-      "IneId": null,
-      "IneReferencia": null,
-      "IneTitulo": null,
-      "Leg": null
-     }
-    ],
-    "RelatoresIniciativas": [
-     {
-      "AccDtrel": null,
-      "IniId": null,
-      "IniNr": null,
-      "IniSelLg": null,
-      "IniTi": null,
-      "IniTp": null,
-      "RelFase": null
-     }
-    ],
-    "RelatoresPeticoes": [
-     {
-      "PecDtrelf": null,
-      "PetAspet": null,
-      "PetId": null,
-      "PetNr": null,
-      "PetSelLgPk": null,
-      "PetSelNrPk": null
-     }
-    ]
+    "AutoresPareceresIncImu": null,
+    "RelatoresContasPublicas": null,
+    "RelatoresIniEuropeias": null,
+    "RelatoresIniciativas": null,
+    "RelatoresPeticoes": null
    },
-   "Req": [
-    {
-     "ReqAs": null,
-     "ReqDt": null,
-     "ReqId": null,
-     "ReqLg": null,
-     "ReqNr": null,
-     "ReqPerTp": null,
-     "ReqSl": null,
-     "ReqTp": null
-    }
-   ],
-   "Scgt": [
-    {
-     "CcmDscom": null,
-     "CmsCargo": null,
-     "CmsSituacao": null,
-     "ScmCd": null,
-     "ScmComCd": null,
-     "ScmComLg": null
-    }
-   ]
+   "Req": null,
+   "Scgt": null
   }
  ],
  "Deputado": {
@@ -158,7 +32,7 @@
   "DepCargo": null,
   "DepGP": [
    {
-    "GpDtFim": "2026-12-05",
+    "GpDtFim": "2026-12-07",
     "GpDtInicio": "2025-06-03",
     "GpId": 7266.0,
     "GpSigla": "PCP"

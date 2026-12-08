@@ -1,16 +1,7 @@
 {
  "DataFimleg": null,
  "DataInicioleg": "2026-09-15",
- "IniAnexos": [
-  {
-   "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c3255325a474d354e7a466b4c5467304e6d55744e444134596931684e6d566c4c57526d5a544e6d4e44453459546b79597935775a47593d&fich=e6dc971d-846e-408b-a6ee-dfe3f418a92c.pdf&Inline=true",
-   "anexoNome": "A. I. G"
-  },
-  {
-   "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a637a5a4455794d4751344c57526c5a5451744e445a6a4e433169596a4d774c5467324d6d526c4d54686b4e446c6d5a5335775a47593d&fich=73d520d8-dee4-46c4-bb30-862de18d49fe.pdf&Inline=true",
-   "anexoNome": "Texto (versão 1- de 28-09-2026)"
-  }
- ],
+ "IniAnexos": null,
  "IniAutorDeputados": [
   {
    "GP": "L",
@@ -82,12 +73,7 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": [
-    {
-     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c3245354d54566d4f5442694c5751795a6a49744e475a684d6931694f5463324c5445354e44673259544a6b5a445a6c4e69356b62324e34&fich=a915f90b-d2f2-4fa2-b976-19486a2dd6e6.docx&Inline=true",
-     "anexoNome": "Nota de admissibilidade"
-    }
-   ],
+   "AnexosFase": null,
    "CodigoFase": "20",
    "Comissao": null,
    "DataFase": "2026-09-29",
@@ -306,7 +292,28 @@
    "OevTextId": null,
    "PcpublicasConjuntas": null,
    "PeticoesConjuntas": null,
-   "PublicacaoFase": null,
+   "PublicacaoFase": [
+    {
+     "URLDiario": "https://debates.parlamento.pt/catalogo/r3/dar/01/17/02/012/2026-10-16/44?pgs=44-60&org=PLC",
+     "debateDtReu": null,
+     "idAct": null,
+     "idDeb": null,
+     "idInt": null,
+     "idPag": "1036244",
+     "obs": null,
+     "pag": [
+      "44-60"
+     ],
+     "pagFinalDiarioSupl": null,
+     "pubLeg": "XVII",
+     "pubNr": "12",
+     "pubSL": "2",
+     "pubTipo": "DAR I série",
+     "pubTp": "D",
+     "pubdt": "2026-10-16",
+     "supl": null
+    }
+   ],
    "RecursoDeputados": null,
    "RecursoGP": null,
    "TextosAprovados": null,
@@ -413,7 +420,7 @@
  ],
  "IniId": "377309",
  "IniLeg": "XVII",
- "IniLinkTexto": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c3251324d446468596d59784c575534595459744e4749324e5330354f44526a4c5467344e575a6c5a545a69597a63315a5335775a47593d&fich=d607abf1-e8a6-4b65-984c-885fee6bc75e.pdf&Inline=true",
+ "IniLinkTexto": "",
  "IniNr": "793",
  "IniObs": null,
  "IniSel": "2",

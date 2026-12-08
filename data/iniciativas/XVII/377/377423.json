@@ -1,12 +1,7 @@
 {
  "DataFimleg": null,
  "DataInicioleg": "2026-09-15",
- "IniAnexos": [
-  {
-   "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a557a4e6a6c6c59325a694c5751784f4749744e446334595330354d44566c4c54646d5a574a6c4d7a6b785a5751314d4335775a47593d&fich=5369ecfb-d18b-478a-905e-7febe391ed50.pdf&Inline=true",
-   "anexoNome": "A.I.G"
-  }
- ],
+ "IniAnexos": null,
  "IniAutorDeputados": [
   {
    "GP": "CH",
@@ -401,12 +396,7 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": [
-    {
-     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a6b324e6a41304e6a45304c5749794d7a55744e47526b5a5331684d474d304c5752694e4752694e5751314d5463305a69356b62324e34&fich=96604614-b235-4dde-a0c4-db4db5d5174f.docx&Inline=true",
-     "anexoNome": "Nota de Admissibilidade"
-    }
-   ],
+   "AnexosFase": null,
    "CodigoFase": "20",
    "Comissao": null,
    "DataFase": "2026-12-03",
@@ -448,11 +438,47 @@
    "RecursoGP": null,
    "TextosAprovados": null,
    "Votacao": null
+  },
+  {
+   "ActId": null,
+   "ActividadesConjuntas": null,
+   "AnexosFase": null,
+   "CodigoFase": "250",
+   "Comissao": null,
+   "DataFase": "2026-12-04",
+   "EvtId": "13",
+   "Fase": "Votação na generalidade",
+   "IniciativasConjuntas": null,
+   "Intervencoesdebates": null,
+   "Links": null,
+   "ObsFase": null,
+   "OevId": "1754982",
+   "OevTextId": null,
+   "PcpublicasConjuntas": null,
+   "PeticoesConjuntas": null,
+   "PublicacaoFase": null,
+   "RecursoDeputados": null,
+   "RecursoGP": null,
+   "TextosAprovados": null,
+   "Votacao": [
+    {
+     "ausencias": null,
+     "data": "2026-12-04",
+     "descricao": null,
+     "detalhe": "A Favor: <I>CH</I><BR>Contra:<I>PSD</I>, <I> IL</I>, <I> L</I>, <I> CDS-PP</I><BR>Abstenção:<I>PS</I>, <I> PCP</I>, <I> BE</I>, <I> PAN</I>, <I> JPP</I>",
+     "id": "193376",
+     "publicacao": null,
+     "resultado": "Rejeitado",
+     "reuniao": "25",
+     "tipoReuniao": "RP",
+     "unanime": null
+    }
+   ]
   }
  ],
  "IniId": "377423",
  "IniLeg": "XVII",
- "IniLinkTexto": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c32466b4e6a5a6b5a54497a4c5455784e5467744e475579597931684d57566b4c5746694f5451784e7a6b3259544d7a5a43356b62324e34&fich=ad66de23-5158-4e2c-a1ed-ab941796a33d.docx&Inline=true",
+ "IniLinkTexto": "",
  "IniNr": "833",
  "IniObs": null,
  "IniSel": "2",

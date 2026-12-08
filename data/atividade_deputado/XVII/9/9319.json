@@ -13,91 +13,16 @@
    "Gpa": null,
    "Ini": null,
    "Intev": null,
-   "ParlamentoJovens": [
-    {
-     "CirculoEleitoral": null,
-     "Data": null,
-     "Estabelecimento": null,
-     "Legislatura": null,
-     "Sessao": null,
-     "TipoReuniao": null
-    }
-   ],
+   "ParlamentoJovens": null,
    "Rel": {
-    "AutoresPareceresIncImu": [
-     {
-      "ActAs": null,
-      "ActDt": null,
-      "ActId": null,
-      "ActSelLg": null,
-      "ActTpCod": null,
-      "ActTpDesc": null
-     }
-    ],
-    "RelatoresContasPublicas": [
-     {
-      "ActAs": null,
-      "ActId": null,
-      "ActSelLg": null,
-      "ActTp": null,
-      "ActTpCod": null,
-      "AnoCiv": null,
-      "DtNom": null
-     }
-    ],
-    "RelatoresIniEuropeias": [
-     {
-      "IneDataRelatorio": null,
-      "IneId": null,
-      "IneReferencia": null,
-      "IneTitulo": null,
-      "Leg": null
-     }
-    ],
-    "RelatoresIniciativas": [
-     {
-      "AccDtrel": null,
-      "IniId": null,
-      "IniNr": null,
-      "IniSelLg": null,
-      "IniTi": null,
-      "IniTp": null,
-      "RelFase": null
-     }
-    ],
-    "RelatoresPeticoes": [
-     {
-      "PecDtrelf": null,
-      "PetAspet": null,
-      "PetId": null,
-      "PetNr": null,
-      "PetSelLgPk": null,
-      "PetSelNrPk": null
-     }
-    ]
+    "AutoresPareceresIncImu": null,
+    "RelatoresContasPublicas": null,
+    "RelatoresIniEuropeias": null,
+    "RelatoresIniciativas": null,
+    "RelatoresPeticoes": null
    },
-   "Req": [
-    {
-     "ReqAs": null,
-     "ReqDt": null,
-     "ReqId": null,
-     "ReqLg": null,
-     "ReqNr": null,
-     "ReqPerTp": null,
-     "ReqSl": null,
-     "ReqTp": null
-    }
-   ],
-   "Scgt": [
-    {
-     "CcmDscom": null,
-     "CmsCargo": null,
-     "CmsSituacao": null,
-     "ScmCd": null,
-     "ScmComCd": null,
-     "ScmComLg": null
-    }
-   ]
+   "Req": null,
+   "Scgt": null
   }
  ],
  "Deputado": {
@@ -107,7 +32,7 @@
   "DepCargo": null,
   "DepGP": [
    {
-    "GpDtFim": "2026-12-05",
+    "GpDtFim": "2026-12-07",
     "GpDtInicio": "2025-06-03",
     "GpId": 7269.0,
     "GpSigla": "PAN"

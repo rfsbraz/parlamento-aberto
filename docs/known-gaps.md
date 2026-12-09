@@ -43,11 +43,14 @@ Não há ficheiro publicado para a Constituinte, a I (I-A, I-B) nem a III.
 |---|---|---|---|
 | II | 1980-11-13 a 1983-05-30 | 1980-12-10 a 1982-04-25 | Só 98 registos. Nada depois de abril de 1982, e nenhuma reunião entre 1981-04-25 e 1981-12-12 nem entre 1981-12-12 e 1982-04-01. |
 | IV | 1985-11-04 a 1987-08-12 | 1985-11-04 a 1986-10-31 | Nada nos últimos 9 meses. |
-| VII | 1995-10-27 a 1999-10-24 | 1996-10-16 a 1999-10-01 | Nada no primeiro ano, e nenhuma reunião entre 1997-10-03 e 1998-09-16. |
-| XII | 2011-06-20 a 2015-10-22 | 2013-09-16 a 2015-10-21 | Nada antes de setembro de 2013, cerca de dois anos. |
-| XIV | 2019-10-25 a 2022-03-28 | 2019-10-25 a 2022-03-22 | Nenhuma reunião entre 2020-09-10 e 2021-09-15. |
 
-Todas as outras legislaturas (V, VI, VIII a XI, XIII, XV, XVI) vão das primeiras semanas até cerca de seis semanas antes do fim, sem nenhum período de mais de 100 dias sem reuniões, exceto a primavera de 1992 na VI (1992-04-09 a 1992-07-27).
+Todas as outras legislaturas (V a XIII, XV, XVI) vão das primeiras semanas até cerca de seis semanas antes do fim, sem nenhum período de mais de 100 dias sem reuniões, exceto a primavera de 1992 na VI (1992-04-09 a 1992-07-27).
+
+A sincronização de 4 de dezembro de 2026 preencheu três lacunas que esta página ainda documentava:
+
+- A VII passou a ter 15318 intervenções com data, em 410 reuniões, de 1995-10-27 a 1999-10-01 (o início da legislatura). Até aí só havia dados a partir de 1996-10-16, com uma lacuna também entre 1997-10-03 e 1998-09-16.
+- A XII passou a ter 18105 intervenções com data, em 473 reuniões, de 2011-06-20 a 2015-10-21 (o início da legislatura até à véspera do fim). Até aí só havia 7888 registos com data, a partir de 2013-09-16.
+- A XIV deixou de ter o intervalo sem reuniões entre 2020-09-10 e 2021-09-15 (passou a haver 4684 intervenções nesse período, em 92 reuniões). A primeira e a última data não mudaram (2019-10-25 a 2022-03-22).
 
 A XVII, em curso, deixou de ter lacuna na sincronização de 22 de outubro de 2026: a AR passou a publicar 7937 intervenções em 115 reuniões, de 2025-06-03 a 2026-09-18, e o período mais longo sem reuniões são as férias de 2026-07-17 a 2026-09-09. Até à sincronização de 21 de outubro só havia 81 registos, das reuniões de 16 e 18 de setembro de 2026.
 

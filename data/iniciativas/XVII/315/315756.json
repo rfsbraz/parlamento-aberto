@@ -1216,7 +1216,16 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a4e6a4e7a45324f47466a4c57566d4d6a55744e44517a4d6931684f544a694c544a69596a6b7a4e546b304d6a4d354d69356b62324e34&fich=3c7168ac-ef25-4432-a92b-2bb935942392.docx&Inline=true",
+     "anexoNome": "Informação de redação final"
+    },
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a4e6a4f47497a5a6a4e6b4c57597a4f444d744e44426a4d533168597a63324c544579595449324d6a526b4f5455775a69356b62324e34&fich=3c8b3f3d-f383-40c1-ac76-12a2624d950f.docx&Inline=true",
+     "anexoNome": "Projeto de decreto"
+    }
+   ],
    "CodigoFase": "348",
    "Comissao": [
     {

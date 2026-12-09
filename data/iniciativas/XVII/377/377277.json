@@ -1,12 +1,7 @@
 {
  "DataFimleg": null,
  "DataInicioleg": "2026-09-15",
- "IniAnexos": [
-  {
-   "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a42694d575a6c4f4751354c544a6d4e5463744e4745784d4330354d4751774c575977596a646c4d545269595759314d5335775a47593d&fich=0b1fe8d9-2f57-4a10-90d0-f0b7e14baf51.pdf&Inline=true",
-   "anexoNome": "A. I. G"
-  }
- ],
+ "IniAnexos": null,
  "IniAutorDeputados": [
   {
    "GP": "PCP",
@@ -86,7 +81,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a5977597a566b4e3259784c5459344e7a51744e444d7a4e6931695a574a6b4c5455314f47497a5a44646c4e574d355a53356b62324e34&fich=60c5d7f1-6874-4336-bebd-558b3d7e5c9e.docx&Inline=true",
+     "anexoNome": "Nota de admissibilidade"
+    }
+   ],
    "CodigoFase": "20",
    "Comissao": null,
    "DataFase": "2026-09-24",
@@ -187,7 +187,7 @@
  ],
  "IniId": "377277",
  "IniLeg": "XVII",
- "IniLinkTexto": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a45344e7a55354d5455334c574d315a5449744e444e69597931684e3246684c57457a4f474d7a4d7a5a685a544d784e79356b62324d3d&fich=18759157-c5e2-43bc-a7aa-a38c336ae317.doc&Inline=true",
+ "IniLinkTexto": "",
  "IniNr": "779",
  "IniObs": null,
  "IniSel": "2",

@@ -1,7 +1,16 @@
 {
  "DataFimleg": "2026-09-14",
  "DataInicioleg": "2025-06-03",
- "IniAnexos": null,
+ "IniAnexos": [
+  {
+   "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c3259354d6a677a596d49304c5749354e5445744e444d35595330344e5455334c54566d4d6d45304e47566a5a6a6c6b595335775a47593d&fich=f9283bb4-b951-439a-8557-5f2a44ecf9da.pdf&Inline=true",
+   "anexoNome": "A.I.G"
+  },
+  {
+   "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c3255774d4751344f54466c4c545177593249744e474e6c4e533034596a55794c5749335a575a6c4f546b30595445785a69356b62324e34&fich=e00d891e-40cb-4ce5-8b52-b7efe994a11f.docx&Inline=true",
+   "anexoNome": "Texto da Iniciativa - Versão 1 de 2026-01-19"
+  }
+ ],
  "IniAutorDeputados": [
   {
    "GP": "IL",
@@ -111,7 +120,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a63334e4441784e6d4d774c5759345a6a4d744e4759335a5330344e44526a4c575a694f5745304e5751334e7a63344d69356b62324e34&fich=774016c0-f8f3-4f7e-844c-fb9a45d77782.docx&Inline=true",
+     "anexoNome": "Nota de admissibilidade"
+    }
+   ],
    "CodigoFase": "20",
    "Comissao": null,
    "DataFase": "2026-01-27",
@@ -2296,10 +2310,28 @@
      "DistribuicaoSubcomissao": null,
      "Documentos": [
       {
+       "DataDocumento": "2026-03-26",
+       "TipoDocumento": "Informação",
+       "TituloDocumento": "Informação",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c304e50545338784d554e425257356c4c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738765a446b785a546b354d6a4d74596d5a6a5a4330304e7a526c4c546c6b596a41744e6a49785a44686b4f546333596a45774c6d52765933673d&fich=d91e9923-bfcd-474e-9db0-621d8d977b10.docx&Inline=true"
+      },
+      {
        "DataDocumento": "2026-01-30",
        "TipoDocumento": "Link",
        "TituloDocumento": "recolha de contributos",
        "URL": "https://www.parlamento.pt/Cidadania/Paginas/08_ContributosIniciativasII.aspx?ID_Ini=736"
+      },
+      {
+       "DataDocumento": "2026-03-27",
+       "TipoDocumento": "Parecer",
+       "TituloDocumento": "Parecer ANAFRE",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c304e50545338784d554e425257356c4c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764d6d59335a445268593255744d6a4d7a4d4330305a474a6d4c574668593255744f575179596d45794e6d5268595745794c6e426b5a673d3d&fich=2f7d4ace-2330-4dbf-aace-9d2ba26daaa2.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2026-03-24",
+       "TipoDocumento": "Nota técnica",
+       "TituloDocumento": "Nota Técnica",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c304e50545338784d554e425257356c4c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a59573876596d5a6a4f4442685a54597459544d334d7930304d5749304c546b335a6a457459574d314e5749774f544579596d59794c6d52765933673d&fich=bfc80ae6-a373-41b4-97f1-ac55b0912bf2.docx&Inline=true"
       }
      ],
      "GpAgendamentoPlenario": null,
@@ -2378,7 +2410,7 @@
  ],
  "IniId": "346018",
  "IniLeg": "XVII",
- "IniLinkTexto": "",
+ "IniLinkTexto": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a42695a4745324d7a6b334c57597a4f5463744e444e6c4d4330354d4445324c546b775a57466d4d44497a4e6a5a6b4e69356b62324e34&fich=0bda6397-f397-43e0-9016-90eaf02366d6.docx&Inline=true",
  "IniNr": "388",
  "IniObs": null,
  "IniSel": "1",

@@ -71,12 +71,7 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": [
-    {
-     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a526c4d445a6b4e474a6a4c57466d4d6a4d744e4467354f4330344f4751324c5755344e324a6b4e5449334e7a686b5969356b62324e34&fich=4e06d4bc-af23-4898-88d6-e87bd52778db.docx&Inline=true",
-     "anexoNome": "Nota de admissibilidade"
-    }
-   ],
+   "AnexosFase": null,
    "CodigoFase": "20",
    "Comissao": null,
    "DataFase": "2026-09-23",
@@ -354,12 +349,7 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": [
-    {
-     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a59794e6a45334d574a6a4c54466c4f5467744e47557a596931694e6d517a4c5459784d4749314e6d55344f4441344e6935775a47593d&fich=626171bc-1e98-4e3b-b6d3-610b56e88086.pdf&Inline=true",
-     "anexoNome": "Parecer"
-    }
-   ],
+   "AnexosFase": null,
    "CodigoFase": "174",
    "Comissao": null,
    "DataFase": "2026-10-09",
@@ -382,12 +372,7 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": [
-    {
-     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a52684d7a67334d5759324c544d774d5745744e4749324e433035597a46684c5751785a4467355a6a5a6d593251334e6935775a47593d&fich=4a3871f6-301a-4b64-9c1a-d1d89f6fcd76.pdf&Inline=true",
-     "anexoNome": "Parecer"
-    }
-   ],
+   "AnexosFase": null,
    "CodigoFase": "175",
    "Comissao": null,
    "DataFase": "2026-10-09",
@@ -550,7 +535,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c3255794f546b354d575a6c4c544a6c4e5751744e444535597930345a6d49314c54646a4f5449344f4745334d4759314e4335775a47593d&fich=e29991fe-2e5d-419c-8fb5-7c9288a70f54.pdf&Inline=true",
+     "anexoNome": "Requerimento JPP"
+    }
+   ],
    "CodigoFase": "237",
    "Comissao": null,
    "DataFase": "2026-10-21",

@@ -1,7 +1,16 @@
 {
  "DataFimleg": "2026-09-14",
  "DataInicioleg": "2025-06-03",
- "IniAnexos": null,
+ "IniAnexos": [
+  {
+   "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a686c4d6a55325a54426c4c5441785a5759744e4459784d6930354f474d334c546b775a444e6d4e4445774d6d4a6b4e69356b62324e34&fich=8e256e0e-01ef-4612-98c7-90d3f4102bd6.docx&Inline=true",
+   "anexoNome": "Texto da iniciativa - Versão 1 de 2025-07-24"
+  },
+  {
+   "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a6c6d4e57453359546b324c575178597a55744e4759785a5331685a446c694c575a694d7a526c596a67784d544d305a5335775a47593d&fich=9f5a7a96-d1c5-4f1e-ad9b-fb34eb81134e.pdf&Inline=true",
+   "anexoNome": "A.I.G."
+  }
+ ],
  "IniAutorDeputados": [
   {
    "GP": "BE",
@@ -447,7 +456,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c324d324e4445324d544a6a4c54566a4e6a51744e444d354d5331684f5467774c5459315a4449324e325a6c4f444931597935775a47593d&fich=c641612c-5c64-4391-a980-65d267fe825c.pdf&Inline=true",
+     "anexoNome": "Parecer"
+    }
+   ],
    "CodigoFase": "173",
    "Comissao": null,
    "DataFase": "2025-08-18",
@@ -618,7 +632,7 @@
  ],
  "IniId": "315407",
  "IniLeg": "XVII",
- "IniLinkTexto": "",
+ "IniLinkTexto": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c324a6a4e444e695a6d526b4c5755324f5751744e44566c4d5330344e6a466c4c574535597a55304d7a566a4d6a41324e79356b62324e34&fich=bc43bfdd-e69d-45e1-861e-a9c5435c2067.docx&Inline=true",
  "IniNr": "141",
  "IniObs": null,
  "IniSel": "1",

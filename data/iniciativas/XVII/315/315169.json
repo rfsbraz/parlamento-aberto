@@ -1,7 +1,12 @@
 {
  "DataFimleg": "2026-09-14",
  "DataInicioleg": "2025-06-03",
- "IniAnexos": null,
+ "IniAnexos": [
+  {
+   "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a6b30595449314f4445334c5759344d544d744e4759314e533168595455344c574d78595745325a6d55304d5745304d6935775a47593d&fich=94a25817-f813-4f55-aa58-c1aa6fe41a42.pdf&Inline=true",
+   "anexoNome": "A.I.G."
+  }
+ ],
  "IniAutorDeputados": [
   {
    "GP": "IL",
@@ -187,12 +192,6 @@
        "TipoDocumento": "Link",
        "TituloDocumento": "Consulta Pública",
        "URL": "https://www.parlamento.pt/Cidadania/Paginas/08_ContributosIniciativasII.aspx?ID_Ini=260"
-      },
-      {
-       "DataDocumento": "2025-07-17",
-       "TipoDocumento": "Parecer",
-       "TituloDocumento": "Parecer da Entidade Reguladora para a Comunicação Social ",
-       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c304e50545338784d6b4e44513070454c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738765a6a4d794e57566c593255744e5468694d6930304e475a6d4c5468684d7a45745a574e6b5a5441335a6a55775a54517a4c6e426b5a673d3d&fich=f325eece-58b2-44ff-8a31-ecde07f50e43.pdf&Inline=true"
       }
      ],
      "GpAgendamentoPlenario": null,
@@ -1602,7 +1601,7 @@
  ],
  "IniId": "315169",
  "IniLeg": "XVII",
- "IniLinkTexto": "",
+ "IniLinkTexto": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a51334d7a6b32595745784c544a684d6a67744e4755334e7931684d3255354c5459784f5445345a4751774d32597a4e53356b62324e34&fich=47396aa1-2a28-4e77-a3e9-61918dd03f35.docx&Inline=true",
  "IniNr": "49",
  "IniObs": null,
  "IniSel": "1",

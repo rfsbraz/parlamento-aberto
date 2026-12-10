@@ -1,12 +1,7 @@
 {
  "DataFimleg": null,
  "DataInicioleg": "2026-09-15",
- "IniAnexos": [
-  {
-   "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c325a6b4d6a51774e6a6c684c5459345a6d4d744e4755304f4330344d5445314c545a6d4d5467794e6a51334f574534596935775a47593d&fich=fd24069a-68fc-4e48-8115-6f1826479a8b.pdf&Inline=true",
-   "anexoNome": "A. I. G"
-  }
- ],
+ "IniAnexos": null,
  "IniAutorDeputados": [
   {
    "GP": "PCP",
@@ -63,7 +58,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c3251324d7a63784e6d466c4c5445784f4449744e4449304d693169597a41314c575532596a566c5954566c4d7a51304d79356b62324e34&fich=d63716ae-1182-4242-bc05-e6b5ea5e3443.docx&Inline=true",
+     "anexoNome": "Nota de admissibilidade"
+    }
+   ],
    "CodigoFase": "20",
    "Comissao": null,
    "DataFase": "2026-09-23",
@@ -125,6 +125,12 @@
        "TipoDocumento": "Nota técnica",
        "TituloDocumento": "Nota Técnica",
        "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c304e50545338784d454e5555314e4a4c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a59573876597a6c684e574d774e7a4d744f5756685a4330304e57566b4c574530597a59744d4745794d7a63785a5459315a546b324c6e426b5a673d3d&fich=c9a5c073-9ead-45ed-a4c6-0a2371e65e96.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2026-12-09",
+       "TipoDocumento": "Relatório",
+       "TituloDocumento": "Relatório",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c304e50545338784d454e5555314e4a4c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738765a4755774d7a51304e575174597a6c6c4d4330304e6d49784c5745774e6d45744e324e694f444d324e444979595449344c6d70775a773d3d&fich=de03445d-c9e0-46b1-a06a-7cb836422a28.jpg&Inline=true"
       }
      ],
      "GpAgendamentoPlenario": null,
@@ -153,7 +159,20 @@
      "Remessas": null,
      "Sessao": null,
      "Sigla": null,
-     "Votacao": null
+     "Votacao": [
+      {
+       "ausencias": null,
+       "data": "2026-12-09",
+       "descricao": "Com as ausências dos GP IL, GP L, GP PCP, GP CDS, DURP BE",
+       "detalhe": null,
+       "id": "193415",
+       "publicacao": null,
+       "resultado": "Aprovado",
+       "reuniao": "80",
+       "tipoReuniao": null,
+       "unanime": "unanime"
+      }
+     ]
     }
    ],
    "DataFase": "2026-09-23",
@@ -244,7 +263,7 @@
  ],
  "IniId": "377283",
  "IniLeg": "XVII",
- "IniLinkTexto": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c3245335a474d78596d517a4c54526b4f4745744e47526a4e7930354f4451314c575934596a637a5954566959324e6b5953356b62324e34&fich=a7dc1bd3-4d8a-4dc7-9845-f8b73a5bccda.docx&Inline=true",
+ "IniLinkTexto": "",
  "IniNr": "783",
  "IniObs": null,
  "IniSel": "2",

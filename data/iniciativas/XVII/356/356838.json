@@ -204,6 +204,12 @@
        "TipoDocumento": "Nota técnica",
        "TituloDocumento": "Nota Técnica",
        "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c304e50545338784d304e535256424d4c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a59573876595752695a5755324f446374596a46684d4330304d7a5a694c5745774f5449745a6a4e684f445a6b596d4e6d4d7a68694c6e426b5a673d3d&fich=adbee687-b1a0-436b-a092-f3a86dbcf38b.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2026-12-09",
+       "TipoDocumento": "Relatório",
+       "TituloDocumento": "Relatório do Projeto de Lei n.º 640-XVII-1 (PSD)",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c304e50545338784d304e535256424d4c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764e44557a4d54597a597a4d744e6d4a685a5330304e7a4e6b4c57497a4d4759744d6a4d354d7a67304e6d49334f4459784c6e426b5a673d3d&fich=453163c3-6bae-473d-b30f-2393846b7861.pdf&Inline=true"
       }
      ],
      "GpAgendamentoPlenario": null,
@@ -286,7 +292,25 @@
      "Remessas": null,
      "Sessao": null,
      "Sigla": null,
-     "Votacao": null
+     "Votacao": [
+      {
+       "ausencias": [
+        "IL",
+        "L",
+        "CDS-PP",
+        "JPP"
+       ],
+       "data": "2026-12-09",
+       "descricao": null,
+       "detalhe": "A Favor: <I>PSD</I>, <I> CH</I>, <I> PS</I><BR>Ausência: <I>IL</I>, <I> L</I>, <I> CDS-PP</I>, <I> JPP</I>",
+       "id": "193436",
+       "publicacao": null,
+       "resultado": "Aprovado",
+       "reuniao": "61",
+       "tipoReuniao": null,
+       "unanime": "unanime"
+      }
+     ]
     }
    ],
    "DataFase": "2026-06-02",

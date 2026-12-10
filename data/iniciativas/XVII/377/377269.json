@@ -61,16 +61,7 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": [
-    {
-     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c3245354e6a56684d325a6c4c545a69596a6b744e4755795a69316959324e694c5459324d4451314d6d59355a4467344f53356b62324e34&fich=a965a3fe-6bb9-4e2f-bccb-660452f9d889.docx&Inline=true",
-     "anexoNome": "Nota de admissibilidade"
-    },
-    {
-     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a497a4e6d51345a444a6d4c5446684d324d744e446b7a4f433034597a6c6a4c5455324d3259305a4759324e5441345a4335775a47593d&fich=236d8d2f-1a3c-4938-8c9c-563f4df6508d.pdf&Inline=true",
-     "anexoNome": "Despacho n.º 318-XVII"
-    }
-   ],
+   "AnexosFase": null,
    "CodigoFase": "20",
    "Comissao": null,
    "DataFase": "2026-09-29",
@@ -114,12 +105,7 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": [
-    {
-     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a4d324e6d5a6d4d4749794c5463335a4445744e446b334e4330344d6a56684c546b78596a557a4d6d51355a4755344d5335775a47593d&fich=366ff0b2-77d1-4974-825a-91b532d9de81.pdf&Inline=true",
-     "anexoNome": "Oficio de Conexão à 13.ª Comissão"
-    }
-   ],
+   "AnexosFase": null,
    "CodigoFase": "180",
    "Comissao": [
     {
@@ -264,6 +250,12 @@
        "TipoDocumento": "Nota técnica",
        "TituloDocumento": "Nota Técnica",
        "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c304e50545338784d304e535256424d4c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764f5751334d5455335a5749744d444a6a4d6930304d32566a4c546c695a6a59744e5749794d444d334e6a56685a4451784c6e426b5a673d3d&fich=9d7157eb-02c2-43ec-9bf6-5b203765ad41.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2026-12-09",
+       "TipoDocumento": "Relatório",
+       "TituloDocumento": "Relatório da Proposta de Lei n.º 107-XVII-2.ª (GOV)",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c304e50545338784d304e535256424d4c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738765a4445354e54646b4e6a5974596d4e6a4e6930305a4464694c5468684d5755744d444d785932466c4e7a67794d574d314c6e426b5a673d3d&fich=d1957d66-bcc6-4d7b-8a1e-031cae7821c5.pdf&Inline=true"
       }
      ],
      "GpAgendamentoPlenario": null,
@@ -354,7 +346,23 @@
      "Remessas": null,
      "Sessao": null,
      "Sigla": null,
-     "Votacao": null
+     "Votacao": [
+      {
+       "ausencias": [
+        "IL",
+        "CDS-PP"
+       ],
+       "data": "2026-12-09",
+       "descricao": null,
+       "detalhe": "A Favor: <I>CH</I>, <I> PS</I>, <I> L</I>, <I> JPP</I><BR>Abstenção:<I>PSD</I><BR>Ausência: <I>IL</I>, <I> CDS-PP</I>",
+       "id": "193438",
+       "publicacao": null,
+       "resultado": "Aprovado",
+       "reuniao": "61",
+       "tipoReuniao": null,
+       "unanime": null
+      }
+     ]
     }
    ],
    "DataFase": "2026-10-09",

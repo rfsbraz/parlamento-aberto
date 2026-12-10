@@ -1255,7 +1255,20 @@
      "DatafimApreciacaoPublica": null,
      "DatainicioApreciacaoPublica": null,
      "DistribuicaoSubcomissao": null,
-     "Documentos": null,
+     "Documentos": [
+      {
+       "DataDocumento": "2026-10-21",
+       "TipoDocumento": "Texto final",
+       "TituloDocumento": "Texto Final",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c304e505453387a5130524f4c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764f5755304d32553059544d744f475a6c5a4330304e5751334c574668593255745a4467334d445a694f4464695a4452694c6e426b5a673d3d&fich=9e43e4a3-8fed-45d7-aace-d8706b87bd4b.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2026-10-21",
+       "TipoDocumento": "Relatório",
+       "TituloDocumento": "Relatório da discussão e votação na especialidade",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c304e505453387a5130524f4c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764e7a566b4f5749344d4749744e574530596930304e6a4a694c546c6c4e7a67745a4459334e54553359324d304e475a684c6e426b5a673d3d&fich=75d9b80b-5a4b-462b-9e78-d67557cc44fa.pdf&Inline=true"
+      }
+     ],
      "GpAgendamentoPlenario": null,
      "IdComissao": "8449",
      "Legislatura": null,
@@ -1345,7 +1358,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c324d784f444932596a6c6b4c544d7a4d6a63744e4751355a6930354e7a466b4c54677a596a426b4e574e68596a517a4f43356b62324e34&fich=c1826b9d-3327-4d9f-971d-83b0d5cab438.docx&Inline=true",
+     "anexoNome": "Sugestão de redação final"
+    }
+   ],
    "CodigoFase": "348",
    "Comissao": [
     {
@@ -1407,7 +1425,7 @@
  ],
  "IniId": "377245",
  "IniLeg": "XVII",
- "IniLinkTexto": "",
+ "IniLinkTexto": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c3245324e5449794f5749354c544d304d7a49744e47566c4f5331684e324d324c5759304d7a4e6b4f446378595751785a6935775a47593d&fich=a65229b9-3432-4ee9-a7c6-f433d871ad1f.pdf&Inline=true",
  "IniNr": "1259",
  "IniObs": null,
  "IniSel": "2",

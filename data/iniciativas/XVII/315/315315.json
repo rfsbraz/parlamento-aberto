@@ -127,7 +127,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c3251794d5451324e57457a4c546b7859546b744e474a6c4d4330344e446b784c5451315a544a6d4f5751334d4441304d43356b62324e34&fich=d21465a3-91a9-4be0-8491-45e2f9d70040.docx&Inline=true",
+     "anexoNome": "Nota de Admissiblidade"
+    }
+   ],
    "CodigoFase": "20",
    "Comissao": null,
    "DataFase": "2025-07-09",
@@ -1610,6 +1615,12 @@
        "TipoDocumento": "Link",
        "TituloDocumento": "Recolha de contributos - Consulta pública",
        "URL": "https://www.parlamento.pt/Cidadania/Paginas/08_ContributosIniciativasII.aspx?ID_Ini=336"
+      },
+      {
+       "DataDocumento": "2025-09-30",
+       "TipoDocumento": "Requerimento",
+       "TituloDocumento": "Despacho PAR do pedido de redistribuição",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c304e50545338784e554e55525551765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e686279396b4e446733597a6b794e69316b4e3255304c54526c4f444574595451774e6930314e474e6c59574d304e444e6a4e6a45756347526d&fich=d487c926-d7e4-4e81-a406-54ceac443c61.pdf&Inline=true"
       }
      ],
      "GpAgendamentoPlenario": null,
@@ -1652,7 +1663,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a4e6a4d446c6a4d446b774c544d30595463744e47466b4d793034596a4d324c5463775a6a6468596d4e68596d55784e5335775a47593d&fich=3c09c090-34a7-4ad3-8b36-70f7abcabe15.pdf&Inline=true",
+     "anexoNome": "Parecer "
+    }
+   ],
    "CodigoFase": "173",
    "Comissao": null,
    "DataFase": "2025-07-17",
@@ -1703,12 +1719,7 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": [
-    {
-     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c32557a4e4759784d6d4d794c5449304d324d744e4445354d693169595449324c5455794f4451334e7a63774d5467344f5335775a47593d&fich=e34f12c2-243c-4192-ba26-528477701889.pdf&Inline=true",
-     "anexoNome": "Parecer"
-    }
-   ],
+   "AnexosFase": null,
    "CodigoFase": "174",
    "Comissao": null,
    "DataFase": "2025-07-22",
@@ -2539,16 +2550,7 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": [
-    {
-     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a686c4e47466d4d6a426c4c575131593255744e4755314e4330355a6a466d4c546868597a4d354d444a6d4d324d324e53356b62324e34&fich=8e4af20e-d5ce-4e54-9f1f-8ac3902f3c65.docx&Inline=true",
-     "anexoNome": "Informação de redação final"
-    },
-    {
-     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a49304d5455785a6d5a6c4c545a6d4d7a4d744e445a685a5330355a544d794c546332596d5a6a4d6d4934593259774d43356b62324e34&fich=24151ffe-6f33-46ae-9e32-76bfc2b8cf00.docx&Inline=true",
-     "anexoNome": "Projeto de Decreto"
-    }
-   ],
+   "AnexosFase": null,
    "CodigoFase": "348",
    "Comissao": [
     {

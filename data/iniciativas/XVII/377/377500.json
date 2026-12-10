@@ -1,7 +1,16 @@
 {
  "DataFimleg": null,
  "DataInicioleg": "2026-09-15",
- "IniAnexos": null,
+ "IniAnexos": [
+  {
+   "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a6b334d7a45324d32457a4c545132595749744e4759344f5331694d7a41794c575535595467325954457a4f4745315a6935775a47593d&fich=973163a3-46ab-4f89-b302-e9a86a138a5f.pdf&Inline=true",
+   "anexoNome": "A.I.G"
+  },
+  {
+   "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c32466a4d6a63354d3259794c5755334e6d59744e44637a596931684d5755354c54426d4d54566b4e57566a596d49774e53356b62324e34&fich=ac2793f2-e76f-473b-a1e9-0f15d5ecbb05.docx&Inline=true",
+   "anexoNome": "Texto – versão 1- de 2026-12-07"
+  }
+ ],
  "IniAutorDeputados": [
   {
    "GP": "PCP",
@@ -54,16 +63,67 @@
    "RecursoGP": null,
    "TextosAprovados": null,
    "Votacao": null
+  },
+  {
+   "ActId": null,
+   "ActividadesConjuntas": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c324a6a59324e6c4f57566c4c5464695a5755744e44526a4e4330354d7a526b4c544d79596a6b354e6a6c695a4452685a53356b62324e34&fich=bccce9ee-7bee-44c4-934d-32b9969bd4ae.docx&Inline=true",
+     "anexoNome": "Nota de Admissibilidade"
+    }
+   ],
+   "CodigoFase": "20",
+   "Comissao": null,
+   "DataFase": "2026-12-09",
+   "EvtId": "2",
+   "Fase": "Admissão",
+   "IniciativasConjuntas": null,
+   "Intervencoesdebates": null,
+   "Links": null,
+   "ObsFase": null,
+   "OevId": "1755053",
+   "OevTextId": null,
+   "PcpublicasConjuntas": null,
+   "PeticoesConjuntas": null,
+   "PublicacaoFase": null,
+   "RecursoDeputados": null,
+   "RecursoGP": null,
+   "TextosAprovados": null,
+   "Votacao": null
+  },
+  {
+   "ActId": null,
+   "ActividadesConjuntas": null,
+   "AnexosFase": null,
+   "CodigoFase": "21",
+   "Comissao": null,
+   "DataFase": "2026-12-10",
+   "EvtId": "3",
+   "Fase": "Anúncio",
+   "IniciativasConjuntas": null,
+   "Intervencoesdebates": null,
+   "Links": null,
+   "ObsFase": null,
+   "OevId": "1755054",
+   "OevTextId": null,
+   "PcpublicasConjuntas": null,
+   "PeticoesConjuntas": null,
+   "PublicacaoFase": null,
+   "RecursoDeputados": null,
+   "RecursoGP": null,
+   "TextosAprovados": null,
+   "Votacao": null
   }
  ],
  "IniId": "377500",
  "IniLeg": "XVII",
- "IniLinkTexto": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a4a6c5954466b4e6a526b4c5468684e5467744e4459354d4330344d4755784c5449785a54426d593251344f5455345979356b62324e34&fich=2ea1d64d-8a58-4690-80e1-21e0fcd8958c.docx&Inline=true",
+ "IniLinkTexto": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c3251314d47557a5a6d4d304c5451314e3249744e446b315a433168597a6b314c5451784e7a67784e3245355a446c684e79356b62324e34&fich=d50e3fc4-457b-495d-ac95-417817a9d9a7.docx&Inline=true",
  "IniNr": "861",
  "IniObs": null,
  "IniSel": "2",
- "IniTextoSubst": "NAO",
- "IniTextoSubstCampo": null,
+ "IniTextoSubst": "SIM",
+ "IniTextoSubstCampo": "Substituição do texto a pedido do autor em 2026-12-09.",
  "IniTipo": "J",
  "IniTitulo": "Contribuição Extraordinária sobre os Lucros dos Grupos Económicos e Financeiros",
  "IniciativasEuropeias": null,

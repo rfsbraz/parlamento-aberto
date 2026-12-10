@@ -234,7 +234,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c325a6d4d44646c4d3259784c5749794d7a6b744e444533596930354d4749354c574e6d5a574d30596a46684e6a51334e79356b62324e34&fich=ff07e3f1-b239-417b-90b9-cfec4b1a6477.docx&Inline=true",
+     "anexoNome": "Sugestão de Redação Final "
+    }
+   ],
    "CodigoFase": "348",
    "Comissao": [
     {
@@ -255,7 +260,14 @@
      "DatafimApreciacaoPublica": null,
      "DatainicioApreciacaoPublica": null,
      "DistribuicaoSubcomissao": null,
-     "Documentos": null,
+     "Documentos": [
+      {
+       "DataDocumento": "2026-02-25",
+       "TipoDocumento": "Redação final",
+       "TituloDocumento": "Redação Final",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c304e5054533833513046515a584d765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e68627938774e474e694d474d775a5331684d7a6b304c54526b59544174596a4669595331694d545a6d4e3259325a44466b4e6a55756347526d&fich=04cb0c0e-a394-4da0-b1ba-b16f7f6d1d65.pdf&Inline=true"
+      }
+     ],
      "GpAgendamentoPlenario": null,
      "IdComissao": "8453",
      "Legislatura": null,

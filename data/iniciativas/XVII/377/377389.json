@@ -204,7 +204,26 @@
      "DatafimApreciacaoPublica": "2027-01-01",
      "DatainicioApreciacaoPublica": "2026-12-02",
      "DistribuicaoSubcomissao": null,
-     "Documentos": null,
+     "Documentos": [
+      {
+       "DataDocumento": "2026-12-09",
+       "TipoDocumento": "Link",
+       "TituloDocumento": "Recolha de contributo - Consulta Pública",
+       "URL": "https://www.parlamento.pt/Cidadania/Paginas/08_ContributosIniciativasII.aspx?ID_Ini=1078"
+      },
+      {
+       "DataDocumento": "2026-12-09",
+       "TipoDocumento": "Relatório",
+       "TituloDocumento": "Relatório CACDLG",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c304e505453387851304644524578484c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764e6a56685a6d4a6c4d4463745a44557a596930305a4745334c5468694f5449744e7a45305a574d31596a4a6c59545a684c6e426b5a673d3d&fich=65afbe07-d53b-4da7-8b92-714ec5b2ea6a.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2026-12-09",
+       "TipoDocumento": "Nota técnica",
+       "TituloDocumento": "Nota Técnica",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c304e505453387851304644524578484c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764f5467774f57557a5a6a4d74597a4d304d5330304e57566b4c5749304e6d55744e5451355a6a497a5a44593359324d354c6e426b5a673d3d&fich=9809e3f3-c341-45ed-b46e-549f23d67cc9.pdf&Inline=true"
+      }
+     ],
      "GpAgendamentoPlenario": null,
      "IdComissao": "8447",
      "Legislatura": null,
@@ -234,9 +253,26 @@
      "Prorrogado": null,
      "Publicacao": null,
      "PublicacaoRelatorio": null,
-     "Relatores": null,
+     "Relatores": [
+      {
+       "dataCessacao": null,
+       "dataNomeacao": null,
+       "gp": "CH",
+       "id": "8551",
+       "motivoCessacao": null,
+       "nome": "Idalina Durães"
+      }
+     ],
      "RemessaRedaccaoFinal": null,
-     "Remessas": null,
+     "Remessas": [
+      {
+       "dataDocumento": "2026-12-09",
+       "dataRemessa": "2026-12-09",
+       "numeroOficio": null,
+       "observacoes": null,
+       "tipoRemessa": "Relatório/Parecer"
+      }
+     ],
      "Sessao": null,
      "Sigla": null,
      "Votacao": null

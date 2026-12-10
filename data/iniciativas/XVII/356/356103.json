@@ -2894,7 +2894,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c3251334e7a526d4e7a55304c5468685a6a51744e444e6b4d5330344d57466c4c54566a4f544d334f5451314d6a64685a6935775a47593d&fich=d774f754-8af4-43d1-81ae-5c93794527af.pdf&Inline=true",
+     "anexoNome": "Requerimento PSD"
+    }
+   ],
    "CodigoFase": "237",
    "Comissao": null,
    "DataFase": "2026-02-20",
@@ -3122,12 +3127,7 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": [
-    {
-     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a5532596a4268596a67794c57566d4d574d744e44426c4e4330345a54686d4c574a684d4463314f546b775a5749784e69356b62324e34&fich=56b0ab82-ef1c-40e4-8e8f-ba075990eb16.docx&Inline=true",
-     "anexoNome": "Proposta de redação final"
-    }
-   ],
+   "AnexosFase": null,
    "CodigoFase": "348",
    "Comissao": [
     {

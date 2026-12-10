@@ -122,7 +122,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c325a684f54426b4d7a497a4c5459344d5445744e4463355a5331685a6a6b354c5451334e545932596a56684e4449325a69356b62324e34&fich=fa90d323-6811-479e-af99-47566b5a426f.docx&Inline=true",
+     "anexoNome": "Nota de Admissiblidade"
+    }
+   ],
    "CodigoFase": "20",
    "Comissao": null,
    "DataFase": "2025-06-12",
@@ -2296,7 +2301,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a466c5a574d354d4456684c5468684e6a45744e475a6a4e5330354f4456694c54466a4e7a52685a445a6d4e6a426b4f4335775a47593d&fich=1eec905a-8a61-4fc5-985b-1c74ad6f60d8.pdf&Inline=true",
+     "anexoNome": "Requerimento CH"
+    }
+   ],
    "CodigoFase": "237",
    "Comissao": null,
    "DataFase": "2026-01-23",

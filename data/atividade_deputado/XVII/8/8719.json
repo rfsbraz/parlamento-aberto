@@ -256,26 +256,7 @@
      "ActTpdesc": "Voto"
     }
    ],
-   "Audicoes": [
-    {
-     "AccDtaud": null,
-     "ActAs": null,
-     "ActDtdes1": null,
-     "ActDtdes2": null,
-     "ActDtent": null,
-     "ActId": null,
-     "ActLg": null,
-     "ActLoc": null,
-     "ActNr": null,
-     "ActSl": null,
-     "ActTp": null,
-     "ActTpdesc": null,
-     "CmsAb": null,
-     "CmsNo": null,
-     "NomeEntidadeExterna": null,
-     "TevTp": null
-    }
-   ],
+   "Audicoes": null,
    "Audiencias": null,
    "Cms": null,
    "DadosLegisDeputado": [
@@ -299,6 +280,15 @@
      "IniTi": "Decreto-Lei n.º 214/2026, de 6 de novembro - Estabelece o regime jurídico dos graus académicos e dos diplomas do ensino superior\n",
      "IniTp": "A",
      "IniTpdesc": "Apreciação Parlamentar"
+    },
+    {
+     "IniId": "377504",
+     "IniNr": "864",
+     "IniSelLg": "XVII",
+     "IniSelNr": "2",
+     "IniTi": "Reversão da fusão entre a REFER - Rede Ferroviária Nacional e a EP - Estradas de Portugal\n",
+     "IniTp": "J",
+     "IniTpdesc": "Projeto de Lei"
     },
     {
      "IniId": "377500",
@@ -3727,7 +3717,7 @@
   "DepCargo": null,
   "DepGP": [
    {
-    "GpDtFim": "2026-12-08",
+    "GpDtFim": "2026-12-09",
     "GpDtInicio": "2025-06-03",
     "GpId": 7266.0,
     "GpSigla": "PCP"

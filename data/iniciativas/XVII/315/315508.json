@@ -1,7 +1,12 @@
 {
  "DataFimleg": "2026-09-14",
  "DataInicioleg": "2025-06-03",
- "IniAnexos": null,
+ "IniAnexos": [
+  {
+   "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a6b354e4759784e4455354c5759354d4459744e4749774e6931684e3256684c5751314f4455314d7a4d774e6a646d5a4335775a47593d&fich=994f1459-f906-4b06-a7ea-d585533067fd.pdf&Inline=true",
+   "anexoNome": "A.I.G."
+  }
+ ],
  "IniAutorDeputados": [
   {
    "GP": "PCP",
@@ -58,12 +63,7 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": [
-    {
-     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c32566a5957466c4e474e6d4c546c6c597a41744e4467325a4331684f47466d4c544d7a597a67345a445a684d544e6a4e69356b62324e34&fich=ecaae4cf-9ec0-486d-a8af-33c88d6a13c6.docx&Inline=true",
-     "anexoNome": "Nota de admissibilidade"
-    }
-   ],
+   "AnexosFase": null,
    "CodigoFase": "20",
    "Comissao": null,
    "DataFase": "2025-09-09",
@@ -1474,7 +1474,16 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c325a695a4755794f4459324c5449785a6a6b744e4755334d793168595751324c5467304f44426a4e6d526d4e6d5a6c5a69356b62324e34&fich=fbde2866-21f9-4e73-aad6-8480c6df6fef.docx&Inline=true",
+     "anexoNome": "Informação "
+    },
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c3249354f574e684e54646c4c545a684d6a41744e4751344e5330344d7a4d774c54526a4d57466d5a6a63355a6a4e6c5953356b62324e34&fich=b99ca57e-6a20-4d85-8330-4c1aff79f3ea.docx&Inline=true",
+     "anexoNome": "Projeto de decreto"
+    }
+   ],
    "CodigoFase": "348",
    "Comissao": [
     {
@@ -1682,7 +1691,7 @@
  ],
  "IniId": "315508",
  "IniLeg": "XVII",
- "IniLinkTexto": "",
+ "IniLinkTexto": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c32466c5a445a68596a597a4c544e694e7a4d744e475134595331684d324a6c4c544a6c59546b304e4756694d5459344d53356b62324d3d&fich=aed6ab63-3b73-4d8a-a3be-2ea944eb1681.doc&Inline=true",
  "IniNr": "171",
  "IniObs": null,
  "IniSel": "1",

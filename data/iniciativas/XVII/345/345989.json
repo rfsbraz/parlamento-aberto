@@ -143,6 +143,12 @@
        "TipoDocumento": "Nota técnica",
        "TituloDocumento": "Nota Técnica",
        "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c304e50545338784d454e5555314e4a4c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764d574e6d4d54646b4d546b74597a466a4f5330304d3252684c574a6c4d7a517459574e694d7a5577597a6b354d3251354c6e426b5a673d3d&fich=1cf17d19-c1c9-43da-be34-acb350c993d9.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2026-12-09",
+       "TipoDocumento": "Relatório",
+       "TituloDocumento": "Relatório",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c304e50545338784d454e5555314e4a4c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764d474e684f54566a59545974596d4d78595330305a5459354c5746684e444d744e7a637a4d3259774d4459334d6d566c4c6e426b5a673d3d&fich=0ca95ca6-bc1a-4e69-aa43-7733f00672ee.pdf&Inline=true"
       }
      ],
      "GpAgendamentoPlenario": null,
@@ -171,7 +177,20 @@
      "Remessas": null,
      "Sessao": null,
      "Sigla": null,
-     "Votacao": null
+     "Votacao": [
+      {
+       "ausencias": null,
+       "data": "2026-12-09",
+       "descricao": "Com as ausências dos GP IL, GP L, GP PCP, GP CDS, DURP BE",
+       "detalhe": null,
+       "id": "193416",
+       "publicacao": null,
+       "resultado": "Aprovado",
+       "reuniao": "80",
+       "tipoReuniao": null,
+       "unanime": "unanime"
+      }
+     ]
     }
    ],
    "DataFase": "2026-01-27",

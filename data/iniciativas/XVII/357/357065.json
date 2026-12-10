@@ -168,6 +168,12 @@
        "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c304e5054533834513056444c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764f44566d5a4749314e5459745a6a5177596930305954686a4c5749794e3249744d54466c5954646c4d444d354f545a6b4c6e426b5a673d3d&fich=85fdb556-f40b-4a8c-b27b-11ea7e03996d.pdf&Inline=true"
       },
       {
+       "DataDocumento": "2026-12-09",
+       "TipoDocumento": "Relatório",
+       "TituloDocumento": "Relatório Proposta de Lei 91-XVII-1.ª (ALRAM)",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c304e5054533834513056444c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764d5455794e475a69596a4d744f5749354d4330305a4441314c546c6959546374596a6c684d7a45354d7a6b7a4d6d566c4c6e426b5a673d3d&fich=1524fbb3-9b90-4d05-9ba7-b9a3193932ee.pdf&Inline=true"
+      },
+      {
        "DataDocumento": "2026-09-02",
        "TipoDocumento": "Link",
        "TituloDocumento": "Contributos - Consulta Pública",
@@ -188,10 +194,35 @@
      "PublicacaoRelatorio": null,
      "Relatores": null,
      "RemessaRedaccaoFinal": null,
-     "Remessas": null,
+     "Remessas": [
+      {
+       "dataDocumento": "2026-12-07",
+       "dataRemessa": "2026-12-09",
+       "numeroOficio": null,
+       "observacoes": null,
+       "tipoRemessa": "Relatório/Parecer"
+      }
+     ],
      "Sessao": null,
      "Sigla": null,
-     "Votacao": null
+     "Votacao": [
+      {
+       "ausencias": [
+        "IL",
+        "L",
+        "PCP"
+       ],
+       "data": "2026-12-09",
+       "descricao": null,
+       "detalhe": "A Favor: <I>PSD</I>, <I> CH</I>, <I> PS</I>, <I> CDS-PP</I><BR>Ausência: <I>IL</I>, <I> L</I>, <I> PCP</I>",
+       "id": "193431",
+       "publicacao": null,
+       "resultado": "Aprovado",
+       "reuniao": "61",
+       "tipoReuniao": null,
+       "unanime": "unanime"
+      }
+     ]
     }
    ],
    "DataFase": "2026-09-01",

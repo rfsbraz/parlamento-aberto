@@ -107,7 +107,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a6731595451314d4455334c54557959546b744e444d304e4331684e47526c4c545178597a4d314e6d4579596a67325a43356b62324e34&fich=85a45057-52a9-4344-a4de-41c356a2b86d.docx&Inline=true",
+     "anexoNome": "Nota de Admissiblidade"
+    }
+   ],
    "CodigoFase": "20",
    "Comissao": null,
    "DataFase": "2025-07-09",
@@ -2292,6 +2297,18 @@
      "DatainicioApreciacaoPublica": null,
      "DistribuicaoSubcomissao": null,
      "Documentos": [
+      {
+       "DataDocumento": "2026-01-28",
+       "TipoDocumento": "Relatório",
+       "TituloDocumento": "Relatório de votação na especialidade",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c304e5054533834513056444c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764f54517a4e6a55345a5455745a5463325a4330304e54517a4c57457a4d5745745954686b4e546c694d5441784e4745794c6e426b5a673d3d&fich=943658e5-e76d-4543-a31a-a8d59b1014a2.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2026-01-28",
+       "TipoDocumento": "Texto final",
+       "TituloDocumento": "Texto final",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c304e5054533834513056444c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764f4459324d7a6c68595463744f4759314d433030597a6b784c5467774d6d4d745a4745775a4749774d5467324d7a426c4c6e426b5a673d3d&fich=86639aa7-8f50-4c91-802c-da0db018630e.pdf&Inline=true"
+      },
       {
        "DataDocumento": "2026-01-27",
        "TipoDocumento": "Link",

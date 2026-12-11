@@ -183,7 +183,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c3249314e574d794f544d324c546868595463744e474d314d4331694d446c684c575533596d466a4d544d785a575668596935775a47593d&fich=b55c2936-8aa7-4c50-b09a-e7bac131eeab.pdf&Inline=true",
+     "anexoNome": "Despacho PAR"
+    }
+   ],
    "CodigoFase": "180",
    "Comissao": [
     {
@@ -332,6 +337,107 @@
      "supl": null
     }
    ],
+   "RecursoDeputados": null,
+   "RecursoGP": null,
+   "TextosAprovados": null,
+   "Votacao": null
+  },
+  {
+   "ActId": "82870",
+   "ActividadesConjuntas": null,
+   "AnexosFase": null,
+   "CodigoFase": "190",
+   "Comissao": null,
+   "DataFase": "2026-12-09",
+   "EvtId": "10",
+   "Fase": "Discussão generalidade",
+   "IniciativasConjuntas": [
+    {
+     "autor": "PSD",
+     "dataEntrada": null,
+     "descTipo": "Projeto de Lei",
+     "id": "377345",
+     "leg": "XVII",
+     "nr": "804",
+     "publicacao": null,
+     "sel": "2",
+     "tipo": "J",
+     "titulo": "Reforça a proteção dos advogados em matéria de parentalidade, doença grave e gravidez de risco"
+    },
+    {
+     "autor": "PS",
+     "dataEntrada": null,
+     "descTipo": "Projeto de Lei",
+     "id": "377351",
+     "leg": "XVII",
+     "nr": "805",
+     "publicacao": null,
+     "sel": "2",
+     "tipo": "J",
+     "titulo": "Altera o Código de Processo Civil e o Código de Processo Penal, reforçando os direitos dos Advogados em caso de doença grave ou exercício dos direitos de parentalidade, bem como à 3ª alteração ao Decreto-Lei n.º 131/2009, de 1 de junho, na sua redação em vigor"
+    },
+    {
+     "autor": "L",
+     "dataEntrada": null,
+     "descTipo": "Projeto de Lei",
+     "id": "377420",
+     "leg": "XVII",
+     "nr": "830",
+     "publicacao": null,
+     "sel": "2",
+     "tipo": "J",
+     "titulo": "Alarga a proteção dos advogados em matéria de assistência a filho, luto e interrupção da gravidez"
+    },
+    {
+     "autor": "CH",
+     "dataEntrada": null,
+     "descTipo": "Projeto de Lei",
+     "id": "377422",
+     "leg": "XVII",
+     "nr": "832",
+     "publicacao": null,
+     "sel": "2",
+     "tipo": "J",
+     "titulo": "Consagra o Direito aos Advogados ao Adiamento de Atos Processuais, procedendo ao alargamento do prazo concedido em situações de paternidade, casamento, adoção, doença e luto"
+    },
+    {
+     "autor": "PAN",
+     "dataEntrada": null,
+     "descTipo": "Projeto de Lei",
+     "id": "377436",
+     "leg": "XVII",
+     "nr": "841",
+     "publicacao": null,
+     "sel": "2",
+     "tipo": "J",
+     "titulo": "Garante a advogados e solicitadores o direito a suspender prazos e a adiar atos processuais na parentalidade, na doença, nas complicações da gravidez e no luto "
+    },
+    {
+     "autor": "BE",
+     "dataEntrada": null,
+     "descTipo": "Projeto de Lei",
+     "id": "377451",
+     "leg": "XVII",
+     "nr": "849",
+     "publicacao": null,
+     "sel": "2",
+     "tipo": "J",
+     "titulo": "Aproxima os direitos de advogadas e advogados aos direitos reconhecidos a todos os trabalhadores em situação de doença, incapacidade, luto e parentalidade (Altera o Decreto-Lei n.º 131/2009, de 01 de junho, que consagra o direito dos advogados ao adiamento de atos processuais em que devam intervir em caso de maternidade, paternidade e luto e regula o respetivo exercício)"
+    }
+   ],
+   "Intervencoesdebates": [
+    {
+     "dataReuniaoPlenaria": "2026-12-09",
+     "oradores": null
+    }
+   ],
+   "Links": null,
+   "ObsFase": null,
+   "OevId": "1755077",
+   "OevTextId": null,
+   "PcpublicasConjuntas": null,
+   "PeticoesConjuntas": null,
+   "PublicacaoFase": null,
    "RecursoDeputados": null,
    "RecursoGP": null,
    "TextosAprovados": null,

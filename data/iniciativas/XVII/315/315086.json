@@ -97,7 +97,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c32466c4d5759314e6d59794c54426d4f4751744e474a6a4e693035597a4d794c544d774d5745354e44526b4d57566b4e79356b62324e34&fich=ae1f56f2-0f8d-4bc6-9c32-301a944d1ed7.docx&Inline=true",
+     "anexoNome": "Nota de admissibilidade"
+    }
+   ],
    "CodigoFase": "20",
    "Comissao": null,
    "DataFase": "2025-06-17",
@@ -346,6 +351,18 @@
        "TipoDocumento": "Link",
        "TituloDocumento": "Contributos - Consulta Pública",
        "URL": "https://www.parlamento.pt/Cidadania/Paginas/08_ContributosIniciativasII.aspx?ID_Ini=225"
+      },
+      {
+       "DataDocumento": "2025-08-13",
+       "TipoDocumento": "Nota técnica",
+       "TituloDocumento": "Nota Técnica",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c304e5054533833513046515a584d765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e686279396c4e444e68596d51315a43316c596d46694c54526c4f544d7459544d355969316d4d6d52684e474578596a51774f4459756347526d&fich=e43abd5d-ebab-4e93-a39b-f2da4a1b4086.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2025-09-09",
+       "TipoDocumento": "Relatório",
+       "TituloDocumento": "Relatório da Comissão de Agricultura e Pescas",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c304e5054533833513046515a584d765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e68627938334e4449324e44686d4e79316a5a474d344c54526a4d574d744f445131597931694d6a4d774f54466b4f546b314e7a55756347526d&fich=742648f7-cdc8-4c1c-845c-b23091d99575.pdf&Inline=true"
       }
      ],
      "GpAgendamentoPlenario": null,

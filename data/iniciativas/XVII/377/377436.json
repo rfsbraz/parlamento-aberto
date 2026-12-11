@@ -1,7 +1,12 @@
 {
  "DataFimleg": null,
  "DataInicioleg": "2026-09-15",
- "IniAnexos": null,
+ "IniAnexos": [
+  {
+   "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a5530596d55314d4467354c544d794e5459744e4456684d5330354e4455304c5455304d544a684e5445334d6a59315a6935775a47593d&fich=54be5089-3256-45a1-9454-5412a517265f.pdf&Inline=true",
+   "anexoNome": "A.I.G"
+  }
+ ],
  "IniAutorDeputados": [
   {
    "GP": "PAN",
@@ -164,11 +169,112 @@
    "RecursoGP": null,
    "TextosAprovados": null,
    "Votacao": null
+  },
+  {
+   "ActId": "82873",
+   "ActividadesConjuntas": null,
+   "AnexosFase": null,
+   "CodigoFase": "190",
+   "Comissao": null,
+   "DataFase": "2026-12-09",
+   "EvtId": "10",
+   "Fase": "Discussão generalidade",
+   "IniciativasConjuntas": [
+    {
+     "autor": "PSD",
+     "dataEntrada": null,
+     "descTipo": "Projeto de Lei",
+     "id": "377345",
+     "leg": "XVII",
+     "nr": "804",
+     "publicacao": null,
+     "sel": "2",
+     "tipo": "J",
+     "titulo": "Reforça a proteção dos advogados em matéria de parentalidade, doença grave e gravidez de risco"
+    },
+    {
+     "autor": "PS",
+     "dataEntrada": null,
+     "descTipo": "Projeto de Lei",
+     "id": "377351",
+     "leg": "XVII",
+     "nr": "805",
+     "publicacao": null,
+     "sel": "2",
+     "tipo": "J",
+     "titulo": "Altera o Código de Processo Civil e o Código de Processo Penal, reforçando os direitos dos Advogados em caso de doença grave ou exercício dos direitos de parentalidade, bem como à 3ª alteração ao Decreto-Lei n.º 131/2009, de 1 de junho, na sua redação em vigor"
+    },
+    {
+     "autor": "PCP",
+     "dataEntrada": null,
+     "descTipo": "Projeto de Lei",
+     "id": "377389",
+     "leg": "XVII",
+     "nr": "820",
+     "publicacao": null,
+     "sel": "2",
+     "tipo": "J",
+     "titulo": "Regula as relações de trabalho no exercício profissional da advocacia e reforça a proteção social dos advogados na parentalidade, na doença, na gravidez de risco e no luto, procede à terceira alteração ao Decreto-Lei n.º 131/2009, de 1 de junho, e altera o Código de Processo Civil"
+    },
+    {
+     "autor": "L",
+     "dataEntrada": null,
+     "descTipo": "Projeto de Lei",
+     "id": "377420",
+     "leg": "XVII",
+     "nr": "830",
+     "publicacao": null,
+     "sel": "2",
+     "tipo": "J",
+     "titulo": "Alarga a proteção dos advogados em matéria de assistência a filho, luto e interrupção da gravidez"
+    },
+    {
+     "autor": "CH",
+     "dataEntrada": null,
+     "descTipo": "Projeto de Lei",
+     "id": "377422",
+     "leg": "XVII",
+     "nr": "832",
+     "publicacao": null,
+     "sel": "2",
+     "tipo": "J",
+     "titulo": "Consagra o Direito aos Advogados ao Adiamento de Atos Processuais, procedendo ao alargamento do prazo concedido em situações de paternidade, casamento, adoção, doença e luto"
+    },
+    {
+     "autor": "BE",
+     "dataEntrada": null,
+     "descTipo": "Projeto de Lei",
+     "id": "377451",
+     "leg": "XVII",
+     "nr": "849",
+     "publicacao": null,
+     "sel": "2",
+     "tipo": "J",
+     "titulo": "Aproxima os direitos de advogadas e advogados aos direitos reconhecidos a todos os trabalhadores em situação de doença, incapacidade, luto e parentalidade (Altera o Decreto-Lei n.º 131/2009, de 01 de junho, que consagra o direito dos advogados ao adiamento de atos processuais em que devam intervir em caso de maternidade, paternidade e luto e regula o respetivo exercício)"
+    }
+   ],
+   "Intervencoesdebates": [
+    {
+     "dataReuniaoPlenaria": "2026-12-09",
+     "oradores": null
+    }
+   ],
+   "Links": null,
+   "ObsFase": null,
+   "OevId": "1755080",
+   "OevTextId": null,
+   "PcpublicasConjuntas": null,
+   "PeticoesConjuntas": null,
+   "PublicacaoFase": null,
+   "RecursoDeputados": null,
+   "RecursoGP": null,
+   "TextosAprovados": null,
+   "Votacao": null
   }
  ],
  "IniId": "377436",
  "IniLeg": "XVII",
- "IniLinkTexto": "",
+ "IniLinkTexto": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a63335a5751345a4467344c5441344e474d744e4459344f4330344f57466b4c54566d4d7a51354e44517959324a6d4d79356b62324e34&fich=77ed8d88-084c-4688-89ad-5f349442cbf3.docx&Inline=true",
  "IniNr": "841",
  "IniObs": null,
  "IniSel": "2",

@@ -2635,6 +2635,10 @@
    "ActividadesConjuntas": null,
    "AnexosFase": [
     {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a497a4d545a684e6a4d354c5746694e7a51744e4459314d6931694d7a55344c5749334d474d795a545135596d4a6a4e5335775a47593d&fich=2316a639-ab74-4652-b358-b70c2e49bbc5.pdf&Inline=true",
+     "anexoNome": "Despacho 373-XVII do PAR"
+    },
+    {
      "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a677a5954686b5a6d51334c545668596d49744e4759335a6930354d6a517a4c5449345a475a6d5a6a517a5a6a55315a53356b62324e34&fich=83a8dfd7-5abb-4f7f-9243-28dfff43f55e.docx&Inline=true",
      "anexoNome": "Sugestão de Redação Final"
     },
@@ -2667,7 +2671,14 @@
      "DatafimApreciacaoPublica": null,
      "DatainicioApreciacaoPublica": null,
      "DistribuicaoSubcomissao": null,
-     "Documentos": null,
+     "Documentos": [
+      {
+       "DataDocumento": "2026-12-09",
+       "TipoDocumento": "Redação final",
+       "TituloDocumento": "Redação Final",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c304e505453383151303947515641765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e686279396d4e6a6c6d4d6a41784e69316c4e6d5a684c5451334d6a59744f4463785a6930314d4459784d4749784e6a677a596a45756347526d&fich=f69f2016-e6fa-4726-871f-50610b1683b1.pdf&Inline=true"
+      }
+     ],
      "GpAgendamentoPlenario": null,
      "IdComissao": "8451",
      "Legislatura": null,
@@ -2682,7 +2693,15 @@
      "PublicacaoRelatorio": null,
      "Relatores": null,
      "RemessaRedaccaoFinal": null,
-     "Remessas": null,
+     "Remessas": [
+      {
+       "dataDocumento": "2026-12-07",
+       "dataRemessa": "2026-12-09",
+       "numeroOficio": "e-mail",
+       "observacoes": null,
+       "tipoRemessa": "Redação Final"
+      }
+     ],
      "Sessao": null,
      "Sigla": null,
      "Votacao": null

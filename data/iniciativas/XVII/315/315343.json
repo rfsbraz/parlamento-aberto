@@ -111,7 +111,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a6b324e3251334d6a59334c544a695a5755744e4755335a5331694f545a6a4c5759315a54466b4e5451784d5445785a43356b62324e34&fich=967d7267-2bee-4e7e-b96c-f5e1d541111d.docx&Inline=true",
+     "anexoNome": "Nota de Admissiblidade"
+    }
+   ],
    "CodigoFase": "20",
    "Comissao": null,
    "DataFase": "2025-07-16",
@@ -179,6 +184,18 @@
      "DatainicioApreciacaoPublica": "2025-09-05",
      "DistribuicaoSubcomissao": null,
      "Documentos": [
+      {
+       "DataDocumento": "2025-09-02",
+       "TipoDocumento": "Nota técnica",
+       "TituloDocumento": "Nota Técnica",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c304e5054533834513056444c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764e4745314d4759304e4759744e32457a4e5330305a6d55324c574669596a6774597a426a5a4755354d3251344e6a557a4c6e426b5a673d3d&fich=4a50f44f-7a35-4fe6-abb8-c0cde93d8653.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2025-09-09",
+       "TipoDocumento": "Relatório",
+       "TituloDocumento": "Relatório CEC",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c304e5054533834513056444c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764e54417a5a6a646b5a5449744d574e6d5a5330304d324d794c546c6c595459744f574a6d4e5749774f474e6c4f445a684c6e426b5a673d3d&fich=503f7de2-1cfe-43c2-9ea6-9bf5b08ce86a.pdf&Inline=true"
+      },
       {
        "DataDocumento": "2025-07-16",
        "TipoDocumento": "Link",

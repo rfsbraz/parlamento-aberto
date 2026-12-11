@@ -1,7 +1,16 @@
 {
  "DataFimleg": "2026-09-14",
  "DataInicioleg": "2025-06-03",
- "IniAnexos": null,
+ "IniAnexos": [
+  {
+   "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c3245774d574a695954426b4c574d79595759744e4463305a4330344d444d784c5463345a5755344d324e6a4e324e684f4335775a47593d&fich=a01bba0d-c2af-474d-8031-78ee83cc7ca8.pdf&Inline=true",
+   "anexoNome": "A.I.G."
+  },
+  {
+   "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a45795a47466d5a575a6b4c546b784d7a67744e445a6b5a6930344f5451774c5445325a5459774d4445784e444d334e53356b62324e34&fich=12dafefd-9138-46df-8940-16e600114375.docx&Inline=true",
+   "anexoNome": "Texto da iniciativa - versão 1, de 25-06-2025"
+  }
+ ],
  "IniAutorDeputados": [
   {
    "GP": "PSD",
@@ -2040,6 +2049,12 @@
        "TipoDocumento": "Link",
        "TituloDocumento": "Recolha de contributo - Consulta pública",
        "URL": "https://www.parlamento.pt/Cidadania/Paginas/08_ContributosIniciativasII.aspx?ID_Ini=333"
+      },
+      {
+       "DataDocumento": "2025-09-30",
+       "TipoDocumento": "Requerimento",
+       "TituloDocumento": "Despacho PAR do pedido de redistribuição",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c304e50545338784e554e55525551765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e68627938354e7a466d4d6a59775969316a4e6d55774c5451354e7a59744f54426d4e7930304d445668597a6b334d474d785a6d49756347526d&fich=971f260b-c6e0-4976-90f7-405ac970c1fb.pdf&Inline=true"
       }
      ],
      "GpAgendamentoPlenario": null,
@@ -2082,7 +2097,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a646c5a44566d4d7a63784c575530597a49744e4449354d7931695a4449344c57526c5a4755774f475131596d4a6a5a6935775a47593d&fich=7ed5f371-e4c2-4293-bd28-dede08d5bbcf.pdf&Inline=true",
+     "anexoNome": "Parecer"
+    }
+   ],
    "CodigoFase": "175",
    "Comissao": null,
    "DataFase": "2025-07-15",
@@ -2161,7 +2181,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a56694d5451304e5445334c5463304d7a51744e446b304f533169596a646c4c544a684e6a42684d7a51315a6d4577596935775a47593d&fich=5b144517-7434-4949-bb7e-2a60a345fa0b.pdf&Inline=true",
+     "anexoNome": "Parecer"
+    }
+   ],
    "CodigoFase": "172",
    "Comissao": null,
    "DataFase": "2025-07-21",
@@ -2994,7 +3019,14 @@
      "DatafimApreciacaoPublica": null,
      "DatainicioApreciacaoPublica": null,
      "DistribuicaoSubcomissao": null,
-     "Documentos": null,
+     "Documentos": [
+      {
+       "DataDocumento": "2026-01-07",
+       "TipoDocumento": "Redação final",
+       "TituloDocumento": "Redação final",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c304e505453387851304644524578484c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764d474d775a4463344f5751744e6a4e694e793030595745784c5745334f544d744d544d7a4e4449334e7a55794d7a6b314c6e426b5a673d3d&fich=0c0d789d-63b7-4aa1-a793-133427752395.pdf&Inline=true"
+      }
+     ],
      "GpAgendamentoPlenario": null,
      "IdComissao": "8447",
      "Legislatura": null,
@@ -3173,7 +3205,7 @@
  ],
  "IniId": "315165",
  "IniLeg": "XVII",
- "IniLinkTexto": "",
+ "IniLinkTexto": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a63354d5451794d44646b4c574e6b4d6d49744e4455344d7930344d446c6c4c5759344d5467774e6d55314d6a646d5a53356b62324e34&fich=7914207d-cd2b-4583-809e-f81806e527fe.docx&Inline=true",
  "IniNr": "46",
  "IniObs": null,
  "IniSel": "1",

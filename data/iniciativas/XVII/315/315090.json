@@ -1,7 +1,12 @@
 {
  "DataFimleg": "2026-09-14",
  "DataInicioleg": "2025-06-03",
- "IniAnexos": null,
+ "IniAnexos": [
+  {
+   "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c3255314e6a4132596a417a4c57497a593245744e474d305a6930345954646c4c5451334e4745785957593259324d784d4335775a47593d&fich=e5606b03-b3ca-4c4f-8a7e-474a1af6cc10.pdf&Inline=true",
+   "anexoNome": "A.I.G."
+  }
+ ],
  "IniAutorDeputados": [
   {
    "GP": "PCP",
@@ -102,7 +107,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a4e68596a4e6a5a545a6d4c5468694e6a41744e444d324d4331684d324d7a4c544e6b4f445a6b4f47526c4f4468685a43356b62324e34&fich=3ab3ce6f-8b60-4360-a3c3-3d86d8de88ad.docx&Inline=true",
+     "anexoNome": "Nota de admissibilidade"
+    }
+   ],
    "CodigoFase": "20",
    "Comissao": null,
    "DataFase": "2025-06-17",
@@ -171,10 +181,46 @@
      "DistribuicaoSubcomissao": null,
      "Documentos": [
       {
+       "DataDocumento": "2025-09-10",
+       "TipoDocumento": "Relatório",
+       "TituloDocumento": "Relatório CACDLG",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c304e505453387851304644524578484c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764e544a6c5a4463355a545174597a6733595330304e6a6b344c5745334d7a41745a47466b4e7a4a6c4d4451774e5745314c6e426b5a673d3d&fich=52ed79e4-c87a-4698-a730-dad72e0405a5.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2025-09-10",
+       "TipoDocumento": "Nota técnica",
+       "TituloDocumento": "Nota Técnica CACDLG",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c304e505453387851304644524578484c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738765a4451785954566a4e6a59744e6d59784f533030595441314c5745795a4455744f446732595755774d6a59354d54646a4c6e426b5a673d3d&fich=d41a5c66-6f19-4a05-a2d5-886ae026917c.pdf&Inline=true"
+      },
+      {
        "DataDocumento": "2025-06-27",
        "TipoDocumento": "Link",
        "TituloDocumento": "Recolha de contributos - Consulta pública",
        "URL": "https://www.parlamento.pt/Cidadania/Paginas/08_ContributosIniciativasII.aspx?ID_Ini=208"
+      },
+      {
+       "DataDocumento": "2025-09-03",
+       "TipoDocumento": "Parecer AP",
+       "TituloDocumento": "Contributo  - APAV",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c304e505453387851304644524578484c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a59573876596d497a5a6a6c6d4d6a63744e5445794d4330304f4445334c5745304e6d5174596a6b794e47526a4e6d45795a6d45304c6e426b5a673d3d&fich=bb3f9f27-5120-4817-a46d-b924dc6a2fa4.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2025-07-14",
+       "TipoDocumento": "Parecer AP",
+       "TituloDocumento": "Parecer - Ordem dos Advogados",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c304e505453387851304644524578484c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764d324d305a446b344e546b744e474e6b4f5330304f4759304c5749304d6d45744f444a6b4e5751774e474d774d7a4e684c6e426b5a673d3d&fich=3c4d9859-4cd9-48f4-b42a-82d5d04c033a.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2025-07-18",
+       "TipoDocumento": "Parecer AP",
+       "TituloDocumento": "Parecer - Conselho Superior da Magistratura",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c304e505453387851304644524578484c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764d6a6c6c4e3245794f4745744d4752684f4330305a5445334c5745304d5467744e546731596a45775a6a55794e446c694c6e426b5a673d3d&fich=29e7a28a-0da8-4e17-a418-585b10f5249b.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2025-10-06",
+       "TipoDocumento": "Parecer AP",
+       "TituloDocumento": "Parecer - Conselho Superior do Ministério Público",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c304e505453387851304644524578484c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a59573876596a45314f5746684d44517459324d3459693030597a59334c546b7a4f47457459574a6b5954566a5a47526b5a6d46684c6e426b5a673d3d&fich=b159aa04-cc8b-4c67-938a-abda5cdddfaa.pdf&Inline=true"
       }
      ],
      "GpAgendamentoPlenario": null,
@@ -3856,7 +3902,7 @@
  ],
  "IniId": "315090",
  "IniLeg": "XVII",
- "IniLinkTexto": "",
+ "IniLinkTexto": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c3255314d4759314e7a566b4c544578595467744e47566d4f4331694e54457a4c54686a4e7a566d596a42685a5759774e53356b62324e34&fich=e50f575d-11a8-4ef8-b513-8c75fb0aef05.docx&Inline=true",
  "IniNr": "27",
  "IniObs": null,
  "IniSel": "1",

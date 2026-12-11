@@ -78,7 +78,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c324d784d6a6b314e7a52694c575a6c5a5749744e44686d4d7931694d5468694c54466d4f446730597a646d5a4749784d69356b62324e34&fich=c129574b-feeb-48f3-b18b-1f884c7fdb12.docx&Inline=true",
+     "anexoNome": "Nota de admissibilidade"
+    }
+   ],
    "CodigoFase": "20",
    "Comissao": null,
    "DataFase": "2025-09-09",
@@ -128,6 +133,18 @@
        "TipoDocumento": "Link",
        "TituloDocumento": "Contributos de Consulta Pública",
        "URL": "https://www.parlamento.pt/Cidadania/Paginas/08_ContributosIniciativasII.aspx?ID_Ini=411"
+      },
+      {
+       "DataDocumento": "2025-09-19",
+       "TipoDocumento": "Nota técnica",
+       "TituloDocumento": "Nota técnica",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c304e505453383151303947515641765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e68627938354e5441794e6a6b774d793031595759784c5451314f44557459574a6c4d4330324e57566a5a44566c4f5445334e6a59755a47396a65413d3d&fich=95026903-5af1-4585-abe0-65ecd5e91766.docx&Inline=true"
+      },
+      {
+       "DataDocumento": "2025-09-24",
+       "TipoDocumento": "Relatório",
+       "TituloDocumento": "Relatório ",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c304e505453383151303947515641765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e686279383359574a6b4e5756695a53316a5a6d55794c54513259574d744f5445345953307a4e7a5a6a4e3249325a5755354d4463756347526d&fich=7abd5ebe-cfe2-46ac-918a-376c7b6ee907.pdf&Inline=true"
       }
      ],
      "GpAgendamentoPlenario": null,

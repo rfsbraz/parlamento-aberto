@@ -2297,7 +2297,16 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c32597859575a6c4e3245784c54566b4e4451744e4451324e7930345a6a45314c545178593249784d5751784f5751325a53356b62324e34&fich=f1afe7a1-5d44-4467-8f15-41cb11d19d6e.docx&Inline=true",
+     "anexoNome": "Informação da redação final"
+    },
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a4d774d6a67344e7a426a4c5451785a544d744e446469595331694e4449784c546b355a6a6b784e54646c5a54526c4d69356b62324e34&fich=3028870c-41e3-47ba-b421-99f9157ee4e2.docx&Inline=true",
+     "anexoNome": "Sugestão de Redação Final"
+    }
+   ],
    "CodigoFase": "348",
    "Comissao": [
     {
@@ -2443,7 +2452,7 @@
  ],
  "IniId": "335963",
  "IniLeg": "XVII",
- "IniLinkTexto": "",
+ "IniLinkTexto": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c324d774e6a6b314d3255304c5449355a4445744e444d354e7930345a5451354c574d7a4d7a45774d5455304d546b784f43356b62324e34&fich=c06953e4-29d1-4397-8e49-c33101541918.docx&Inline=true",
  "IniNr": "488",
  "IniObs": null,
  "IniSel": "1",

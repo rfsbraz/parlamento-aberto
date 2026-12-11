@@ -1581,8 +1581,37 @@
      "Nome": "Carlos Guimarães Pinto"
     }
    ],
-   "Deslocacoes": null,
+   "Deslocacoes": [
+    {
+     "AccDtaud": null,
+     "ActAs": "Conferência Interparlamentar FISC ICM \"A Tax framework for ultra-high-net-worth individuals and a potential 28th tax regime for EU companies“",
+     "ActDtdes1": "2026-10-12",
+     "ActDtdes2": "2026-10-12",
+     "ActDtent": null,
+     "ActId": "157734",
+     "ActLg": "XVII",
+     "ActLoc": "Bruxelas, Bélgica",
+     "ActNr": null,
+     "ActSl": null,
+     "ActTp": "DES",
+     "ActTpdesc": "Deslocação",
+     "CmsAb": "CAE",
+     "CmsNo": "Comissão de Assuntos Europeus ",
+     "NomeEntidadeExterna": null,
+     "TevTp": null
+    }
+   ],
    "DlE": [
+    {
+     "DevDtfim": "2026-12-16 00:00:00.0",
+     "DevDtini": "2026-12-13 00:00:00.0",
+     "DevId": "22902",
+     "DevLoc": "Tallinn, Estónia",
+     "DevNo": "Visita de trabalho da Comissão da Reforma do Estado e do Poder Local (CREPL) à Estónia",
+     "DevSelLg": "XVII",
+     "DevSelNr": "2",
+     "DevTp": "Internacional"
+    },
     {
      "DevDtfim": "2026-10-12 00:00:00.0",
      "DevDtini": "2026-10-12 00:00:00.0",
@@ -4352,7 +4381,7 @@
   "DepCargo": null,
   "DepGP": [
    {
-    "GpDtFim": "2026-12-09",
+    "GpDtFim": "2026-12-11",
     "GpDtInicio": "2025-06-03",
     "GpId": 7264.0,
     "GpSigla": "IL"

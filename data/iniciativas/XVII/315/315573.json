@@ -1,7 +1,12 @@
 {
  "DataFimleg": "2026-09-14",
  "DataInicioleg": "2025-06-03",
- "IniAnexos": null,
+ "IniAnexos": [
+  {
+   "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c32457a4e5455334f5451334c5759304e7a63744e475a6b4e7931694e5749324c574d344e5451315a574d775a6a466d4d7935775a47593d&fich=a3557947-f477-4fd7-b5b6-c8545ec0f1f3.pdf&Inline=true",
+   "anexoNome": "A.I.G."
+  }
+ ],
  "IniAutorDeputados": [
   {
    "GP": "BE",
@@ -48,7 +53,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a4531596d526a4f4468694c544d324e7a67744e445132596931694d6d466b4c5451775a6a6c684d44497a4d6a4a684d69356b62324e34&fich=15bdc88b-3678-446b-b2ad-40f9a02322a2.docx&Inline=true",
+     "anexoNome": "Nota de admissibilidade"
+    }
+   ],
    "CodigoFase": "20",
    "Comissao": null,
    "DataFase": "2025-09-17",
@@ -163,7 +173,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a59795a6a6b3359574a684c574d344d5445744e4759315a6931685a6d51304c5459354e7a6b774d7a41354f5751334d6935775a47593d&fich=62f97aba-c811-4f5f-afd4-697903099d72.pdf&Inline=true",
+     "anexoNome": "Despacho"
+    }
+   ],
    "CodigoFase": "180",
    "Comissao": [
     {
@@ -278,7 +293,7 @@
  ],
  "IniId": "315573",
  "IniLeg": "XVII",
- "IniLinkTexto": "",
+ "IniLinkTexto": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a4a6c4d47526c5a44566b4c5463344f574d744e4755775a6931684f5445354c57466b4e7a55794e5445344e7a466d4d43356b62324e34&fich=2e0ded5d-789c-4e0f-a919-ad75251871f0.docx&Inline=true",
  "IniNr": "200",
  "IniObs": null,
  "IniSel": "1",

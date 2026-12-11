@@ -233,6 +233,18 @@
        "TipoDocumento": "Link",
        "TituloDocumento": "Contributos - Consulta Pública",
        "URL": "https://www.parlamento.pt/Cidadania/Paginas/08_ContributosIniciativasII.aspx?ID_Ini=1072"
+      },
+      {
+       "DataDocumento": "2026-12-09",
+       "TipoDocumento": "Nota técnica",
+       "TituloDocumento": "Nota Técnica",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c304e505453387a5130524f4c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a59573876596a4d794f57566b4e6a59745a5751784e6930305a5755334c57466b4e3251744e6d517a595449774d5445304e4459324c6e426b5a673d3d&fich=b329ed66-ed16-4ee7-ad7d-6d3a20114466.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2026-12-09",
+       "TipoDocumento": "Relatório",
+       "TituloDocumento": "Relatório - Comissão de Defesa Nacional",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c304e505453387a5130524f4c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764f4749774e5468694e6a6b744f474d344e4330305a6a4e6b4c5467344e4449744d7a67794d474a694d57497a4d6d4d774c6e426b5a673d3d&fich=8b058b69-8c84-4f3d-8842-3820bb1b32c0.pdf&Inline=true"
       }
      ],
      "GpAgendamentoPlenario": null,
@@ -385,7 +397,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a51355a6a6b354d4446684c574d334e4759744e44557a597931684e6d49304c5449334e6d5930596d517a5a6a49334d4335775a47593d&fich=49f9901a-c74f-453c-a6b4-276f4bd3f270.pdf&Inline=true",
+     "anexoNome": "Parecer ALRAM"
+    }
+   ],
    "CodigoFase": "173",
    "Comissao": null,
    "DataFase": "2026-11-06",

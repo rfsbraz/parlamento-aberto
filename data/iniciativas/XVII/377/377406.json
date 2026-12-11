@@ -143,7 +143,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a5a6a596a49304d32457a4c545a6c596a59744e4755354e6930344d575a6b4c546b334f54686d596a64695a6a55334e43356b62324e34&fich=6cb243a3-6eb6-4e96-81fd-9798fb7bf574.docx&Inline=true",
+     "anexoNome": "Nota de Admissibilidade"
+    }
+   ],
    "CodigoFase": "20",
    "Comissao": null,
    "DataFase": "2026-12-03",
@@ -293,7 +298,7 @@
     {
      "ausencias": null,
      "data": "2026-12-04",
-     "descricao": null,
+     "descricao": "Requerimento, apresentado pelo PS, a solicitar a baixa à Comissão de Assuntos Constitucionais, Direitos, Liberdade e Garantias, sem votação, por 90 dias, do Projeto de Lei n.º 826/XVII/2.ª (PS)",
      "detalhe": null,
      "id": "193391",
      "publicacao": null,

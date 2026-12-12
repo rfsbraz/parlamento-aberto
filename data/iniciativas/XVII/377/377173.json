@@ -1,7 +1,12 @@
 {
  "DataFimleg": "2026-09-14",
  "DataInicioleg": "2025-06-03",
- "IniAnexos": null,
+ "IniAnexos": [
+  {
+   "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a45304e57466b4f474a694c5759795a5463744e444e6d5a5331694f5755314c544e694d7a4134595755784f4468695953356b62324e34&fich=145ad8bb-f2e7-43fe-b9e5-3b308ae188ba.docx&Inline=true",
+   "anexoNome": "Texto"
+  }
+ ],
  "IniAutorDeputados": [
   {
    "GP": "JPP",
@@ -25,7 +30,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a466b5a474530597a51794c5463315a4749744e445535596930344d6d51314c544a6b4f5759344e44686b4f44597a4f5335775a47593d&fich=1dda4c42-75db-459b-82d5-2d9f848d8639.pdf&Inline=true",
+     "anexoNome": "Despacho n.º 297-XVII"
+    }
+   ],
    "CodigoFase": "10",
    "Comissao": null,
    "DataFase": "2026-09-10",
@@ -76,7 +86,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a466b5a474530597a51794c5463315a4749744e445535596930344d6d51314c544a6b4f5759344e44686b4f44597a4f5335775a47593d&fich=1dda4c42-75db-459b-82d5-2d9f848d8639.pdf&Inline=true",
+     "anexoNome": "Despacho n.º 297-XVII"
+    }
+   ],
    "CodigoFase": "21",
    "Comissao": null,
    "DataFase": "2026-09-16",
@@ -99,7 +114,7 @@
  ],
  "IniId": "377173",
  "IniLeg": "XVII",
- "IniLinkTexto": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a45304e57466b4f474a694c5759795a5463744e444e6d5a5331694f5755314c544e694d7a4134595755784f4468695953356b62324e34&fich=145ad8bb-f2e7-43fe-b9e5-3b308ae188ba.docx&Inline=true",
+ "IniLinkTexto": "",
  "IniNr": "12",
  "IniObs": null,
  "IniSel": "1",

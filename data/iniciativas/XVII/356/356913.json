@@ -7,6 +7,10 @@
    "anexoNome": "A.I.G"
   },
   {
+   "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c3246695a5464694d6a49784c544d325a6a49744e4755775a4331684e7a63774c575a685a474d7a4e6a63354d6a4d354e69356b62324e34&fich=abe7b221-36f2-4e0d-a770-fadc36792396.docx&Inline=true",
+   "anexoNome": "Texto da iniciativa"
+  },
+  {
    "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c3255784e7a45774f444e6c4c54646c4d5759744e44646d597930354d7a55794c5451354e7a517a4f4445304e545a684d79356b62324e34&fich=e171083e-7e1f-47fc-9352-4974381456a3.docx&Inline=true",
    "anexoNome": "Texto da iniciativa - Versão 1 de 2026-06-12"
   }
@@ -74,7 +78,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a63354d6a4d354e6a59334c5749354e5441744e4751784e4330344e4751304c5441325954597a4e7a41354f474d325a53356b62324e34&fich=79239667-b950-4d14-84d4-06a637098c6e.docx&Inline=true",
+     "anexoNome": "Nota de Admissibilidade"
+    }
+   ],
    "CodigoFase": "10",
    "Comissao": null,
    "DataFase": "2026-06-12",
@@ -125,7 +134,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a63354d6a4d354e6a59334c5749354e5441744e4751784e4330344e4751304c5441325954597a4e7a41354f474d325a53356b62324e34&fich=79239667-b950-4d14-84d4-06a637098c6e.docx&Inline=true",
+     "anexoNome": "Nota de Admissibilidade"
+    }
+   ],
    "CodigoFase": "21",
    "Comissao": null,
    "DataFase": "2026-06-17",
@@ -148,7 +162,12 @@
   {
    "ActId": "72517",
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a63354d6a4d354e6a59334c5749354e5441744e4751784e4330344e4751304c5441325954597a4e7a41354f474d325a53356b62324e34&fich=79239667-b950-4d14-84d4-06a637098c6e.docx&Inline=true",
+     "anexoNome": "Nota de Admissibilidade"
+    }
+   ],
    "CodigoFase": "190",
    "Comissao": null,
    "DataFase": "2026-06-18",
@@ -3939,7 +3958,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a63354d6a4d354e6a59334c5749354e5441744e4751784e4330344e4751304c5441325954597a4e7a41354f474d325a53356b62324e34&fich=79239667-b950-4d14-84d4-06a637098c6e.docx&Inline=true",
+     "anexoNome": "Nota de Admissibilidade"
+    }
+   ],
    "CodigoFase": "250",
    "Comissao": null,
    "DataFase": "2026-06-19",
@@ -3996,7 +4020,7 @@
  ],
  "IniId": "356913",
  "IniLeg": "XVII",
- "IniLinkTexto": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c3246695a5464694d6a49784c544d325a6a49744e4755775a4331684e7a63774c575a685a474d7a4e6a63354d6a4d354e69356b62324e34&fich=abe7b221-36f2-4e0d-a770-fadc36792396.docx&Inline=true",
+ "IniLinkTexto": "",
  "IniNr": "664",
  "IniObs": null,
  "IniSel": "1",

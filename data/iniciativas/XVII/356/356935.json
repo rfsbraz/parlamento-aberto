@@ -3,6 +3,10 @@
  "DataInicioleg": "2025-06-03",
  "IniAnexos": [
   {
+   "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a68684f474579597a466d4c5463334e474d744e4441314d693168595442694c546b354e6a466d5a6a6c6a5957566d4f4335775a47593d&fich=8a8a2c1f-774c-4052-aa0b-9961ff9caef8.pdf&Inline=true",
+   "anexoNome": "Texto da iniciativa"
+  },
+  {
    "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a5668597a686c4d474e684c5745324e4441744e4441794e5331695a4759354c546332596d4d325a6a41324f544a6a4e7935775a47593d&fich=5ac8e0ca-a640-4025-bdf9-76bc6f0692c7.pdf&Inline=true",
    "anexoNome": "A.I.G"
   }
@@ -55,7 +59,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c3246685a4451344d6a41334c546b304e4749744e446b784e5331684e4751344c5749324d574e694d7a5a68596a45794e79356b62324e34&fich=aad48207-944b-4915-a4d8-b61cb36ab127.docx&Inline=true",
+     "anexoNome": "Nota de Admissibilidade"
+    }
+   ],
    "CodigoFase": "10",
    "Comissao": null,
    "DataFase": "2026-06-17",
@@ -106,7 +115,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c3246685a4451344d6a41334c546b304e4749744e446b784e5331684e4751344c5749324d574e694d7a5a68596a45794e79356b62324e34&fich=aad48207-944b-4915-a4d8-b61cb36ab127.docx&Inline=true",
+     "anexoNome": "Nota de Admissibilidade"
+    }
+   ],
    "CodigoFase": "180",
    "Comissao": [
     {
@@ -202,7 +216,7 @@
  ],
  "IniId": "356935",
  "IniLeg": "XVII",
- "IniLinkTexto": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a68684f474579597a466d4c5463334e474d744e4441314d693168595442694c546b354e6a466d5a6a6c6a5957566d4f4335775a47593d&fich=8a8a2c1f-774c-4052-aa0b-9961ff9caef8.pdf&Inline=true",
+ "IniLinkTexto": "",
  "IniNr": "673",
  "IniObs": null,
  "IniSel": "1",

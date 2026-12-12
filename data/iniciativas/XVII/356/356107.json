@@ -3,6 +3,10 @@
  "DataInicioleg": "2025-06-03",
  "IniAnexos": [
   {
+   "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a4d304e44686b4f4749334c546c694d446b744e4755325a4331684d4759314c544a6c4d446c694e4745785a4452684e43356b62324e34&fich=3448d8b7-9b09-4e6d-a0f5-2e09b4a1d4a4.docx&Inline=true",
+   "anexoNome": "Texto "
+  },
+  {
    "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a6c694f4463304d57497a4c5745794e7a51744e444e694e5330354f446c684c5442694e6a49354e6a686b4d3256694d7935775a47593d&fich=9b8741b3-a274-43b5-989a-0b62968d3eb3.pdf&Inline=true",
    "anexoNome": "A.I.G."
   }
@@ -75,7 +79,16 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c325931597a5179596a41334c5463305a4455744e44646a4e7931684e4463774c574d344d5449354e7a6777596d51314e79356b62324e34&fich=f5c42b07-74d5-47c7-a470-c8129780bd57.docx&Inline=true",
+     "anexoNome": "Nota de admissibilidade"
+    },
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a4e684f5441325a4456684c5459785a6a4d744e444533595331685a6d49354c574e6a4e546c6c5a6d497a596a51794e79356b62324e34&fich=3a906d5a-61f3-417a-afb9-cc59efb3b427.docx&Inline=true",
+     "anexoNome": "Projeto de Decreto"
+    }
+   ],
    "CodigoFase": "10",
    "Comissao": null,
    "DataFase": "2026-02-11",
@@ -102,6 +115,10 @@
     {
      "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c325931597a5179596a41334c5463305a4455744e44646a4e7931684e4463774c574d344d5449354e7a6777596d51314e79356b62324e34&fich=f5c42b07-74d5-47c7-a470-c8129780bd57.docx&Inline=true",
      "anexoNome": "Nota de admissibilidade"
+    },
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a4e684f5441325a4456684c5459785a6a4d744e444533595331685a6d49354c574e6a4e546c6c5a6d497a596a51794e79356b62324e34&fich=3a906d5a-61f3-417a-afb9-cc59efb3b427.docx&Inline=true",
+     "anexoNome": "Projeto de Decreto"
     }
    ],
    "CodigoFase": "20",
@@ -126,7 +143,16 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c325931597a5179596a41334c5463305a4455744e44646a4e7931684e4463774c574d344d5449354e7a6777596d51314e79356b62324e34&fich=f5c42b07-74d5-47c7-a470-c8129780bd57.docx&Inline=true",
+     "anexoNome": "Nota de admissibilidade"
+    },
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a4e684f5441325a4456684c5459785a6a4d744e444533595331685a6d49354c574e6a4e546c6c5a6d497a596a51794e79356b62324e34&fich=3a906d5a-61f3-417a-afb9-cc59efb3b427.docx&Inline=true",
+     "anexoNome": "Projeto de Decreto"
+    }
+   ],
    "CodigoFase": "181",
    "Comissao": [
     {
@@ -245,7 +271,16 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c325931597a5179596a41334c5463305a4455744e44646a4e7931684e4463774c574d344d5449354e7a6777596d51314e79356b62324e34&fich=f5c42b07-74d5-47c7-a470-c8129780bd57.docx&Inline=true",
+     "anexoNome": "Nota de admissibilidade"
+    },
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a4e684f5441325a4456684c5459785a6a4d744e444533595331685a6d49354c574e6a4e546c6c5a6d497a596a51794e79356b62324e34&fich=3a906d5a-61f3-417a-afb9-cc59efb3b427.docx&Inline=true",
+     "anexoNome": "Projeto de Decreto"
+    }
+   ],
    "CodigoFase": "21",
    "Comissao": null,
    "DataFase": "2026-02-13",
@@ -268,7 +303,16 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c325931597a5179596a41334c5463305a4455744e44646a4e7931684e4463774c574d344d5449354e7a6777596d51314e79356b62324e34&fich=f5c42b07-74d5-47c7-a470-c8129780bd57.docx&Inline=true",
+     "anexoNome": "Nota de admissibilidade"
+    },
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a4e684f5441325a4456684c5459785a6a4d744e444533595331685a6d49354c574e6a4e546c6c5a6d497a596a51794e79356b62324e34&fich=3a906d5a-61f3-417a-afb9-cc59efb3b427.docx&Inline=true",
+     "anexoNome": "Projeto de Decreto"
+    }
+   ],
    "CodigoFase": "55",
    "Comissao": null,
    "DataFase": "2026-04-09",
@@ -310,7 +354,16 @@
   {
    "ActId": "72120",
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c325931597a5179596a41334c5463305a4455744e44646a4e7931684e4463774c574d344d5449354e7a6777596d51314e79356b62324e34&fich=f5c42b07-74d5-47c7-a470-c8129780bd57.docx&Inline=true",
+     "anexoNome": "Nota de admissibilidade"
+    },
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a4e684f5441325a4456684c5459785a6a4d744e444533595331685a6d49354c574e6a4e546c6c5a6d497a596a51794e79356b62324e34&fich=3a906d5a-61f3-417a-afb9-cc59efb3b427.docx&Inline=true",
+     "anexoNome": "Projeto de Decreto"
+    }
+   ],
    "CodigoFase": "190",
    "Comissao": null,
    "DataFase": "2026-04-16",
@@ -1615,7 +1668,16 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c325931597a5179596a41334c5463305a4455744e44646a4e7931684e4463774c574d344d5449354e7a6777596d51314e79356b62324e34&fich=f5c42b07-74d5-47c7-a470-c8129780bd57.docx&Inline=true",
+     "anexoNome": "Nota de admissibilidade"
+    },
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a4e684f5441325a4456684c5459785a6a4d744e444533595331685a6d49354c574e6a4e546c6c5a6d497a596a51794e79356b62324e34&fich=3a906d5a-61f3-417a-afb9-cc59efb3b427.docx&Inline=true",
+     "anexoNome": "Projeto de Decreto"
+    }
+   ],
    "CodigoFase": "250",
    "Comissao": null,
    "DataFase": "2026-04-17",
@@ -1672,7 +1734,16 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c325931597a5179596a41334c5463305a4455744e44646a4e7931684e4463774c574d344d5449354e7a6777596d51314e79356b62324e34&fich=f5c42b07-74d5-47c7-a470-c8129780bd57.docx&Inline=true",
+     "anexoNome": "Nota de admissibilidade"
+    },
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a4e684f5441325a4456684c5459785a6a4d744e444533595331685a6d49354c574e6a4e546c6c5a6d497a596a51794e79356b62324e34&fich=3a906d5a-61f3-417a-afb9-cc59efb3b427.docx&Inline=true",
+     "anexoNome": "Projeto de Decreto"
+    }
+   ],
    "CodigoFase": "270",
    "Comissao": [
     {
@@ -1849,7 +1920,16 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c325931597a5179596a41334c5463305a4455744e44646a4e7931684e4463774c574d344d5449354e7a6777596d51314e79356b62324e34&fich=f5c42b07-74d5-47c7-a470-c8129780bd57.docx&Inline=true",
+     "anexoNome": "Nota de admissibilidade"
+    },
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a4e684f5441325a4456684c5459785a6a4d744e444533595331685a6d49354c574e6a4e546c6c5a6d497a596a51794e79356b62324e34&fich=3a906d5a-61f3-417a-afb9-cc59efb3b427.docx&Inline=true",
+     "anexoNome": "Projeto de Decreto"
+    }
+   ],
    "CodigoFase": "320",
    "Comissao": null,
    "DataFase": "2026-07-17",
@@ -1886,6 +1966,10 @@
    "ActId": null,
    "ActividadesConjuntas": null,
    "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c325931597a5179596a41334c5463305a4455744e44646a4e7931684e4463774c574d344d5449354e7a6777596d51314e79356b62324e34&fich=f5c42b07-74d5-47c7-a470-c8129780bd57.docx&Inline=true",
+     "anexoNome": "Nota de admissibilidade"
+    },
     {
      "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a4e684f5441325a4456684c5459785a6a4d744e444533595331685a6d49354c574e6a4e546c6c5a6d497a596a51794e79356b62324e34&fich=3a906d5a-61f3-417a-afb9-cc59efb3b427.docx&Inline=true",
      "anexoNome": "Projeto de Decreto"
@@ -1959,7 +2043,16 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c325931597a5179596a41334c5463305a4455744e44646a4e7931684e4463774c574d344d5449354e7a6777596d51314e79356b62324e34&fich=f5c42b07-74d5-47c7-a470-c8129780bd57.docx&Inline=true",
+     "anexoNome": "Nota de admissibilidade"
+    },
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a4e684f5441325a4456684c5459785a6a4d744e444533595331685a6d49354c574e6a4e546c6c5a6d497a596a51794e79356b62324e34&fich=3a906d5a-61f3-417a-afb9-cc59efb3b427.docx&Inline=true",
+     "anexoNome": "Projeto de Decreto"
+    }
+   ],
    "CodigoFase": "350",
    "Comissao": null,
    "DataFase": "2026-07-23",
@@ -1982,7 +2075,16 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c325931597a5179596a41334c5463305a4455744e44646a4e7931684e4463774c574d344d5449354e7a6777596d51314e79356b62324e34&fich=f5c42b07-74d5-47c7-a470-c8129780bd57.docx&Inline=true",
+     "anexoNome": "Nota de admissibilidade"
+    },
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a4e684f5441325a4456684c5459785a6a4d744e444533595331685a6d49354c574e6a4e546c6c5a6d497a596a51794e79356b62324e34&fich=3a906d5a-61f3-417a-afb9-cc59efb3b427.docx&Inline=true",
+     "anexoNome": "Projeto de Decreto"
+    }
+   ],
    "CodigoFase": "370",
    "Comissao": null,
    "DataFase": "2026-07-29",
@@ -2005,7 +2107,16 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c325931597a5179596a41334c5463305a4455744e44646a4e7931684e4463774c574d344d5449354e7a6777596d51314e79356b62324e34&fich=f5c42b07-74d5-47c7-a470-c8129780bd57.docx&Inline=true",
+     "anexoNome": "Nota de admissibilidade"
+    },
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a4e684f5441325a4456684c5459785a6a4d744e444533595331685a6d49354c574e6a4e546c6c5a6d497a596a51794e79356b62324e34&fich=3a906d5a-61f3-417a-afb9-cc59efb3b427.docx&Inline=true",
+     "anexoNome": "Projeto de Decreto"
+    }
+   ],
    "CodigoFase": "380",
    "Comissao": null,
    "DataFase": "2026-08-03",
@@ -2028,7 +2139,16 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c325931597a5179596a41334c5463305a4455744e44646a4e7931684e4463774c574d344d5449354e7a6777596d51314e79356b62324e34&fich=f5c42b07-74d5-47c7-a470-c8129780bd57.docx&Inline=true",
+     "anexoNome": "Nota de admissibilidade"
+    },
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a4e684f5441325a4456684c5459785a6a4d744e444533595331685a6d49354c574e6a4e546c6c5a6d497a596a51794e79356b62324e34&fich=3a906d5a-61f3-417a-afb9-cc59efb3b427.docx&Inline=true",
+     "anexoNome": "Projeto de Decreto"
+    }
+   ],
    "CodigoFase": "390",
    "Comissao": null,
    "DataFase": "2026-08-04",
@@ -2051,7 +2171,16 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c325931597a5179596a41334c5463305a4455744e44646a4e7931684e4463774c574d344d5449354e7a6777596d51314e79356b62324e34&fich=f5c42b07-74d5-47c7-a470-c8129780bd57.docx&Inline=true",
+     "anexoNome": "Nota de admissibilidade"
+    },
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a4e684f5441325a4456684c5459785a6a4d744e444533595331685a6d49354c574e6a4e546c6c5a6d497a596a51794e79356b62324e34&fich=3a906d5a-61f3-417a-afb9-cc59efb3b427.docx&Inline=true",
+     "anexoNome": "Projeto de Decreto"
+    }
+   ],
    "CodigoFase": "400",
    "Comissao": null,
    "DataFase": "2026-08-05",
@@ -2074,7 +2203,16 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c325931597a5179596a41334c5463305a4455744e44646a4e7931684e4463774c574d344d5449354e7a6777596d51314e79356b62324e34&fich=f5c42b07-74d5-47c7-a470-c8129780bd57.docx&Inline=true",
+     "anexoNome": "Nota de admissibilidade"
+    },
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a4e684f5441325a4456684c5459785a6a4d744e444533595331685a6d49354c574e6a4e546c6c5a6d497a596a51794e79356b62324e34&fich=3a906d5a-61f3-417a-afb9-cc59efb3b427.docx&Inline=true",
+     "anexoNome": "Projeto de Decreto"
+    }
+   ],
    "CodigoFase": "580",
    "Comissao": null,
    "DataFase": "2026-08-11",
@@ -2097,7 +2235,7 @@
  ],
  "IniId": "356107",
  "IniLeg": "XVII",
- "IniLinkTexto": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a4d304e44686b4f4749334c546c694d446b744e4755325a4331684d4759314c544a6c4d446c694e4745785a4452684e43356b62324e34&fich=3448d8b7-9b09-4e6d-a0f5-2e09b4a1d4a4.docx&Inline=true",
+ "IniLinkTexto": "",
  "IniNr": "412",
  "IniObs": null,
  "IniSel": "1",

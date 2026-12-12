@@ -1,7 +1,12 @@
 {
  "DataFimleg": "2026-09-14",
  "DataInicioleg": "2025-06-03",
- "IniAnexos": null,
+ "IniAnexos": [
+  {
+   "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a566d4e3251774e5749334c544d354f4751744e474e6b4f5330354e57526b4c5759314e544933595463334d44466b4e4335775a47593d&fich=5f7d05b7-398d-4cd9-95dd-f5527a7701d4.pdf&Inline=true",
+   "anexoNome": "Texto"
+  }
+ ],
  "IniAutorDeputados": [
   {
    "GP": "L",
@@ -50,7 +55,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c324669596a457a4d4441324c5446695a6a59744e44457a5a6930344e325a694c546b324d544e6a595749314e4745325a6935775a47593d&fich=abb13006-1bf6-413f-87fb-9613cab54a6f.pdf&Inline=true",
+     "anexoNome": "Despacho n.º 197-XVII do PAR"
+    }
+   ],
    "CodigoFase": "10",
    "Comissao": null,
    "DataFase": "2026-05-22",
@@ -73,7 +83,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c324669596a457a4d4441324c5446695a6a59744e44457a5a6930344e325a694c546b324d544e6a595749314e4745325a6935775a47593d&fich=abb13006-1bf6-413f-87fb-9613cab54a6f.pdf&Inline=true",
+     "anexoNome": "Despacho n.º 197-XVII do PAR"
+    }
+   ],
    "CodigoFase": "21",
    "Comissao": null,
    "DataFase": "2026-05-22",
@@ -96,7 +111,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c324669596a457a4d4441324c5446695a6a59744e44457a5a6930344e325a694c546b324d544e6a595749314e4745325a6935775a47593d&fich=abb13006-1bf6-413f-87fb-9613cab54a6f.pdf&Inline=true",
+     "anexoNome": "Despacho n.º 197-XVII do PAR"
+    }
+   ],
    "CodigoFase": "20",
    "Comissao": null,
    "DataFase": "2026-05-26",
@@ -201,7 +221,7 @@
  ],
  "IniId": "356798",
  "IniLeg": "XVII",
- "IniLinkTexto": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a566d4e3251774e5749334c544d354f4751744e474e6b4f5330354e57526b4c5759314e544933595463334d44466b4e4335775a47593d&fich=5f7d05b7-398d-4cd9-95dd-f5527a7701d4.pdf&Inline=true",
+ "IniLinkTexto": "",
  "IniNr": "995",
  "IniObs": null,
  "IniSel": "1",

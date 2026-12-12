@@ -1,7 +1,12 @@
 {
  "DataFimleg": "2026-09-14",
  "DataInicioleg": "2025-06-03",
- "IniAnexos": null,
+ "IniAnexos": [
+  {
+   "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a566c4e6a52685a544d314c544535595755744e4463784e5330344d3251774c546779596d4a6c4d44417959324e6d4e69356b62324e34&fich=5e64ae35-19ae-4715-83d0-82bbe002ccf6.docx&Inline=true",
+   "anexoNome": "Texto da iniciativa"
+  }
+ ],
  "IniAutorDeputados": [
   {
    "GP": "CH",
@@ -2761,11 +2766,47 @@
    "RecursoGP": null,
    "TextosAprovados": null,
    "Votacao": null
+  },
+  {
+   "ActId": null,
+   "ActividadesConjuntas": null,
+   "AnexosFase": null,
+   "CodigoFase": "320",
+   "Comissao": null,
+   "DataFase": "2026-12-10",
+   "EvtId": "18",
+   "Fase": "Votação final global",
+   "IniciativasConjuntas": null,
+   "Intervencoesdebates": null,
+   "Links": null,
+   "ObsFase": "Texto final, apresentado pela Comissão de Cultura, Comunicação, Juventude e Desporto, relativo aos Projetos de resolução n.º 1209/XVII/1.ª (CH) - Recomenda ao Governo a realização de uma auditoria abrangente à RTP e o acompanhamento reforçado do aumento de capital de 20 milhões de euros e n.º 1267/XVII/2.ª (PSD) - Pela sustentabilidade, modernização e adequação do serviço público de media.",
+   "OevId": "1755188",
+   "OevTextId": null,
+   "PcpublicasConjuntas": null,
+   "PeticoesConjuntas": null,
+   "PublicacaoFase": null,
+   "RecursoDeputados": null,
+   "RecursoGP": null,
+   "TextosAprovados": null,
+   "Votacao": [
+    {
+     "ausencias": null,
+     "data": "2026-12-10",
+     "descricao": null,
+     "detalhe": "A Favor: <I>PSD</I>, <I> CH</I>, <I> IL</I>, <I> CDS-PP</I><BR>Contra:<I>PS</I>, <I> L</I>, <I> PCP</I>, <I> BE</I>, <I> PAN</I><BR>Abstenção:<I>JPP</I>",
+     "id": "193468",
+     "publicacao": null,
+     "resultado": "Aprovado",
+     "reuniao": "27",
+     "tipoReuniao": "RP",
+     "unanime": null
+    }
+   ]
   }
  ],
  "IniId": "377148",
  "IniLeg": "XVII",
- "IniLinkTexto": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a566c4e6a52685a544d314c544535595755744e4463784e5330344d3251774c546779596d4a6c4d44417959324e6d4e69356b62324e34&fich=5e64ae35-19ae-4715-83d0-82bbe002ccf6.docx&Inline=true",
+ "IniLinkTexto": "",
  "IniNr": "1209",
  "IniObs": null,
  "IniSel": "1",

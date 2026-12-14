@@ -10,7 +10,7 @@
      "ActNr": "741",
      "ActSelLg": "XVII",
      "ActSelNr": "2",
-     "ActTp": "VOT",
+     "ActTp": "PRV",
      "ActTpdesc": "Voto"
     },
     {
@@ -21,7 +21,7 @@
      "ActNr": "609",
      "ActSelLg": "XVII",
      "ActSelNr": "1",
-     "ActTp": "VOT",
+     "ActTp": "PRV",
      "ActTpdesc": "Voto"
     },
     {
@@ -32,7 +32,7 @@
      "ActNr": "608",
      "ActSelLg": "XVII",
      "ActSelNr": "1",
-     "ActTp": "VOT",
+     "ActTp": "PRV",
      "ActTpdesc": "Voto"
     },
     {
@@ -43,7 +43,7 @@
      "ActNr": "601",
      "ActSelLg": "XVII",
      "ActSelNr": "1",
-     "ActTp": "VOT",
+     "ActTp": "PRV",
      "ActTpdesc": "Voto"
     },
     {
@@ -54,7 +54,7 @@
      "ActNr": "423",
      "ActSelLg": "XVII",
      "ActSelNr": "1",
-     "ActTp": "VOT",
+     "ActTp": "PRV",
      "ActTpdesc": "Voto"
     },
     {
@@ -65,7 +65,7 @@
      "ActNr": "386",
      "ActSelLg": "XVII",
      "ActSelNr": "1",
-     "ActTp": "VOT",
+     "ActTp": "PRV",
      "ActTpdesc": "Voto"
     },
     {
@@ -76,7 +76,7 @@
      "ActNr": "226",
      "ActSelLg": "XVII",
      "ActSelNr": "1",
-     "ActTp": "VOT",
+     "ActTp": "PRV",
      "ActTpdesc": "Voto"
     },
     {
@@ -87,7 +87,7 @@
      "ActNr": "223",
      "ActSelLg": "XVII",
      "ActSelNr": "1",
-     "ActTp": "VOT",
+     "ActTp": "PRV",
      "ActTpdesc": "Voto"
     },
     {
@@ -98,7 +98,7 @@
      "ActNr": "150",
      "ActSelLg": "XVII",
      "ActSelNr": "1",
-     "ActTp": "VOT",
+     "ActTp": "PRV",
      "ActTpdesc": "Voto"
     }
    ],
@@ -115,6 +115,26 @@
    "Deslocacoes": null,
    "DlE": [
     {
+     "DevDtfim": "2026-12-07 00:00:00.0",
+     "DevDtini": "2026-12-06 00:00:00.0",
+     "DevId": "22890",
+     "DevLoc": "Londres",
+     "DevNo": "V Cimeira Parlamentar da Plataforma Internacional da Crimeia",
+     "DevSelLg": "XVII",
+     "DevSelNr": "2",
+     "DevTp": "Internacional"
+    },
+    {
+     "DevDtfim": "2026-12-02 00:00:00.0",
+     "DevDtini": "2026-11-29 00:00:00.0",
+     "DevId": "22889",
+     "DevLoc": "Luanda",
+     "DevNo": "Visita a Angola de Sua Excelência o Presidente da Assembleia da República",
+     "DevSelLg": "XVII",
+     "DevSelNr": "2",
+     "DevTp": "Internacional"
+    },
+    {
      "DevDtfim": "2026-11-11 00:00:00.0",
      "DevDtini": "2026-11-06 00:00:00.0",
      "DevId": "22871",
@@ -130,16 +150,6 @@
      "DevId": "22868",
      "DevLoc": "Bratislava",
      "DevNo": "Visita oficial de Sua Excelência o Presidente da Assembleia da República à Eslováquia",
-     "DevSelLg": "XVII",
-     "DevSelNr": "2",
-     "DevTp": "Internacional"
-    },
-    {
-     "DevDtfim": "2026-10-02 00:00:00.0",
-     "DevDtini": "2026-10-01 00:00:00.0",
-     "DevId": "22847",
-     "DevLoc": "Madrid",
-     "DevNo": "XII Fórum Parlamentar Ibero-Americano  - anular/substituir",
      "DevSelLg": "XVII",
      "DevSelNr": "2",
      "DevTp": "Internacional"
@@ -415,6 +425,30 @@
      "TinDs": "Intervenção"
     },
     {
+     "IntId": "505599",
+     "IntSu": "Sobre “O jogo online e as apostas em Portugal”",
+     "IntTe": "Dá explicações ao Deputado Paulo Muacho (L), após a sua interpelação à mesa.",
+     "PubDar": "31-31",
+     "PubDtreu": "2026-09-17",
+     "PubLg": "XVII",
+     "PubNr": "2",
+     "PubSl": "2",
+     "PubTp": "D",
+     "TinDs": "Explicações"
+    },
+    {
+     "IntId": "505644",
+     "IntSu": "Assinala os 28 anos que este Parlamento reconheceu o mirandês como língua oficial.",
+     "IntTe": null,
+     "PubDar": "11-11",
+     "PubDtreu": "2026-09-17",
+     "PubLg": "XVII",
+     "PubNr": "2",
+     "PubSl": "2",
+     "PubTp": "D",
+     "TinDs": "Intervenção"
+    },
+    {
      "IntId": "505122",
      "IntSu": "Altera o Estatuto dos Tribunais Administrativos e Fiscais, o Código de Procedimento e de Processo Tributário, e o Regime Jurídico da Arbitragem em Matéria Tributária, aprovado pelo Decreto-Lei n.º 10/2011, de 20 de janeiro; Autoriza o Governo a regular a constituição, composição e regime de funcionamento da Câmara de Resolução de Litígios de Contratação Pública; Autoriza o Governo a regular um procedimento administrativo de atribuição de indemnizações por responsabilidade civil extracontratual do Estado; Autoriza o Governo a alterar o Código de Processo nos Tribunais Administrativos e a estabelecer um regime de tramitação simplificada aplicável a ações administrativas; Autoriza o Governo a regular o regime de autorização e supervisão da resolução, com carácter institucionalizado, de litígios emergentes de relações jurídicas administrativas; Proíbe o Estado de recorrer à arbitragem para resolução de litígios em matéria administrativa e fiscal; Cria a tramitação simplificada dos processos judiciais tributários de reduzido valor, alterando o Código de Procedimento e de Processo Tributário; Reforça as garantias de transparência, publicidade, independência e escrutínio na arbitragem administrativa; Recomenda ao Governo a salvaguarda do acesso aos tribunais e o reforço das garantias dos cidadãos nos novos mecanismos de resolução de litígios administrativos; Recomenda ao Governo a criação de um programa de formação inicial e contínua sobre imigração e proteção internacional dirigido a magistrados, advogados e funcionários de justiça; Recomenda ao Governo a concretização da instalação efetiva e da entrada em funcionamento do Tribunal Central Administrativo Centro, em Castelo Branco",
      "IntTe": null,
@@ -513,7 +547,7 @@
     {
      "IntId": "505436",
      "IntSu": "Pelo fim de um Governo sem autoridade política, incapaz de assumir responsabilidades e de garantir confiança nas instituições.",
-     "IntTe": "Dá explicações ao Deputado Pedro Pinto (CH)",
+     "IntTe": "No seguimento da interpelação à mesa, dá explicações ao Deputado Pedro Pinto (CH).",
      "PubDar": "45-45",
      "PubDtreu": "2026-09-08",
      "PubLg": "XVII",
@@ -525,7 +559,7 @@
     {
      "IntId": "505438",
      "IntSu": "Pelo fim de um Governo sem autoridade política, incapaz de assumir responsabilidades e de garantir confiança nas instituições.",
-     "IntTe": null,
+     "IntTe": "Pede à Câmara que sejam criadas condições para a continuação do debate.\n",
      "PubDar": "46-46",
      "PubDtreu": "2026-09-08",
      "PubLg": "XVII",
@@ -563,6 +597,78 @@
      "IntSu": "Sobre \"A situação dos exames nacionais, o processo de digitalização e classificação dos exames, o processo de acesso ao ensino superior e a abertura do próximo ano letivo\"",
      "IntTe": "Dá explicações ao Deputado Pedro Pinto (CH), reafirma a sua versão dos factos e remete para os restantes grupos parlamentares a confirmação da mesma.",
      "PubDar": "8-8",
+     "PubDtreu": "2026-08-03",
+     "PubLg": "XVII",
+     "PubNr": "114",
+     "PubSl": "1",
+     "PubTp": "D",
+     "TinDs": "Explicações"
+    },
+    {
+     "IntId": "505822",
+     "IntSu": "Sobre \"A situação dos exames nacionais, o processo de digitalização e classificação dos exames, o processo de acesso ao ensino superior e a abertura do próximo ano letivo\"",
+     "IntTe": "Dá explicações aos Deputados, no seguimento das suas interpelações à mesa.",
+     "PubDar": "9-9",
+     "PubDtreu": "2026-08-03",
+     "PubLg": "XVII",
+     "PubNr": "114",
+     "PubSl": "1",
+     "PubTp": "D",
+     "TinDs": "Explicações"
+    },
+    {
+     "IntId": "505824",
+     "IntSu": "Sobre \"A situação dos exames nacionais, o processo de digitalização e classificação dos exames, o processo de acesso ao ensino superior e a abertura do próximo ano letivo\"",
+     "IntTe": "Em resposta ao Recurso à Mesa do Deputado André Ventura (CH), esclarece que a pretensão configura uma alteração da ordem do dia, e não uma matéria passível de recurso, dependendo essa alteração de unanimidade.",
+     "PubDar": "12-12",
+     "PubDtreu": "2026-08-03",
+     "PubLg": "XVII",
+     "PubNr": "114",
+     "PubSl": "1",
+     "PubTp": "D",
+     "TinDs": "Explicações"
+    },
+    {
+     "IntId": "505826",
+     "IntSu": "Sobre \"A situação dos exames nacionais, o processo de digitalização e classificação dos exames, o processo de acesso ao ensino superior e a abertura do próximo ano letivo\"",
+     "IntTe": "Esclarece a Câmara que a alteração da ordem do dia só poderá ocorrer mediante unanimidade, que não se verifica.",
+     "PubDar": "13-14",
+     "PubDtreu": "2026-08-03",
+     "PubLg": "XVII",
+     "PubNr": "114",
+     "PubSl": "1",
+     "PubTp": "D",
+     "TinDs": "Explicações"
+    },
+    {
+     "IntId": "505829",
+     "IntSu": "Sobre \"A situação dos exames nacionais, o processo de digitalização e classificação dos exames, o processo de acesso ao ensino superior e a abertura do próximo ano letivo\"",
+     "IntTe": "Afirma que não existe unanimidade para alterar a ordem do dia, pelo que os trabalhos prosseguirão.",
+     "PubDar": "14-15",
+     "PubDtreu": "2026-08-03",
+     "PubLg": "XVII",
+     "PubNr": "114",
+     "PubSl": "1",
+     "PubTp": "D",
+     "TinDs": "Explicações"
+    },
+    {
+     "IntId": "505835",
+     "IntSu": "Sobre \"A situação dos exames nacionais, o processo de digitalização e classificação dos exames, o processo de acesso ao ensino superior e a abertura do próximo ano letivo\"",
+     "IntTe": "Em resposta à Interpelação à Mesa do Deputado Pedro Delgado Alves (PS).",
+     "PubDar": "21-21",
+     "PubDtreu": "2026-08-03",
+     "PubLg": "XVII",
+     "PubNr": "114",
+     "PubSl": "1",
+     "PubTp": "D",
+     "TinDs": "Explicações"
+    },
+    {
+     "IntId": "505837",
+     "IntSu": "Sobre \"A situação dos exames nacionais, o processo de digitalização e classificação dos exames, o processo de acesso ao ensino superior e a abertura do próximo ano letivo\"",
+     "IntTe": "Em resposta à Interpelação à Mesa do Deputado Pedro Pinto (CH)",
+     "PubDar": "21-22",
      "PubDtreu": "2026-08-03",
      "PubLg": "XVII",
      "PubNr": "114",
@@ -1375,6 +1481,54 @@
      "TinDs": "Intervenção"
     },
     {
+     "IntId": "505796",
+     "IntSu": "Após vários anúncios de declarações de voto orais sobre o Projeto de Lei n.º 493/XVII/1.ª, o PAR considera que as mesmas não eram válidas, pois, de acordo com a sua interpretação do Regimento, esses anúncios deviam ser feitos imediatamente após a votação da iniciativa",
+     "IntTe": null,
+     "PubDar": "71-71",
+     "PubDtreu": "2026-03-20",
+     "PubLg": "XVII",
+     "PubNr": "70",
+     "PubSl": "1",
+     "PubTp": "D",
+     "TinDs": "Intervenção"
+    },
+    {
+     "IntId": "505800",
+     "IntSu": "Após vários anúncios de declarações de voto orais sobre o Projeto de Lei n.º 493/XVII/1.ª, o PAR considera que as mesmas não eram válidas, pois, de acordo com a sua interpretação do Regimento, esses anúncios deviam ser feitos imediatamente após a votação da iniciativa",
+     "IntTe": "Em resposta às Interpelações à Mesa e aos pedidos de uso da palavra para o exercício de declarações de voto orais, informa ser a sua interpretação do Regimento que tais declarações não poderão acontecer.",
+     "PubDar": "72-73",
+     "PubDtreu": "2026-03-20",
+     "PubLg": "XVII",
+     "PubNr": "70",
+     "PubSl": "1",
+     "PubTp": "D",
+     "TinDs": "Explicações"
+    },
+    {
+     "IntId": "505803",
+     "IntSu": "Após vários anúncios de declarações de voto orais sobre o Projeto de Lei n.º 493/XVII/1.ª, o PAR considera que as mesmas não eram válidas, pois, de acordo com a sua interpretação do Regimento, esses anúncios deviam ser feitos imediatamente após a votação da iniciativa",
+     "IntTe": "Responde à interpelação à mesa do Deputado Paulo Muacho (L).",
+     "PubDar": "74-74",
+     "PubDtreu": "2026-03-20",
+     "PubLg": "XVII",
+     "PubNr": "70",
+     "PubSl": "1",
+     "PubTp": "D",
+     "TinDs": "Explicações"
+    },
+    {
+     "IntId": "505809",
+     "IntSu": "Após vários anúncios de declarações de voto orais sobre o Projeto de Lei n.º 493/XVII/1.ª, o PAR considera que as mesmas não eram válidas, pois, de acordo com a sua interpretação do Regimento, esses anúncios deviam ser feitos imediatamente após a votação da iniciativa",
+     "IntTe": "Responde à interpelação à mesa do Deputado Luís Moreira Testa (PS)",
+     "PubDar": "79-79",
+     "PubDtreu": "2026-03-20",
+     "PubLg": "XVII",
+     "PubNr": "70",
+     "PubSl": "1",
+     "PubTp": "D",
+     "TinDs": "Explicações"
+    },
+    {
      "IntId": "482094",
      "IntSu": "Recurso para Plenário, interposto pelo L, da decisão do Presidente de não aceitar o arrastamento dos Projetos de Lei n.os 678 e 679/XVII/1.ª na fixação da ordem do dia",
      "IntTe": null,
@@ -1433,6 +1587,18 @@
      "PubSl": "1",
      "PubTp": "D",
      "TinDs": "Intervenção"
+    },
+    {
+     "IntId": "505818",
+     "IntSu": "Concessão de processo de urgência",
+     "IntTe": "No seguimento da interpelação a mesa do Deputado Eurico Brilhante Dias (PS)",
+     "PubDar": "2-2",
+     "PubDtreu": "2026-03-18",
+     "PubLg": "XVII",
+     "PubNr": "68",
+     "PubSl": "1",
+     "PubTp": "D",
+     "TinDs": "Explicações"
     },
     {
      "IntId": "481960",
@@ -3105,7 +3271,7 @@
   ],
   "DepGP": [
    {
-    "GpDtFim": "2026-11-04",
+    "GpDtFim": "2026-12-09",
     "GpDtInicio": "2025-06-03",
     "GpId": 7261.0,
     "GpSigla": "PSD"

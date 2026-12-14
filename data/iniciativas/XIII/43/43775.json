@@ -1,7 +1,12 @@
 {
  "DataFimleg": "2019-10-24",
  "DataInicioleg": "2018-09-15",
- "IniAnexos": null,
+ "IniAnexos": [
+  {
+   "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c3259784e445a6a4e4745354c546868597a63744e4749334e5331685a5455794c5441794e5449795a6a4d315a445a6b4e7935775a47593d&fich=f146c4a9-8ac7-4b75-ae52-02522f35d6d7.pdf&Inline=true",
+   "anexoNome": "A.I.G."
+  }
+ ],
  "IniAutorDeputados": [
   {
    "GP": "BE",
@@ -226,7 +231,14 @@
      "DatafimApreciacaoPublica": null,
      "DatainicioApreciacaoPublica": null,
      "DistribuicaoSubcomissao": null,
-     "Documentos": null,
+     "Documentos": [
+      {
+       "DataDocumento": "2019-06-12",
+       "TipoDocumento": "Parecer",
+       "TituloDocumento": "Parecer e NT do PJL n.º 1218",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e5054533834513056444c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764d44526b596d4d314e4755744d4455344f5330304e7a686d4c546b774e7a51744d7a45794d6a5a684e4759355954566a4c6e426b5a673d3d&fich=04dbc54e-0589-478f-9074-31226a4f9a5c.pdf&Inline=true"
+      }
+     ],
      "GpAgendamentoPlenario": null,
      "IdComissao": "4531",
      "Legislatura": null,
@@ -1183,7 +1195,7 @@
  ],
  "IniId": "43775",
  "IniLeg": "XIII",
- "IniLinkTexto": "",
+ "IniLinkTexto": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a49324f4745304e5756694c5449314e4755744e474a684d7931694f47517a4c545979597a45344e475269596a45335a69356b62324d3d&fich=268a45eb-254e-4ba3-b8d3-62c184dbb17f.doc&Inline=true",
  "IniNr": "1218",
  "IniObs": null,
  "IniSel": "4",

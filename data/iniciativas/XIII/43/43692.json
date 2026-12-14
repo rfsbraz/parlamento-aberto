@@ -1,7 +1,16 @@
 {
  "DataFimleg": "2019-10-24",
  "DataInicioleg": "2018-09-15",
- "IniAnexos": null,
+ "IniAnexos": [
+  {
+   "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c324a6a4f4752684e4449794c5749794d5449744e4467344d6930344d6a59344c54466b4e5468694d3245784d474a685a4335775a47593d&fich=bc8da422-b212-4882-8268-1d58b3a10bad.pdf&Inline=true",
+   "anexoNome": "A.I.G."
+  },
+  {
+   "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a4932595751354e6d49334c5463774e4749744e4459785a5330344e4756694c54646c596a59304f574d34596a45335a4335775a47593d&fich=26ad96b7-704b-461e-84eb-7eb649c8b17d.pdf&Inline=true",
+   "anexoNome": "Pareceres"
+  }
+ ],
  "IniAutorDeputados": null,
  "IniAutorGruposParlamentares": null,
  "IniAutorOutros": {
@@ -15,7 +24,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c324d7a5a446b344e7a67334c5463794d446b744e474e6b597931684e324d354c5756684f5459305a6a59334f446b33595335775a47593d&fich=c3d98787-7209-4cdc-a7c9-ea964f67897a.pdf&Inline=true",
+     "anexoNome": "Nota de Admissibilidade"
+    }
+   ],
    "CodigoFase": "10",
    "Comissao": null,
    "DataFase": "2019-04-16",
@@ -126,7 +140,14 @@
      "DatafimApreciacaoPublica": null,
      "DatainicioApreciacaoPublica": null,
      "DistribuicaoSubcomissao": null,
-     "Documentos": null,
+     "Documentos": [
+      {
+       "DataDocumento": "2019-05-08",
+       "TipoDocumento": "Parecer",
+       "TituloDocumento": "Parecer  e Nota Técnica- generalidade da 3.ª CDN da PPL n.º 195/XIII/4.ª (GOV)",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453387a5130524f4c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738765a54457a59575a68597a45744f444d334e6930304e7a59354c57466d597a49745a57457a4d4446684e47466a5a6d49774c6e426b5a673d3d&fich=e13afac1-8376-4769-afc2-ea301a4acfb0.pdf&Inline=true"
+      }
+     ],
      "GpAgendamentoPlenario": null,
      "IdComissao": "4526",
      "Legislatura": null,
@@ -864,7 +885,7 @@
  ],
  "IniId": "43692",
  "IniLeg": "XIII",
- "IniLinkTexto": "",
+ "IniLinkTexto": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c3249355a474d30597a4e6b4c5455775a5455744e446c6d4d693169596a63334c54566b4e325a694e6a67314d7a417a4d43356b62324d3d&fich=b9dc4c3d-50e5-49f2-bb77-5d7fb6853030.doc&Inline=true",
  "IniNr": "195",
  "IniObs": null,
  "IniSel": "4",

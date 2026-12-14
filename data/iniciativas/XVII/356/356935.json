@@ -1,5 +1,5 @@
 {
- "DataFimleg": "2026-09-15",
+ "DataFimleg": "2026-09-14",
  "DataInicioleg": "2025-06-03",
  "IniAnexos": [
   {
@@ -145,6 +145,12 @@
        "TipoDocumento": "Nota técnica",
        "TituloDocumento": "Nota Técnica",
        "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c304e50545338784d554e425257356c4c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764d54646a4e324a6a5a6a41744e7a41784e5330304d7a4a6b4c57466d4e5441744e3245314e7a646d4e4455774e32466d4c6d52765933673d&fich=17c7bcf0-7015-432d-af50-7a577f4507af.docx&Inline=true"
+      },
+      {
+       "DataDocumento": "2026-12-02",
+       "TipoDocumento": "Parecer",
+       "TituloDocumento": "Parecer CAENE",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c304e50545338784d554e425257356c4c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738765a6a426b4e6d51334e4751744e5455774e6930304f4455314c57466a596d5174597a67305a5759354e444d335a6a526a4c6e426b5a673d3d&fich=f0d6d74d-5506-4855-acbd-c84ef9437f4c.pdf&Inline=true"
       }
      ],
      "GpAgendamentoPlenario": null,
@@ -159,7 +165,16 @@
      "Prorrogado": null,
      "Publicacao": null,
      "PublicacaoRelatorio": null,
-     "Relatores": null,
+     "Relatores": [
+      {
+       "dataCessacao": null,
+       "dataNomeacao": null,
+       "gp": "PSD",
+       "id": "9617",
+       "motivoCessacao": null,
+       "nome": "Manuela Carvalho"
+      }
+     ],
      "RemessaRedaccaoFinal": null,
      "Remessas": null,
      "Sessao": null,

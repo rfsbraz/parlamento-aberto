@@ -2,7 +2,26 @@
  "AtividadeDeputadoList": [
   {
    "ActP": null,
-   "Audicoes": null,
+   "Audicoes": [
+    {
+     "AccDtaud": null,
+     "ActAs": null,
+     "ActDtdes1": null,
+     "ActDtdes2": null,
+     "ActDtent": null,
+     "ActId": null,
+     "ActLg": null,
+     "ActLoc": null,
+     "ActNr": null,
+     "ActSl": null,
+     "ActTp": null,
+     "ActTpdesc": null,
+     "CmsAb": null,
+     "CmsNo": null,
+     "NomeEntidadeExterna": null,
+     "TevTp": null
+    }
+   ],
    "Audiencias": null,
    "Cms": [
     {
@@ -45,16 +64,64 @@
    "Ini": null,
    "Intev": [
     {
-     "IntId": null,
-     "IntSu": null,
-     "IntTe": null,
-     "PubDar": null,
-     "PubDtreu": null,
-     "PubLg": null,
-     "PubNr": null,
-     "PubSl": null,
-     "PubTp": null,
-     "TinDs": null
+     "IntId": "40190",
+     "IntSu": "CIMEIRA MUNDIAL SOBRE DESENVOLVIMENTO SOCIAL",
+     "IntTe": "INTERVEM NO DEBATE. ",
+     "PubDar": "2090-2090",
+     "PubDtreu": "1995-04-07",
+     "PubLg": "VI",
+     "PubNr": "63",
+     "PubSl": "4",
+     "PubTp": "D",
+     "TinDs": "Intervenção"
+    },
+    {
+     "IntId": "40258",
+     "IntSu": "TRANSPARENCIA DAS INSTITUICOES E DA VIDA POLITICA",
+     "IntTe": "PEDE ESCLARECIMENTOS AO DEP. FERNANDO NOGUEIRA (PSD). ",
+     "PubDar": "2052-2052",
+     "PubDtreu": "1995-04-05",
+     "PubLg": "VI",
+     "PubNr": "61",
+     "PubSl": "4",
+     "PubTp": "D",
+     "TinDs": "Pedido de esclarecimento"
+    },
+    {
+     "IntId": "40539",
+     "IntSu": "EXPO 98: SEU VERDADEIRO CUSTO",
+     "IntTe": "PEDE ESCLARECIMENTOS ADICIONAIS AO MINISTRO DAS OBRAS PUBLICAS TRANSPORTES E COMUNICACOES (FERREIRA DO AMARAL) FATIMA ",
+     "PubDar": "1802-1802",
+     "PubDtreu": "1995-03-17",
+     "PubLg": "VI",
+     "PubNr": "54",
+     "PubSl": "4",
+     "PubTp": "D",
+     "TinDs": "Pedido de esclarecimento"
+    },
+    {
+     "IntId": "40644",
+     "IntSu": "PRESERVACAO DAS GRAVURAS RUPESTRES NA ZONA DE ALBUFEIRA DA BARRAGEM EM CONSTRUCAO NO RIO COA",
+     "IntTe": "PEDIDO DE ESCLARECIMENTO AO SECRETARIO DE ESTADO DA ENERGIA (LUIS PEREIRA) FOZ COA ",
+     "PubDar": "1665-1665",
+     "PubDtreu": "1995-03-03",
+     "PubLg": "VI",
+     "PubNr": "48",
+     "PubSl": "4",
+     "PubTp": "D",
+     "TinDs": "Pedido de esclarecimento"
+    },
+    {
+     "IntId": "40672",
+     "IntSu": "FOZ COA: PRESERVACAO DAS GRAVURAS RUPESTRES OU CONSTRUCAO DABARRAGEM",
+     "IntTe": "PERGUNTA E PEDE ESCLARECIMENTOS AO SECRETARIO D ESTADO DA CULTURA (MANUEL FREXES) SOBRE O FUTURO DAS GRAVURAS DE FOZ COA E SE JA FOI PEDIDA A CLASSIFICACAO COMO PARQUE NATURAL ARQUEOLOGICO FOZ COA GRAVURA RUPESTRE PRE-HISTORIA ",
+     "PubDar": "1655-1657",
+     "PubDtreu": "1995-03-03",
+     "PubLg": "VI",
+     "PubNr": "48",
+     "PubSl": "4",
+     "PubTp": "D",
+     "TinDs": "Intervenção"
     }
    ],
    "ParlamentoJovens": null,
@@ -167,7 +234,7 @@
   "DepCargo": null,
   "DepGP": [
    {
-    "GpDtFim": "2026-10-03",
+    "GpDtFim": "2026-11-21",
     "GpDtInicio": "2025-06-03",
     "GpId": 7266.0,
     "GpSigla": "PCP"

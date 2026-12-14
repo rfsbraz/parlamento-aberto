@@ -377,7 +377,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c324e6c5a544a6a4e4759314c544d794d6a6b744e4459334e6930345a4756694c5459335954566a597a51785a5751324f4335775a47593d&fich=cee2c4f5-3229-4676-8deb-67a5cc41ed68.pdf&Inline=true",
+     "anexoNome": "Texto do Parecer"
+    }
+   ],
    "CodigoFase": "174",
    "Comissao": null,
    "DataFase": "2019-01-14",
@@ -1664,10 +1669,340 @@
      "DistribuicaoSubcomissao": null,
      "Documentos": [
       {
+       "DataDocumento": "2019-03-15",
+       "TipoDocumento": "Outro",
+       "TituloDocumento": "1.ª Prorrogação do prazo",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453383551314d765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e686279396d4f4745795a6a41304e53316b4d3255334c5452694f4451744f4452684d6931684d574a6d4e574e694e4755325a4445756347526d&fich=f8a2f045-d3e7-4b84-84a2-a1bf5cb4e6d1.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2019-06-17",
+       "TipoDocumento": "Outro",
+       "TituloDocumento": "2.ª Prorrogação do Prazo",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453383551314d765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e686279387a4f5749334e7a6b324d53316c4d44457a4c54526a4e6a557459574a6a4f43316d595749785a6a457a4e7a426a5a4445756347526d&fich=39b77961-e013-4c65-abc8-fab1f1370cd1.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2019-07-12",
+       "TipoDocumento": "Proposta de alteração",
+       "TituloDocumento": "Anexo I - PA1 - Proposta de alteração do PCP",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453383551314d765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e68627939694d57466a4e5751354e5330325a5467354c5451344d474574595442695a4331684d7a63324f4755324f5749794f474d756347526d&fich=b1ac5d95-6e89-480a-a0bd-a3768e69b28c.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2019-07-12",
+       "TipoDocumento": "Proposta de alteração",
+       "TituloDocumento": "Anexo II - PA2 - Proposta de alteração do BE",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453383551314d765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e686279387a5a574d35596d49785953316b5a44566b4c5451785a6a597459574e6d5a69307a597a41334e6a41314d4449784d4449756347526d&fich=3ec9bb1a-dd5d-41f6-acff-3c0760502102.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2019-07-12",
+       "TipoDocumento": "Proposta de alteração",
+       "TituloDocumento": "Anexo III - PA3 - Proposta de alteração do PSD",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453383551314d765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e686279387959574d334f475178596930325932526b4c5451334e444d7459575a6d4f53316c4d7a45324e6a4e6959325a684d6a59756347526d&fich=2ac78d1b-6cdd-4743-aff9-e31663bcfa26.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2019-07-12",
+       "TipoDocumento": "Quadro comparativo",
+       "TituloDocumento": "Anexo IX-LBS votações indic Mapa I  (de IV) PPP 171 - bases 1 a 9 e PAs ",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453383551314d765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e68627939684d6a6c6a4d6a5a6a4e53307a4d54417a4c54526a4d6a59744f545131595330345932526a5a6d466a4e7a6c6d4e474d756347526d&fich=a29c26c5-3103-4c26-945a-8cdcfac79f4c.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2019-07-12",
+       "TipoDocumento": "Quadro comparativo",
+       "TituloDocumento": "Anexo IX-LBS votações indic Mapa II  (de IV) PPL 171 - bases 10 a 18 e PA's",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453383551314d765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e68627939685a6d55305a47457a4e79316b5a5451304c5451344d544d74596a45784e79307a4f574e6b4e474d354f544e6a4f4755756347526d&fich=afe4da37-de44-4813-b117-39cd4c993c8e.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2019-07-12",
+       "TipoDocumento": "Quadro comparativo",
+       "TituloDocumento": "Anexo IX-LBS votações indic Mapa III (de IV) PPL 171 - bases 19 a 23 e PAs",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453383551314d765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e6862793879596d52694e6a55334e6930354e474e6a4c54526a4f544574596a4a6b4d6930345a5441314e6d49324e6a51344d4451756347526d&fich=2bdb6576-94cc-4c91-b2d2-8e056b664804.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2019-07-12",
+       "TipoDocumento": "Quadro comparativo",
+       "TituloDocumento": "Anexo IX-LBS votações indic Mapa IV (de IV) PPL 171 - bases 24 a 28 e PAs",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453383551314d765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e686279396b4d7a4d325a6a4a6a4d53307a5a475a6a4c54526c4e6d59744f4455784d79316d4e445177597a637a4e546779593251756347526d&fich=d336f2c1-3dfc-4e6f-8513-f440c73582cd.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2019-07-12",
+       "TipoDocumento": "Proposta de alteração",
+       "TituloDocumento": "Anexo V - PA5 - Proposta de alteração do PS",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453383551314d765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e68627938334d4755334f575a6d4f43316c4e6a5a6b4c54517a5a5755744f5755315a5330344d7a4669596d4a6d4f445535596a45756347526d&fich=70e79ff8-e66d-43ee-9e5e-831bbbf859b1.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2019-07-12",
+       "TipoDocumento": "Proposta de alteração",
+       "TituloDocumento": "ANEXO VI - BE - Proposta de Adenda de um Novo número 2 à Base 22",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453383551314d765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e68627938324e6a52684f44557a4f5331684e6a457a4c5451794f444974596a5a6c4d6930304e7a686a59574d79595452695a5445756347526d&fich=664a8539-a613-4282-b6e2-478cac2a4be1.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2019-07-12",
+       "TipoDocumento": "Proposta de alteração",
+       "TituloDocumento": "Anexo VII - PA7 - Proposta PCP novo número base V",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453383551314d765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e686279387959544a6b4e4755794d53316a4d57466a4c54526b4e5451744f574d794e7930304d5759334e3259775a6a67314e6a41756347526d&fich=2a2d4e21-c1ac-4d54-9c27-41f77f0f8560.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2019-07-12",
+       "TipoDocumento": "Proposta de alteração",
+       "TituloDocumento": "Anexo VIII - PA8 - BE -Propostas de alteração à Lei de Bases da Saúde",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453383551314d765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e686279396b5a6a49785a474d7a5953316a596a59784c545133595449744f5452685a4330354e7a5268597a4d354d6a51785a5455756347526d&fich=df21dc3a-cb61-47a2-94ad-974ac39241e5.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2019-02-15",
+       "TipoDocumento": "Pareceres AP",
+       "TituloDocumento": "Contributo - ADSE - Conselho Geral e de Supervisão ",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453383551314d765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e68627939684e445a68596a67784f4330784d6a4d304c5451784d324d744f5445314e793031596d566959575a684d4759774d7a51756347526d&fich=a46ab818-1234-413c-9157-5bebafa0f034.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2019-03-27",
+       "TipoDocumento": "Pareceres AP",
+       "TituloDocumento": "Contributo - Ancc - Associação Nacional dos Cuidados Continuados",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453383551314d765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e68627938304d6a45334e6d526c4d53316a4e6a6b344c5452685a5755744f544a685979316a4e5755334e6a55795a5759304f4751756347526d&fich=42176de1-c698-4aee-92ac-c5e7652ef48d.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2019-03-27",
+       "TipoDocumento": "Pareceres AP",
+       "TituloDocumento": "Contributo - apf - Associação de Farmácias de Portuga",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453383551314d765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e68627938314d5464694e32466c597930304f54646a4c5451314f5445744f5467335969303059574d344d4459354d475a6c4d6a63756347526d&fich=517b7aec-497c-4591-987b-4ac80690fe27.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2019-03-25",
+       "TipoDocumento": "Pareceres AP",
+       "TituloDocumento": "Contributo  APFISIO - Associação Portuguesa de Fisioterapeutas",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453383551314d765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e68627938774e444530596d566a4d5330305a6a63314c5451794e3245744f444a6d4e79307959546c6c5a4749774f545a6a4e6d49756347526d&fich=0414bec1-4f75-427a-82f7-2a9edb096c6b.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2019-03-27",
+       "TipoDocumento": "Pareceres AP",
+       "TituloDocumento": "Contributo - APNA - Naturopatia",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453383551314d765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e68627938784f545a6b4f5449345a5330304e4455354c5451334e6d5974596a51775a53316b4d3251354d4745774e544d78595441756347526d&fich=196d928e-4459-476f-b40e-d3d90a0531a0.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2019-03-25",
+       "TipoDocumento": "Pareceres AP",
+       "TituloDocumento": "Contributo - APOGEN",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453383551314d765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e686279396c4e6a686c4e446b324e4330794e44426a4c54526c4f5463744f575179596930784e7a63784d325a694d7a55344d3245756347526d&fich=e68e4964-240c-4e97-9d2b-17713fb3583a.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2019-03-22",
+       "TipoDocumento": "Pareceres AP",
+       "TituloDocumento": "Contributo - Apogen - Associação Portuguesa de Medicamentos Genéricos e Biossimilares",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453383551314d765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e6862793830596a4d35596a466a4d79316a4e3255304c5452694e324d7459546b305969307a4d6a426a4e445a6d4d444d775a5463756347526d&fich=4b39b1c3-c7e4-4b7c-a94b-320c46f030e7.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2019-04-01",
+       "TipoDocumento": "Pareceres AP",
+       "TituloDocumento": "Contributo - Apormed - Associação Portuguesa das Empresas de Dispositivos Médicos",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453383551314d765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e68627938354f574a6c4e7a41794f4330334d7a426c4c54517a4d6a45744f5755305a4330314f4467784f4464684d7a55344e7a4d756347526d&fich=99be7028-730e-4321-9e4d-588187a35873.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2019-03-25",
+       "TipoDocumento": "Pareceres AP",
+       "TituloDocumento": "Contributo - APPA -Associação Portuguesa dos Profissionais de Acupuntura",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453383551314d765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e68627938344e6a6b784e4745775a69316a4f4751774c5451314f47557459544d7a4d7930305957466c4e6a41304f446b795a4451756347526d&fich=86914a0f-c8d0-458e-a333-4aae604892d4.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2019-02-26",
+       "TipoDocumento": "Pareceres AP",
+       "TituloDocumento": "Contributo - APSEi - Associação Portuguesa de Segurança",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453383551314d765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e686279383159546c6c596a466c59693030595459784c5451314f4441744f5441775a43307a4d6d5930595455345a6d45344e6a49756347526d&fich=5a9eb1eb-4a61-4580-900d-32f4a58fa862.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2019-02-26",
+       "TipoDocumento": "Pareceres AP",
+       "TituloDocumento": "Contributo - Associação de Médicos pelo Direito à Saúde",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453383551314d765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e68627938335a6a59794e446b354e43316a5a574e6d4c5451344f4449744f44637a4e53316d5a44646a4d3249305a6d466b4d5445756347526d&fich=7f624994-cecf-4882-8735-fd7c3b4fad11.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2019-03-25",
+       "TipoDocumento": "Pareceres AP",
+       "TituloDocumento": "Contributo - Associação de Técnicos e Engenheiros Hospitalares Portugueses (ATEHP)",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453383551314d765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e68627938795a6a45304f4751774e43316d4d4755324c5451334d4467744f446b344d5330344d32526d4e6a51354d57566b4e3255756347526d&fich=2f148d04-f0e6-4708-8981-83df6491ed7e.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2019-06-19",
+       "TipoDocumento": "Pareceres AP",
+       "TituloDocumento": "Contributo - Associação para o Desenvolvimento da Enfermagem Hospitalar Portuguesa (ADEHPO) ",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453383551314d765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e68627938304e6a5a6b4f57466b4f43307a4f544d344c5451345a6d5174596d59774f53316c4f474d794f54646c596a56694f5759756347526d&fich=466d9ad8-3938-48fd-bf09-e8c297eb5b9f.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2019-03-27",
+       "TipoDocumento": "Pareceres AP",
+       "TituloDocumento": "Contributo - Associação Portuguesa de Fitoterapia Clássica - APFC",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453383551314d765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e68627938354d444a6a4e5449344d793169595445344c54526d4d7a4574596a5a684f5331694d4455324d57566b4d6d4d795a5755756347526d&fich=902c5283-ba18-4f31-b6a9-b0561ed2c2ee.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2019-03-22",
+       "TipoDocumento": "Pareceres AP",
+       "TituloDocumento": "Contributo - Associação Portuguesa de Hospitalização Privada (APHP)",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453383551314d765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e686279396c4e54593359544d325a693168597a5a694c54526b4d4467744f57457a4d5330345a6d4d334d5467344f5756684d5459756347526d&fich=e567a36f-ac6b-4d08-9a31-8fc71889ea16.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2019-03-27",
+       "TipoDocumento": "Pareceres AP",
+       "TituloDocumento": "Contributo - Augusto Henriques",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453383551314d765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e686279396b4d7a67334f444e685a4331685a6d49774c5451324f544574595459354d5330314d546b354d6a517959545978595459756347526d&fich=d38783ad-afb0-4691-a691-5199242a61a6.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2019-02-27",
+       "TipoDocumento": "Pareceres AP",
+       "TituloDocumento": "Contributo - CGTP-IN",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453383551314d765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e686279387a5a6d517a4d7a41794e43316b5a54686d4c5451344e7a4174596a42694d69307a4d324d314d7a597a4d6a4d344d6d51756347526d&fich=3fd33024-de8f-4870-b0b2-33c53632382d.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2019-02-15",
+       "TipoDocumento": "Pareceres AP",
+       "TituloDocumento": "Contributo - Cidadania na Enfermagem",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453383551314d765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e68627938334e6a67304f5467324d7930774f5451354c5451784f4451744f4451774d53307759574d344f546b784e6a67355a6a4d756347526d&fich=76849863-0949-4184-8401-0ac8991689f3.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2019-03-08",
+       "TipoDocumento": "Pareceres AP",
+       "TituloDocumento": "Contributo - Cidadania na Enfermagem",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453383551314d765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e68627938325a6d4d344f546c684d4330785a4467784c5451314e324d744f545130597930774d6a6c6d4e5441344f444e6b596d4d756347526d&fich=6fc899a0-1d81-457c-944c-029f50883dbc.pdf&Inline=true"
+      },
+      {
        "DataDocumento": "2019-04-04",
        "TipoDocumento": "Link",
        "TituloDocumento": "Contributo - CIP - Confederação Empresarial de Portugal",
        "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063446f764c324679626d56304c334e706447567a4c31684a53556c4d5a5763765130394e4c7a6c4455793942636e463161585a765132397461584e7a59573876544756704a5449775a47556c4d6a424359584e6c6379394462323530636d6c69645852764a5449774c5355794d454e4a554355794d43306c4d6a42446232356d5a57526c636d484470384f6a627955794d45567463484a6c63324679615746734a5449775a47556c4d6a425162334a3064576468624335775a47593d&fich=Contributo%20-%20CIP%20-%20Confedera%C3%A7%C3%A3o%20Empresarial%20de%20Portugal.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2019-04-22",
+       "TipoDocumento": "Pareceres AP",
+       "TituloDocumento": "Contributo - Conselho Nacional de Ética para as Ciências da Vida (CNECV)",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453383551314d765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e6862793834593245324e6a6b774e6930324d7a566c4c54526c5a6d5974596a41795a6930794d44686d4e4446695a6a67304e5459756347526d&fich=8ca66906-635e-4eff-b02f-208f41bf8456.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2019-03-27",
+       "TipoDocumento": "Pareceres AP",
+       "TituloDocumento": "Contributo - DECO - Associação Portuguesa para a Defesa do Consumidor",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453383551314d765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e686279396a4d446c6b4f47593159693169596a49774c54526b596a51744f5456695a6930334d5745314d546c6d4f444d325a5755756347526d&fich=c09d8f5b-bb20-4db4-95bf-71a519f836ee.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2019-04-01",
+       "TipoDocumento": "Pareceres AP",
+       "TituloDocumento": "Contributo - DECO - Associação Portuguesa para a Defesa do Consumidor",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453383551314d765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e686279396a4d444d325a4749325a533030596d457a4c5451355a444574595751345a53316c4e7a51354e5455354e545269597a6b756347526d&fich=c036db6e-4ba3-49d1-ad8e-e74955954bc9.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2019-04-23",
+       "TipoDocumento": "Pareceres AP",
+       "TituloDocumento": "Contributo - Duarte Soares e Outros",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453383551314d765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e6862793877596a6b77597a4d354d533031597a5a6d4c54513259546374595755324d7930354e3252695a4456695a5463784e4459756347526d&fich=0b90c391-5c6f-46a7-ae63-97dbd5be7146.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2019-03-08",
+       "TipoDocumento": "Pareceres AP",
+       "TituloDocumento": "Contributo - EUPATI Portugal",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453383551314d765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e686279396b59324a6b5a4749315953316d4d54686c4c545268596a45744f574d7a4e69307a4f574e6b597a466b4e54637a596a4d756347526d&fich=dcbddb5a-f18e-4ab1-9c36-39cdc1d573b3.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2019-02-15",
+       "TipoDocumento": "Pareceres AP",
+       "TituloDocumento": "Contributo - FNAM - Federação Nacional dos Médicos",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453383551314d765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e686279387a4e544e6a4d5463304e43307859574d314c54526b4e6d45744f4451774d6930794f44686d4e6a4177596d4d314e6d55756347526d&fich=353c1744-1ac5-4d6a-8402-288f600bc56e.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2019-03-22",
+       "TipoDocumento": "Pareceres AP",
+       "TituloDocumento": "Contributo - FNS - Federação Nacional dos Prestadores de Cuidados de Saúde",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453383551314d765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e686279396959575978593249334d5330784e445a684c5451785a5459744f4745334e5330314e6a4d33596a597a596d526a5a4749756347526d&fich=baf1cb71-146a-41e6-8a75-5637b63bdcdb.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2019-02-15",
+       "TipoDocumento": "Pareceres AP",
+       "TituloDocumento": "Contributo - José Germano de Sousa pelos Subscritores dos Princípios orientadores para uma Lei de Bases da Saúde",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453383551314d765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e68627938774e57526b4d7a67354d4330784e44637a4c5452684e7a4d744f5459784e6930324e5459784d6d4e694f44686b5a6d49756347526d&fich=05dd3890-1473-4a73-9616-65612cb88dfb.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2019-02-26",
+       "TipoDocumento": "Pareceres AP",
+       "TituloDocumento": "Contributo - Ordem dos Farmacêutios",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453383551314d765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e686279396b4d6d59304e3259354e6930344e4463784c5451354e6a67744f4755355a69303259544d784d6a4132593249794d546b756347526d&fich=d2f47f96-8471-4968-8e9f-6a31206cb219.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2019-02-26",
+       "TipoDocumento": "Pareceres AP",
+       "TituloDocumento": "Contributo - Ordem dos Médicos Veterinários",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453383551314d765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e686279396b4e3251315a474e6a4d79316c4d7a4e684c5451315a446b7459544d774e6930785a575a6c4e575130596d4a694d6d51756347526d&fich=d7d5dcc3-e33a-45d9-a306-1efe5d4bbb2d.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2019-02-26",
+       "TipoDocumento": "Pareceres AP",
+       "TituloDocumento": "Contributo - USF-AN - Unidade Saúde Familiar Associação Nacional",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453383551314d765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e68627938305a4751354e575a695a6931684e4749344c54526c5954637459545a6b4f533033596a67334f444d335a6a5a684d6a59756347526d&fich=4dd95fbf-a4b8-4ea7-a6d9-7b87837f6a26.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2019-03-27",
+       "TipoDocumento": "Pareceres AP",
+       "TituloDocumento": "Contributo ANEM - Associação Nacional de Estudantes de Medicina",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453383551314d765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e68627939685a6a52685a4451794d43316a4d6a49354c54526c4d6d4974595452685969316b4f444930593249774d544e6c5a6d49756347526d&fich=af4ad420-c229-4e2b-a4ab-d824cb013efb.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2019-02-26",
+       "TipoDocumento": "Pareceres AP",
+       "TituloDocumento": "Contributo APPSP - Associação Portuguesa para Promoção da Saúde Pública",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453383551314d765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e68627939694d44637a4f574a6a4e6931685a4449344c54513359575974595463304d53316c596d55334f44646a4f545a684e6d49756347526d&fich=b0739bc6-ad28-47af-a741-ebe787c96a6b.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2019-03-27",
+       "TipoDocumento": "Pareceres AP",
+       "TituloDocumento": "Contributo CNIS - Confederação Nacional das Instituições de Solidariedade",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453383551314d765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e68627938354e5463334e325a685a5330304d544e6d4c5451324d4759744f575a684d43316c4d446c694d5441354e4455344d5759756347526d&fich=95777fae-413f-460f-9fa0-e09b1094581f.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2019-04-01",
+       "TipoDocumento": "Pareceres AP",
+       "TituloDocumento": "Contributos - ADSE - Conselho Geral e de Supervisão",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453383551314d765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e686279396d4e445a684f5746695969316b4f4445774c545268596a49745957526c4d433031595759314e3245334d6a64694d6a55756347526d&fich=f46a9abb-d810-4ab2-ade0-5af57a727b25.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2019-03-25",
+       "TipoDocumento": "Pareceres AP",
+       "TituloDocumento": "Contributos_APFISIO -  Associação Portuguesa de Fisioterapeutas",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453383551314d765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e686279387a4d575a684e444933596930334e7a52684c54517a5a4467744f545932596930314d57593359544d7a4e6a497a5a6a67756347526d&fich=31fa427b-774a-43d8-966b-51f7a33623f8.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2019-04-01",
+       "TipoDocumento": "Pareceres AP",
+       "TituloDocumento": "Contributos_APSAi - Associação Portuguesa de Saúde Ambiental",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453383551314d765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e68627938344f5463324e6d45354e6930354d5759304c545133597a51744f474d7a595330305a44426d5a475179596a466c597a49756347526d&fich=89766a96-91f4-47c4-8c3a-4d0fdd2b1ec2.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2019-02-25",
+       "TipoDocumento": "Pareceres AP",
+       "TituloDocumento": "Parecer - Ordem dos Biólogos",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453383551314d765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e68627938774e5749784f54526c5979316d5a6a426c4c545132595445744f54686c4d53316b4d32566a4e5451354f4749354d5751756347526d&fich=05b194ec-ff0e-46a1-98e1-d3ec5498b91d.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2019-02-26",
+       "TipoDocumento": "Pareceres AP",
+       "TituloDocumento": "Parecer - Ordem Médicos",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453383551314d765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e68627939684d54526d4d7a4a6d4f5330335a574d784c54526d4d6d4574596a49794e533035597a5533597a566d5a546c6d4d6a63756347526d&fich=a14f32f9-7ec1-4f2a-b225-9c57c5fe9f27.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2019-06-27",
+       "TipoDocumento": "Pareceres AP",
+       "TituloDocumento": "Parecer - sobre Missões e representações Externas de Portugal",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453383551314d765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e68627939694e6a4d355954426d5a433079595451794c54526a4e44677459544e6a59693034597a686b4e7a6378596a4e6b596a4d756347526d&fich=b639a0fd-2a42-4c48-a3cb-8c8d771b3db3.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2019-02-26",
+       "TipoDocumento": "Pareceres AP",
+       "TituloDocumento": "Pronúncia - Ordem Enfermeiros",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453383551314d765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e68627938324e6a67304e6d4e6c4d43316a5a54686b4c5451794f4751744f47526c5a4330325954526c4d6a457a5957466d4f574d756347526d&fich=66846ce0-ce8d-428d-8ded-6a4e213aaf9c.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2019-07-12",
+       "TipoDocumento": "Relatório",
+       "TituloDocumento": "Relatório discussão e votação da 9.ª CS",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453383551314d765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e68627938324e5759344e546b334d53316c4e7a59354c5451784f54417459544e694e53316a5a4445784e4449795a54426a593255756347526d&fich=65f85971-e769-4190-a3b5-cd11422e0cce.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2019-07-12",
+       "TipoDocumento": "Texto de Substituição",
+       "TituloDocumento": "Texto de substituição da 9.ª CS",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453383551314d765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e686279396c4e44426b4e474d305953316c4f44517a4c5452694d544974596a6b304d43303559544d795a5463774e6a6b33596d4d756347526d&fich=e40d4c4a-e843-4b12-b940-9a32e70697bc.pdf&Inline=true"
       }
      ],
      "GpAgendamentoPlenario": null,
@@ -1752,7 +2087,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c3249304e475a684d4459784c5751794d4751744e4759324d4330345a6a6c694c5451314d575a6c596d56684d7a6c684d4335775a47593d&fich=b44fa061-d20d-4f60-8f9b-451febea39a0.pdf&Inline=true",
+     "anexoNome": "Texto do Parecer (retificado)"
+    }
+   ],
    "CodigoFase": "172",
    "Comissao": null,
    "DataFase": "2019-01-30",
@@ -1775,7 +2115,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c32566b596a5a6a4e574a6a4c5455354e4455744e474530595330354d7a68684c5751794f4755325a44557859546b795a4335775a47593d&fich=edb6c5bc-5945-4a4a-938a-d28e6d51a92d.pdf&Inline=true",
+     "anexoNome": "Texto do Parecer"
+    }
+   ],
    "CodigoFase": "173",
    "Comissao": null,
    "DataFase": "2019-02-06",
@@ -1855,7 +2200,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c324e6a597a55315a4449774c5459775a5459744e47466a4f4331684f47466d4c544a6d4d7a63775a5445794f474532597935775a47593d&fich=ccc55d20-60e6-4ac8-a8af-2f370e128a6c.pdf&Inline=true",
+     "anexoNome": "Requerimento de Avocação apresentado pelo PS"
+    }
+   ],
    "CodigoFase": "280",
    "Comissao": null,
    "DataFase": "2019-07-19",

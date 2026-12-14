@@ -100,7 +100,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c324d334e6d526b5a6d55324c5751324e6a55744e475a6b4f4330354d4751314c544a694e6a4e6a4f44497a4e6a45784d7935775a47593d&fich=c76ddfe6-d665-4fd8-90d5-2b63c8236113.pdf&Inline=true",
+     "anexoNome": "Nota de admissibilidade"
+    }
+   ],
    "CodigoFase": "10",
    "Comissao": null,
    "DataFase": "2017-07-12",
@@ -801,7 +806,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c32526a4f4445784e4759304c546778595467744e4451304f4331684d57526c4c5455784e44517959546b7a4e5463784e6935775a47593d&fich=dc8114f4-81a8-4448-a1de-51442a935716.pdf&Inline=true",
+     "anexoNome": "Texto único apresentado pelo PSD, CDS-PP e PCP em substituição do texto inicial relativo aos PJL n.ºs 570-572-573/XIII"
+    }
+   ],
    "CodigoFase": "250",
    "Comissao": null,
    "DataFase": "2017-07-19",
@@ -1742,7 +1752,7 @@
  ],
  "IniId": "41564",
  "IniLeg": "XIII",
- "IniLinkTexto": "",
+ "IniLinkTexto": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a4d7a5a6d4934597a51304c546b354d7a49744e44517a5a6931695954566b4c544d354e7a67775a54637a4f5751355979356b62324d3d&fich=33fb8c44-9932-443f-ba5d-39780e739d9c.doc&Inline=true",
  "IniNr": "573",
  "IniObs": null,
  "IniSel": "2",

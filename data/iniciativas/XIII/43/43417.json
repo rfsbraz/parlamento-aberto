@@ -195,7 +195,14 @@
      "DatafimApreciacaoPublica": null,
      "DatainicioApreciacaoPublica": null,
      "DistribuicaoSubcomissao": null,
-     "Documentos": null,
+     "Documentos": [
+      {
+       "DataDocumento": "2019-06-21",
+       "TipoDocumento": "Parecer",
+       "TituloDocumento": "Parecer da CAM e Nota Técnica - PPL 183/XIII/4ª (ALRAM)",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e50545338335130464e4c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738765a446c6d4f5755324d4749745a6a4e6d4d6930304d546b344c574a6a4d574d744d7a426a4d5455314f4455325a6a51334c6e426b5a673d3d&fich=d9f9e60b-f3f2-4198-bc1c-30c155856f47.pdf&Inline=true"
+      }
+     ],
      "GpAgendamentoPlenario": null,
      "IdComissao": "4530",
      "Legislatura": null,
@@ -334,7 +341,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c3245354e575a6d4d5441354c546b344d4751744e446c694e7930345a5451784c5446685a44453359324e6c4f574d354e7935775a47593d&fich=a95ff109-980d-49b7-8e41-1ad17cce9c97.pdf&Inline=true",
+     "anexoNome": "Texto do Parecer"
+    }
+   ],
    "CodigoFase": "175",
    "Comissao": null,
    "DataFase": "2019-03-04",
@@ -357,7 +369,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c3251314e4755304f446b774c5467354f4445744e4456685a6930344d5449304c5467354e324977593255304e7a41334e6935775a47593d&fich=d54e4890-8981-45af-8124-897b0ce47076.pdf&Inline=true",
+     "anexoNome": "Texto do Parecer"
+    }
+   ],
    "CodigoFase": "172",
    "Comissao": null,
    "DataFase": "2019-05-15",

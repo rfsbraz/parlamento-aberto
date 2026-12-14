@@ -16753,7 +16753,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a41784d7a63785a4459344c5451794d5451744e47466d4d6930344d546b314c57466a5a446b354f5746694d324977596935775a47593d&fich=01371d68-4214-4af2-8195-acd999ab3b0b.pdf&Inline=true",
+     "anexoNome": "Proposta de alteração CDS-PP"
+    }
+   ],
    "CodigoFase": "260",
    "Comissao": null,
    "DataFase": "2019-01-04",
@@ -16872,7 +16877,7 @@
  ],
  "IniId": "43201",
  "IniLeg": "XIII",
- "IniLinkTexto": "",
+ "IniLinkTexto": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c3256695a54677a59546b784c5445334e5451744e446b784d4330344e574a6b4c54646d4d6d51794d6d5a6c4e7a4d775969356b62324d3d&fich=ebe83a91-1754-4910-85bd-7f2d22fe730b.doc&Inline=true",
  "IniNr": "83",
  "IniObs": null,
  "IniSel": "4",

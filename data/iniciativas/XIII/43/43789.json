@@ -357,7 +357,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c325932597a646a4d6a4a684c544d344d6a67744e47557a4e7931694f4455344c544a6a597a4d784d6a67795a4467315a4335775a47593d&fich=f6c7c22a-3828-4e37-b858-2cc31282d85d.pdf&Inline=true",
+     "anexoNome": "Parecer do Governo da RAA"
+    }
+   ],
    "CodigoFase": "174",
    "Comissao": null,
    "DataFase": "2019-06-21",
@@ -380,7 +385,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a5a6c596a4e6c4f44466d4c54597a4d4755744e47526c4e5330354f5468694c57566a596a55344e44526d4e7a6c6c4e6935775a47593d&fich=6eb3e81f-630e-4de5-998b-ecb5844f79e6.pdf&Inline=true",
+     "anexoNome": "Parecer da ALRAM"
+    }
+   ],
    "CodigoFase": "173",
    "Comissao": null,
    "DataFase": "2019-06-27",
@@ -845,7 +855,38 @@
      "DatafimApreciacaoPublica": null,
      "DatainicioApreciacaoPublica": null,
      "DistribuicaoSubcomissao": null,
-     "Documentos": null,
+     "Documentos": [
+      {
+       "DataDocumento": "2019-07-17",
+       "TipoDocumento": "Quadro comparativo",
+       "TituloDocumento": "Guião de Votação na Especialidade - PPL 203/XIII/4ª (GOV)",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e50545338335130464e4c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764e444d304f544e6a4f4751744e6a45314d6930304f4756684c546b774e6d51744d54557a596d4e6c4d445a6b597a6b794c6e426b5a673d3d&fich=43493c8d-6152-48ea-906d-153bce06dc92.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2019-07-15",
+       "TipoDocumento": "Proposta de alteração",
+       "TituloDocumento": "Propostas de Alteração do BE",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e50545338335130464e4c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a59573876597a67774d4755794e5441744e7a513159793030596a5a6a4c546b794d7a45744d445577597a55784f57526a4d574d794c6e426b5a673d3d&fich=c800e250-745c-4b6c-9231-050c519dc1c2.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2019-07-09",
+       "TipoDocumento": "Proposta de alteração",
+       "TituloDocumento": "Propostas de Alteração do PS",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e50545338335130464e4c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764d4459325a544a685a6a51745a4467354e533030596a49344c574932596d59744d3245795a444533595467334d6a67344c6e426b5a673d3d&fich=066e2af4-d895-4b28-b6bf-3a2d17a87288.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2019-07-17",
+       "TipoDocumento": "Relatório",
+       "TituloDocumento": "Relatório da Discussão e Votação na Especialidade - PPL 203/XIII/4ª (GOV)",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e50545338335130464e4c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764d6a4d355a57566a595745745a47526d4e4330304e6a4e694c546b354d4441744e7a466d4f5759774e6a6c6a4f4455314c6e426b5a673d3d&fich=239eecaa-ddf4-463b-9900-71f9f069c855.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2019-07-17",
+       "TipoDocumento": "Texto final",
+       "TituloDocumento": "Texto Final - PPL 203/XIII/4ª (GOV)",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e50545338335130464e4c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764e6a67305a574a68596a4d744f475a695a533030597a4e6d4c546c694e5467744d7a6b324e54646a4d3259304e7a59354c6e426b5a673d3d&fich=684ebab3-8fbe-4c3f-9b58-39657c3f4769.pdf&Inline=true"
+      }
+     ],
      "GpAgendamentoPlenario": null,
      "IdComissao": "4530",
      "Legislatura": null,
@@ -907,7 +948,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a466d4d7a6335597a64684c5445304d6a6b744e445935597931694e54526d4c5449774d6a526c4e6a45315a54426a5a6935775a47593d&fich=1f379c7a-1429-469c-b54f-2024e615e0cf.pdf&Inline=true",
+     "anexoNome": "Texto do Parecer"
+    }
+   ],
    "CodigoFase": "172",
    "Comissao": null,
    "DataFase": "2019-07-15",
@@ -1008,7 +1054,14 @@
      "DatafimApreciacaoPublica": null,
      "DatainicioApreciacaoPublica": null,
      "DistribuicaoSubcomissao": null,
-     "Documentos": null,
+     "Documentos": [
+      {
+       "DataDocumento": "2019-07-31",
+       "TipoDocumento": "Redacção final",
+       "TituloDocumento": "Redação Final - PPL 203/XIII/4ª (GOV)",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e50545338335130464e4c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764d3251314d57566a4e7a63745a6a6b335a5330304d54686a4c57457a59324d745a5759784e7a55355a546331596a526d4c6e426b5a673d3d&fich=3d51ec77-f97e-418c-a3cc-ef1759e75b4f.pdf&Inline=true"
+      }
+     ],
      "GpAgendamentoPlenario": null,
      "IdComissao": "4530",
      "Legislatura": null,

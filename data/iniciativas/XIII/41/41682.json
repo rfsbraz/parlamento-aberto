@@ -25,7 +25,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a4e6c4e446b794f445a694c546c6b4d6a55744e475668596931684e6a51794c574e684d7a466a4e6a68694d4749785a4335775a47593d&fich=3e49286b-9d25-4eab-a642-ca31c68b0b1d.pdf&Inline=true",
+     "anexoNome": "Nota de admissibilidade"
+    }
+   ],
    "CodigoFase": "10",
    "Comissao": null,
    "DataFase": "2017-09-14",
@@ -953,7 +958,14 @@
      "DatafimApreciacaoPublica": null,
      "DatainicioApreciacaoPublica": null,
      "DistribuicaoSubcomissao": null,
-     "Documentos": null,
+     "Documentos": [
+      {
+       "DataDocumento": "2018-07-16",
+       "TipoDocumento": "Redacção final",
+       "TituloDocumento": "Informação 204 -DAPLEN (PJL 536-605-XIII) - aprovada",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e50545338784d554e4254315245554578494c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a5957387659546379596a59305a4751744d7a686c4f4330304d57466b4c546b334f5449744e6a55794d54466859574d344e6a55334c6e426b5a673d3d&fich=a72b64dd-38e8-41ad-9792-65211aac8657.pdf&Inline=true"
+      }
+     ],
      "GpAgendamentoPlenario": null,
      "IdComissao": "4534",
      "Legislatura": null,

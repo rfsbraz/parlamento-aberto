@@ -260,7 +260,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a41344d54497a4e5759794c5452695a6a51744e4463304d533168596d466c4c5463794d7a6b775a6a5a6b4e444534596935775a47593d&fich=081235f2-4bf4-4741-abae-72390f6d418b.pdf&Inline=true",
+     "anexoNome": "Texto do Parecer"
+    }
+   ],
    "CodigoFase": "175",
    "Comissao": null,
    "DataFase": "2017-02-16",
@@ -977,7 +982,14 @@
      "DatafimApreciacaoPublica": null,
      "DatainicioApreciacaoPublica": null,
      "DistribuicaoSubcomissao": null,
-     "Documentos": null,
+     "Documentos": [
+      {
+       "DataDocumento": "2017-03-22",
+       "TipoDocumento": "Redacção final",
+       "TituloDocumento": "Redação final fixada pela COFMA",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453383151303947545545765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e686279387a4f44466d59544e6c4f5330785a5441774c54526a4e446374596d59304f433030596a63305a5446694d54466d4e544d756347526d&fich=381fa3e9-1e00-4c47-bf48-4b74e1b11f53.pdf&Inline=true"
+      }
+     ],
      "GpAgendamentoPlenario": null,
      "IdComissao": "4528",
      "Legislatura": null,

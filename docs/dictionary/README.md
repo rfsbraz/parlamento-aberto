@@ -15,18 +15,22 @@ Como consultar uma publicação: [querying.md](../querying.md).
 |---|---|
 | [legislatures](legislatures.md) | Uma linha por legislatura. |
 | [sessions](sessions.md) | Uma linha por sessão legislativa. |
+| [agenda](agenda.md) | Uma linha por evento da agenda parlamentar da legislatura atual, a partir de data/agenda_parlamentar/. |
 | [electoral_circles](electoral_circles.md) | Uma linha por círculo eleitoral e por legislatura. |
 | [parliamentary_groups](parliamentary_groups.md) | Uma linha por grupo parlamentar e por legislatura. |
 | [coalitions](coalitions.md) | Uma linha por legislatura, lista da coligação e grupo parlamentar, a partir de seed_coalitions. |
 | [ballot_list_seats](ballot_list_seats.md) | Uma linha por eleição, círculo eleitoral e lista que ganhou pelo menos um lugar, com os lugares tal como publicados pela CNE, de 1979 (I-B) a 2005 (X), e pela SGMAI, de 2009 (XI) a 2025 (XVII). |
 | [ballot_list_elected](ballot_list_elected.md) | Uma linha por deputado eleito, por eleição, círculo eleitoral e lista, de 1979 (I-B) a 1991 (VI), com o nome tal como publicado no Diário da República e o cadastro_id da AR. |
 | [deputies](deputies.md) | Uma linha por pessoa (cadastro_id) que aparece em qualquer lista, eleita ou não. |
+| [deputy_qualifications](deputy_qualifications.md) | Uma linha por habilitação académica declarada no RegistoBiografico (CadHabilitacoes), com a legislatura do ficheiro de onde vem. |
 | [mandates](mandates.md) | Uma linha por deputado, legislatura e período de situação (DepSituacao), tal como publicado. |
 | [group_memberships](group_memberships.md) | Uma linha por deputado, legislatura e período num grupo parlamentar (DepGP). |
 | [initiatives](initiatives.md) | Uma linha por iniciativa. |
 | [initiative_authors](initiative_authors.md) | Uma linha por autor de uma iniciativa. |
 | [votes](votes.md) | Uma linha por id de votação, a partir dos arrays Votacao dos eventos das Iniciativas (plenário), das suas entradas Comissao (comissão) e dos arrays VotacaoDebate das Atividades (plenário). |
 | [initiative_votes](initiative_votes.md) | Liga as votações em plenário e em comissão às iniciativas e eventos em que são publicadas. |
+| [initiative_events](initiative_events.md) | Uma linha por evento (fase) de uma iniciativa, a partir de IniEventos, com a ordem dos eventos dentro da iniciativa. |
+| [phase_codes](phase_codes.md) | Uma linha por código de fase dos eventos das iniciativas, com a categoria de desfecho que a fase indica. |
 | [vote_group_positions](vote_group_positions.md) | Uma linha por votação, grupo e sentido de voto, a partir do detalhe lido. |
 | [vote_deputy_dissents](vote_deputy_dissents.md) | Uma linha por deputado nomeado no detalhe de uma votação, normalmente por votar de forma diferente do seu grupo, ou nomeado como ausente no campo ausencias de uma votação sem detalhe. |
 | [interventions](interventions.md) | Uma linha por intervenção em plenário, com debate, orador e referência no Diário. |

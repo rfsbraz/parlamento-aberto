@@ -1,7 +1,12 @@
 {
  "DataFimleg": "2019-10-24",
  "DataInicioleg": "2018-09-15",
- "IniAnexos": null,
+ "IniAnexos": [
+  {
+   "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a466d597a426d597a55304c5459774d5463744e4745784d4330355a445a6a4c54597a4f54466b4e6a6b33597a426b4d6935775a47593d&fich=1fc0fc54-6017-4a10-9d6c-6391d697c0d2.pdf&Inline=true",
+   "anexoNome": "A.I.G."
+  }
+ ],
  "IniAutorDeputados": null,
  "IniAutorGruposParlamentares": null,
  "IniAutorOutros": {
@@ -126,7 +131,14 @@
      "DatafimApreciacaoPublica": null,
      "DatainicioApreciacaoPublica": null,
      "DistribuicaoSubcomissao": null,
-     "Documentos": null,
+     "Documentos": [
+      {
+       "DataDocumento": "2019-06-19",
+       "TipoDocumento": "Parecer",
+       "TituloDocumento": "Parecer e NT da PPL 196",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e5054533834513056444c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764d7a497859544a6959574d7459325134596930304d546c684c54686a5a545974595745794f5459354f54566d4d6d4d774c6e426b5a673d3d&fich=321a2bac-cd8b-419a-8ce6-aa296995f2c0.pdf&Inline=true"
+      }
+     ],
      "GpAgendamentoPlenario": null,
      "IdComissao": "4531",
      "Legislatura": null,
@@ -921,6 +933,12 @@
        "TipoDocumento": "Link",
        "TituloDocumento": "Gravação audo da Redação Final",
        "URL": "http://media.parlamento.pt/site/XIIILEG/4SL/COM/08_CEC/CEC_20190716_1.mp3"
+      },
+      {
+       "DataDocumento": "2019-07-17",
+       "TipoDocumento": "Redacção final",
+       "TituloDocumento": "Redação Final",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e5054533834513056444c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764d4449324d6d5669596a51744f54686b4f533030595441304c5745354e4449744d44686c4d47593059546b355954426d4c6e426b5a673d3d&fich=0262ebb4-98d9-4a04-a942-08e0f4a99a0f.pdf&Inline=true"
       }
      ],
      "GpAgendamentoPlenario": null,
@@ -1109,7 +1127,7 @@
  ],
  "IniId": "43693",
  "IniLeg": "XIII",
- "IniLinkTexto": "",
+ "IniLinkTexto": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c325a6a4f5463324d324e6a4c5459775a5749744e47557a4f4331684d6d566c4c54526d4d5451784e6d526d4d7a41794f53356b62324d3d&fich=fc9763cc-60eb-4e38-a2ee-4f1416df3029.doc&Inline=true",
  "IniNr": "196",
  "IniObs": null,
  "IniSel": "4",

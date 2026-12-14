@@ -21,7 +21,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c3245784d4451314e574d7a4c5759304d6a59744e4441795a5331695a57597a4c5455794d7a4e694d5441794e6d526b4d7935775a47593d&fich=a10455c3-f426-402e-bef3-5233b1026dd3.pdf&Inline=true",
+     "anexoNome": "Carta do Presidente"
+    }
+   ],
    "CodigoFase": "10",
    "Comissao": null,
    "DataFase": "2019-03-21",
@@ -372,7 +377,7 @@
  ],
  "IniId": "43592",
  "IniLeg": "XIII",
- "IniLinkTexto": "",
+ "IniLinkTexto": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a4d354e4442684f4467794c574e6d5a5749744e4746684e6931684f5746694c57466a596d566d596a6b794d575a695a43356b62324d3d&fich=3940a882-cfeb-4aa6-a9ab-acbefb921fbd.doc&Inline=true",
  "IniNr": "2058",
  "IniObs": null,
  "IniSel": "4",

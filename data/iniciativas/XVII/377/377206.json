@@ -5,6 +5,10 @@
   {
    "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a45314d545a684e47466a4c546b324e6a59744e47597a4d7931694d444e684c5464694d5463345a47466a596a646b597935775a47593d&fich=1516a4ac-9666-4f33-b03a-7b178dacb7dc.pdf&Inline=true",
    "anexoNome": "A. I. G"
+  },
+  {
+   "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a6c6d4d6a63794e546b7a4c5451315a4455744e4467774f5330344f54526d4c574e6a4f4441304e4452684d324d7a4d4335775a47593d&fich=9f272593-45d5-4809-894f-cc80444a3c30.pdf&Inline=true",
+   "anexoNome": "Texto da iniciativa - Versão 1 de 2026-09-17"
   }
  ],
  "IniAutorDeputados": [
@@ -101,12 +105,7 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": [
-    {
-     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a4d344d574533596a68684c5445304d4455744e474e6b4d5330344e5751354c5759784d47526d4e4745304d6d4d304d43356b62324e34&fich=381a7b8a-1405-4cd1-85d9-f10df4a42c40.docx&Inline=true",
-     "anexoNome": "Nota de admissibilidade"
-    }
-   ],
+   "AnexosFase": null,
    "CodigoFase": "20",
    "Comissao": null,
    "DataFase": "2026-09-23",
@@ -170,7 +169,16 @@
      "Prorrogado": null,
      "Publicacao": null,
      "PublicacaoRelatorio": null,
-     "Relatores": null,
+     "Relatores": [
+      {
+       "dataCessacao": null,
+       "dataNomeacao": null,
+       "gp": "PS",
+       "id": "9641",
+       "motivoCessacao": null,
+       "nome": "Armando Mourisco"
+      }
+     ],
      "RemessaRedaccaoFinal": null,
      "Remessas": null,
      "Sessao": null,
@@ -184,7 +192,7 @@
    "IniciativasConjuntas": null,
    "Intervencoesdebates": null,
    "Links": null,
-   "ObsFase": null,
+   "ObsFase": "Conexão à 9.ª",
    "OevId": "1753183",
    "OevTextId": null,
    "PcpublicasConjuntas": null,
@@ -194,16 +202,177 @@
    "RecursoGP": null,
    "TextosAprovados": null,
    "Votacao": null
+  },
+  {
+   "ActId": "82808",
+   "ActividadesConjuntas": null,
+   "AnexosFase": null,
+   "CodigoFase": "190",
+   "Comissao": null,
+   "DataFase": "2026-12-03",
+   "EvtId": "10",
+   "Fase": "Discussão generalidade",
+   "IniciativasConjuntas": [
+    {
+     "autor": "L",
+     "dataEntrada": null,
+     "descTipo": "Projeto de Lei",
+     "id": "377205",
+     "leg": "XVII",
+     "nr": "750",
+     "publicacao": null,
+     "sel": "2",
+     "tipo": "J",
+     "titulo": "Reforça o combate à promoção e exploração ilegal de jogos e apostas online"
+    },
+    {
+     "autor": "IL",
+     "dataEntrada": null,
+     "descTipo": "Projeto de Lei",
+     "id": "377342",
+     "leg": "XVII",
+     "nr": "803",
+     "publicacao": null,
+     "sel": "2",
+     "tipo": "J",
+     "titulo": "Estabelece a obrigação de serviços mínimos quando se trata de satisfação de necessidades sociais impreteríveis e nas escolas no período letivo\n21.ª alteração à Lei Geral do Trabalho em Funções Públicas \n"
+    },
+    {
+     "autor": "BE",
+     "dataEntrada": null,
+     "descTipo": "Projeto de Lei",
+     "id": "377449",
+     "leg": "XVII",
+     "nr": "847",
+     "publicacao": null,
+     "sel": "2",
+     "tipo": "J",
+     "titulo": "Estabelece um limite de depósito transversal, proíbe os incentivos ao jogo e o jogo a crédito e reforça o financiamento da prevenção e do tratamento da dependência do jogo, alterando o Regime Jurídico dos Jogos e Apostas Online, aprovado em anexo ao Decreto-Lei n.º 66/2015, de 29 de abril"
+    },
+    {
+     "autor": "BE",
+     "dataEntrada": null,
+     "descTipo": "Projeto de Lei",
+     "id": "377450",
+     "leg": "XVII",
+     "nr": "848",
+     "publicacao": null,
+     "sel": "2",
+     "tipo": "J",
+     "titulo": "Estabelece limites à publicidade dos jogos e apostas e previne a adição ao jogo de lotaria instantânea, alterando o Código da Publicidade, aprovado pelo Decreto-Lei n.º 330/90, de 23 de outubro, e o Decreto-Lei n.º 314/94, de 23 de dezembro"
+    },
+    {
+     "autor": "PCP",
+     "dataEntrada": null,
+     "descTipo": "Projeto de Resolução",
+     "id": "377405",
+     "leg": "XVII",
+     "nr": "1347",
+     "publicacao": null,
+     "sel": "2",
+     "tipo": "R",
+     "titulo": "Sobre o controlo do jogo a dinheiro"
+    },
+    {
+     "autor": "PAN",
+     "dataEntrada": null,
+     "descTipo": "Projeto de Resolução",
+     "id": "377439",
+     "leg": "XVII",
+     "nr": "1364",
+     "publicacao": null,
+     "sel": "2",
+     "tipo": "R",
+     "titulo": "Pela devida regulamentação do jogo e apostas online"
+    },
+    {
+     "autor": "PS",
+     "dataEntrada": null,
+     "descTipo": "Projeto de Lei",
+     "id": "356896",
+     "leg": "XVII",
+     "nr": "656",
+     "publicacao": null,
+     "sel": "1",
+     "tipo": "J",
+     "titulo": "Reforça a proteção dos consumidores, a prevenção do jogo compulsivo e o combate ao jogo ilegal online, alterando o Regime Jurídico dos Jogos e Apostas Online"
+    },
+    {
+     "autor": "PSD",
+     "dataEntrada": null,
+     "descTipo": "Projeto de Resolução",
+     "id": "356944",
+     "leg": "XVII",
+     "nr": "1080",
+     "publicacao": null,
+     "sel": "1",
+     "tipo": "R",
+     "titulo": "Recomenda ao Governo que promova a revisão do Regime Jurídico dos Jogos e Apostas Online, reforçando os instrumentos de combate ao jogo ilegal, a proteção dos jogadores e a identificação da oferta legalmente autorizada"
+    }
+   ],
+   "Intervencoesdebates": [
+    {
+     "dataReuniaoPlenaria": "2026-12-03",
+     "oradores": null
+    }
+   ],
+   "Links": null,
+   "ObsFase": null,
+   "OevId": "1754694",
+   "OevTextId": null,
+   "PcpublicasConjuntas": null,
+   "PeticoesConjuntas": null,
+   "PublicacaoFase": null,
+   "RecursoDeputados": null,
+   "RecursoGP": null,
+   "TextosAprovados": null,
+   "Votacao": null
+  },
+  {
+   "ActId": null,
+   "ActividadesConjuntas": null,
+   "AnexosFase": null,
+   "CodigoFase": "250",
+   "Comissao": null,
+   "DataFase": "2026-12-04",
+   "EvtId": "13",
+   "Fase": "Votação na generalidade",
+   "IniciativasConjuntas": null,
+   "Intervencoesdebates": null,
+   "Links": null,
+   "ObsFase": null,
+   "OevId": "1754974",
+   "OevTextId": null,
+   "PcpublicasConjuntas": null,
+   "PeticoesConjuntas": null,
+   "PublicacaoFase": null,
+   "RecursoDeputados": null,
+   "RecursoGP": null,
+   "TextosAprovados": null,
+   "Votacao": [
+    {
+     "ausencias": null,
+     "data": "2026-12-04",
+     "descricao": null,
+     "detalhe": "A Favor: <I>PS</I>, <I> L</I>, <I> PCP</I>, <I> BE</I>, <I> PAN</I>, <I> JPP</I><BR>Contra:<I>PSD</I>, <I> CH</I>, <I> CDS-PP</I><BR>Abstenção:<I>IL</I>",
+     "id": "193369",
+     "publicacao": null,
+     "resultado": "Rejeitado",
+     "reuniao": "25",
+     "tipoReuniao": "RP",
+     "unanime": null
+    }
+   ]
   }
  ],
  "IniId": "377206",
  "IniLeg": "XVII",
- "IniLinkTexto": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c32566c4e7a67344f44637a4c574a694e5445744e474e6c4f4330345a5451784c574978596d597a4e544e685a4468684f4335775a47593d&fich=ee788873-bb51-4ce8-8e41-b1bf353ad8a8.pdf&Inline=true",
+ "IniLinkTexto": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c3255324d575934596a45304c5755775a4463744e4751774d6931685a44426c4c546b7a4e44466a4e446c6a595755784f4335775a47593d&fich=e61f8b14-e0d7-4d02-ad0e-9341c49cae18.pdf&Inline=true",
  "IniNr": "751",
  "IniObs": null,
  "IniSel": "2",
- "IniTextoSubst": "NAO",
- "IniTextoSubstCampo": null,
+ "IniTextoSubst": "SIM",
+ "IniTextoSubstCampo": "Substituição do texto a pedido do autor em 2026-11-26.",
  "IniTipo": "J",
  "IniTitulo": "Reforça os mecanismos de proteção dos jogadores nas plataformas de jogos e apostas",
  "IniciativasEuropeias": null,

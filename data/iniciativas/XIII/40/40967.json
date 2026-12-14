@@ -426,7 +426,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c32526a4f5745344f575a6c4c544d33595445744e44457a597931684d6a6b314c54566b4e474e6d4d7a41305a5467345a5335775a47593d&fich=dc9a89fe-37a1-413c-a295-5d4cf304e88e.pdf&Inline=true",
+     "anexoNome": "Texto do Parecer"
+    }
+   ],
    "CodigoFase": "174",
    "Comissao": null,
    "DataFase": "2017-02-17",
@@ -449,7 +454,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a59334d324e6c4f4749774c57526d5a6a41744e4441795a6931684d7a41344c574a6a5a6a6b334e444d7a5a6d52684e4335775a47593d&fich=673ce8b0-dff0-402f-a308-bcf97433fda4.pdf&Inline=true",
+     "anexoNome": "Texto do Parecer"
+    }
+   ],
    "CodigoFase": "175",
    "Comissao": null,
    "DataFase": "2017-02-24",
@@ -472,7 +482,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a4e69593259315a6a55314c544d314e6a59744e4445334d6930354e544a6c4c574e6a4e446c6a4e44566c4e3251794e6935775a47593d&fich=3bcf5f55-3566-4172-952e-cc49c45e7d26.pdf&Inline=true",
+     "anexoNome": "Texto do Parecer"
+    }
+   ],
    "CodigoFase": "172",
    "Comissao": null,
    "DataFase": "2017-03-02",
@@ -937,7 +952,14 @@
      "DatafimApreciacaoPublica": null,
      "DatainicioApreciacaoPublica": null,
      "DistribuicaoSubcomissao": null,
-     "Documentos": null,
+     "Documentos": [
+      {
+       "DataDocumento": "2017-06-23",
+       "TipoDocumento": "Texto final",
+       "TituloDocumento": "OF_PAR Texto final da PPL n.º 57",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e50545338784d454e5555314d765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e686279396b4d544a684d6a49324d433078595445344c54526d5a5449744f4459345953307a4f474d334e5441334d6d597759544d7555455247&fich=d12a2260-1a18-4fe2-868a-38c75072f0a3.PDF&Inline=true"
+      }
+     ],
      "GpAgendamentoPlenario": null,
      "IdComissao": "4533",
      "Legislatura": null,
@@ -1126,7 +1148,14 @@
      "DatafimApreciacaoPublica": null,
      "DatainicioApreciacaoPublica": null,
      "DistribuicaoSubcomissao": null,
-     "Documentos": null,
+     "Documentos": [
+      {
+       "DataDocumento": "2017-07-12",
+       "TipoDocumento": "Redacção final",
+       "TituloDocumento": "Redação final da PPL 57",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e50545338784d454e5555314d765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e686279396d4e4455774f54646b4f5331695a57526d4c54526a595449744f4441794d79316c4d6d45345a5745304e6a51324d57497555455247&fich=f45097d9-bedf-4ca2-8023-e2a8ea46461b.PDF&Inline=true"
+      }
+     ],
      "GpAgendamentoPlenario": null,
      "IdComissao": "4533",
      "Legislatura": null,

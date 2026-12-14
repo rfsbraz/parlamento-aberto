@@ -1,7 +1,12 @@
 {
  "DataFimleg": "2019-10-24",
  "DataInicioleg": "2018-09-15",
- "IniAnexos": null,
+ "IniAnexos": [
+  {
+   "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a59774d7a4577596a4d794c546b32596a41744e4752684e7931695932526d4c5759324d6d4577593255775a6a6b7a4d5335775a47593d&fich=60310b32-96b0-4da7-bcdf-f62a0ce0f931.pdf&Inline=true",
+   "anexoNome": "A.I.G."
+  }
+ ],
  "IniAutorDeputados": null,
  "IniAutorGruposParlamentares": null,
  "IniAutorOutros": {
@@ -15,7 +20,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c3255774f474d794f446b324c5467334e5751744e444a684d5331694e4455784c5467324e5441354e5451795a6a5a685a6935775a47593d&fich=e08c2896-875d-42a1-b451-86509542f6af.pdf&Inline=true",
+     "anexoNome": "Nota de Admissibilidade"
+    }
+   ],
    "CodigoFase": "10",
    "Comissao": null,
    "DataFase": "2019-02-13",
@@ -126,7 +136,32 @@
      "DatafimApreciacaoPublica": null,
      "DatainicioApreciacaoPublica": null,
      "DistribuicaoSubcomissao": null,
-     "Documentos": null,
+     "Documentos": [
+      {
+       "DataDocumento": "2019-03-21",
+       "TipoDocumento": "Nota técnica",
+       "TituloDocumento": "Nota Técnica",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453387951303546513141765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e68627938315a574a6c4e4445304d7930345a54526a4c54513059575574595749304f43316d59324e6c4e7a426b4f474977596a4d756347526d&fich=5ebe4143-8e4c-44ae-ab48-fcce70d8b0b3.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2019-04-03",
+       "TipoDocumento": "Parecer",
+       "TituloDocumento": "Parecer da CACDLG",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453387951303546513141765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e68627939684e6a59315a54566d595330774d54497a4c5451304d544174595455314f4331694d7a4d344f574d794f474a694e5749756347526d&fich=a665e5fa-0123-4410-a558-b3389c28bb5b.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2019-03-27",
+       "TipoDocumento": "Parecer",
+       "TituloDocumento": "Parecer da Comissão de Negócios Estrangeiros e Comunidades Portuguesas",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453387951303546513141765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e6862793831596a526b4d4745774f5330354d6d517a4c545135596a6774596a566c4e7931684e444977595451794d575a684e5749756347526d&fich=5b4d0a09-92d3-49b8-b5e7-a420a421fa5b.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2019-05-08",
+       "TipoDocumento": "Texto final",
+       "TituloDocumento": "Texto Final",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453387951303546513141765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e68627938334d5755314f54417a5a6930344d5455794c54526c5a4751745957566a4f5330304f5441774d444e6a5a546b32595459756347526d&fich=71e5903f-8152-4edd-aec9-490003ce96a6.pdf&Inline=true"
+      }
+     ],
      "GpAgendamentoPlenario": null,
      "IdComissao": "4525",
      "Legislatura": null,
@@ -975,7 +1010,7 @@
  ],
  "IniId": "43438",
  "IniLeg": "XIII",
- "IniLinkTexto": "",
+ "IniLinkTexto": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a49774d6d457a4d7a45324c544d774e3259744e4745304d5330354e5745784c544a6d5a444e6d5a6a6332593251314e69356b62324d3d&fich=202a3316-307f-4a41-95a1-2fd3ff76cd56.doc&Inline=true",
  "IniNr": "184",
  "IniObs": null,
  "IniSel": "4",

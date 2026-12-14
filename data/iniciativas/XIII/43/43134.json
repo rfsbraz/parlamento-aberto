@@ -233,7 +233,20 @@
      "DatafimApreciacaoPublica": null,
      "DatainicioApreciacaoPublica": null,
      "DistribuicaoSubcomissao": null,
-     "Documentos": null,
+     "Documentos": [
+      {
+       "DataDocumento": "2018-12-10",
+       "TipoDocumento": "Audio",
+       "TituloDocumento": "Nota Técnica",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e50545338784d554e4254315245554578494c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764e44526a4f4755354d7a59744f4749774d5330304d545a6a4c546b784f4463745954526a4d6d55324d6d4d304d6a49794c6d52765933673d&fich=44c8e936-8b01-416c-9187-a4c2e62c4222.docx&Inline=true"
+      },
+      {
+       "DataDocumento": "2019-03-14",
+       "TipoDocumento": "Parecer",
+       "TituloDocumento": "parecer da CAOTDPLH",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e50545338784d554e4254315245554578494c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764e3249345932493459546774596d56685a5330304e475a6b4c546c685a5445744f5749354d6d497a4d6d566d4e7a426b4c6e426b5a673d3d&fich=7b8cb8a8-beae-44fd-9ae1-9b92b32ef70d.pdf&Inline=true"
+      }
+     ],
      "GpAgendamentoPlenario": null,
      "IdComissao": "4534",
      "Legislatura": null,
@@ -392,7 +405,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a63794e7a41305a6a466b4c54566b4e7a6b744e444e6b4e4330354d4749344c5759304d4749784f44466a4e6a4e694e4335775a47593d&fich=72704f1d-5d79-43d4-90b8-f40b181c63b4.pdf&Inline=true",
+     "anexoNome": "Texto do Parecer"
+    }
+   ],
    "CodigoFase": "174",
    "Comissao": null,
    "DataFase": "2018-12-14",
@@ -1167,7 +1185,14 @@
      "DatafimApreciacaoPublica": null,
      "DatainicioApreciacaoPublica": null,
      "DistribuicaoSubcomissao": null,
-     "Documentos": null,
+     "Documentos": [
+      {
+       "DataDocumento": "2019-05-08",
+       "TipoDocumento": "Texto final",
+       "TituloDocumento": "Texto Final, Relatório",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e50545338784d554e4254315245554578494c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764d546733597a4a6d4e5445745a5463345a4330304e3259304c54686d4e6a4d744f54526c5a5755785a4455354d7a4e6a4c6e426b5a673d3d&fich=187c2f51-e78d-47f4-8f63-94eee1d5933c.pdf&Inline=true"
+      }
+     ],
      "GpAgendamentoPlenario": null,
      "IdComissao": "4534",
      "Legislatura": null,
@@ -1356,7 +1381,14 @@
      "DatafimApreciacaoPublica": null,
      "DatainicioApreciacaoPublica": null,
      "DistribuicaoSubcomissao": null,
-     "Documentos": null,
+     "Documentos": [
+      {
+       "DataDocumento": "2019-05-29",
+       "TipoDocumento": "Redacção final",
+       "TituloDocumento": "Informação DAPLEN PJL 1026, 1068 e 1084/XIII - aprovada",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e50545338784d554e4254315245554578494c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764d5463334e7a45324e5745744f44566d4e6930304d54426b4c5746685a5755745a5463784f44426c4f474d775a6a4e694c6e426b5a673d3d&fich=1777165a-85f6-410d-aaee-e7180e8c0f3b.pdf&Inline=true"
+      }
+     ],
      "GpAgendamentoPlenario": null,
      "IdComissao": "4534",
      "Legislatura": null,

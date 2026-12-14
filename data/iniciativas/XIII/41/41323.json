@@ -65,7 +65,24 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c324a6c4d4467344e475a694c5441334d5755744e475534596930354d6d4a684c544d324e7a457a4d6a4a6b59575a6a4d4335775a47593d&fich=be0884fb-071e-4e8b-92ba-3671322dafc0.pdf&Inline=true",
+     "anexoNome": "Nota de admissibilidade"
+    },
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a426d4e7a59344e7a49354c54646d4f5745744e44686a4f4330344d7a4e6c4c5467774e6d553559545a6c596d4e694d6935775a47593d&fich=0f768729-7f9a-48c8-833e-806e9a6ebcb2.pdf&Inline=true",
+     "anexoNome": "Despanho n.º 49/XIII - PAR"
+    },
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c32526d5a6a6c695a6a64694c546b304d7a67744e4749345a6930354d7a4d344c5745334e4759774d6d5933596a51344d7935775a47593d&fich=dff9bf7b-9438-4b8f-9338-a74f02f7b483.pdf&Inline=true",
+     "anexoNome": "Parecer da CACDLG"
+    },
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c324a6c4e54637a5a4451334c5451774e3249744e475a684f4331684d4445784c546b33597a5a684e7a51334e5459785a6935775a47593d&fich=be573d47-407b-4fa8-a011-97c6a747561f.pdf&Inline=true",
+     "anexoNome": "Despacho n.º 51/XIII - PAR"
+    }
+   ],
    "CodigoFase": "10",
    "Comissao": null,
    "DataFase": "2017-05-03",
@@ -430,7 +447,14 @@
      "DatafimApreciacaoPublica": null,
      "DatainicioApreciacaoPublica": null,
      "DistribuicaoSubcomissao": null,
-     "Documentos": null,
+     "Documentos": [
+      {
+       "DataDocumento": "2018-01-10",
+       "TipoDocumento": "Redacção final",
+       "TituloDocumento": "Redação Final",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453387851304644524578484c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764e32497a4d6d59334d444d74596d4d794d7930305a6d49304c546c694e44597459574d784e6a6c684d5445784d6a497a4c6e426b5a673d3d&fich=7b32f703-bc23-4fb4-9b46-ac169a111223.pdf&Inline=true"
+      }
+     ],
      "GpAgendamentoPlenario": null,
      "IdComissao": "4524",
      "Legislatura": null,

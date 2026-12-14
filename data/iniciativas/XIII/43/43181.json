@@ -1,7 +1,12 @@
 {
  "DataFimleg": "2019-10-24",
  "DataInicioleg": "2018-09-15",
- "IniAnexos": null,
+ "IniAnexos": [
+  {
+   "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c324e6c4f57526d4d6a41354c5455334f4467744e446331597931695957457a4c5449354d4459314e5759795a475130597935775a47593d&fich=ce9df209-5788-475c-baa3-290655f2dd4c.pdf&Inline=true",
+   "anexoNome": "A.I.G."
+  }
+ ],
  "IniAutorDeputados": [
   {
    "GP": "PAN",
@@ -2176,7 +2181,20 @@
      "DatafimApreciacaoPublica": null,
      "DatainicioApreciacaoPublica": null,
      "DistribuicaoSubcomissao": null,
-     "Documentos": null,
+     "Documentos": [
+      {
+       "DataDocumento": "2019-05-29",
+       "TipoDocumento": "Redacção final",
+       "TituloDocumento": "Redação Final da 9.ª CS",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453383551314d765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e68627938314d32566a595441335a69316d4d4755314c54526c4d7a6b74595467774e5330334e7a5668595452694f44426a4d4463756347526d&fich=53eca07f-f0e5-4e39-a805-775aa4b80c07.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2019-06-05",
+       "TipoDocumento": "Redacção final",
+       "TituloDocumento": "Redação Final da 9.ª CS",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453383551314d765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e686279396b59324e694e7a593459693032593251324c545131597a4974595451344e4330345a6a5a694e5451354d6d59324f4451756347526d&fich=dccb768b-6cd6-45c2-a484-8f6b5492f684.pdf&Inline=true"
+      }
+     ],
      "GpAgendamentoPlenario": null,
      "IdComissao": "4532",
      "Legislatura": null,
@@ -2355,7 +2373,7 @@
  ],
  "IniId": "43181",
  "IniLeg": "XIII",
- "IniLinkTexto": "",
+ "IniLinkTexto": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c324933596a426b4e7a51314c546b315a5441744e4756695a5331684d4451354c574d34595467345a4464684d6a55334d43356b62324d3d&fich=b7b0d745-95e0-4ebe-a049-c8a88d7a2570.doc&Inline=true",
  "IniNr": "1033",
  "IniObs": null,
  "IniSel": "4",

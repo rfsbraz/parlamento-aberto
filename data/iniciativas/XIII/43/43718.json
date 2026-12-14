@@ -1,7 +1,28 @@
 {
  "DataFimleg": "2019-10-24",
  "DataInicioleg": "2018-09-15",
- "IniAnexos": null,
+ "IniAnexos": [
+  {
+   "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c3259775a6a55784d7a4d344c5463344d6a41744e47566b59533035596a59354c5459304f4459355a6a55354e324d33597935775a47593d&fich=f0f51338-7820-4eda-9b69-64869f597c7c.pdf&Inline=true",
+   "anexoNome": "A.I.G."
+  },
+  {
+   "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a41784f4459304e4467784c5459335a4749744e4451775a5331684e4745774c5759304f5442684e4756685a6d4e6a4d7935775a47593d&fich=01864481-67db-440e-a4a0-f490a4eafcc3.pdf&Inline=true",
+   "anexoNome": "Parecer OE"
+  },
+  {
+   "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a5668595463304f544d794c5449785a4749744e445a6d5a4331684e47566d4c5449304f5459334d4759334f4745355a5335775a47593d&fich=5aa74932-21db-46fd-a4ef-249670f78a9e.pdf&Inline=true",
+   "anexoNome": "Ofício"
+  },
+  {
+   "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a56694e5749354d4745784c544a6a4d6a49744e445179597930345a5463794c5752694f474a6d596d49325a6a63304d6935775a47593d&fich=5b5b90a1-2c22-442c-8e72-db8bfbb6f742.pdf&Inline=true",
+   "anexoNome": "Parecer CSTAF"
+  },
+  {
+   "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a497a5a546778596a64694c5759324d444d744e44566a4d4331684d7a59314c546868597a526c5a5467335a5467334e5335775a47593d&fich=23e81b7b-f603-45c0-a365-8ac4ee87e875.pdf&Inline=true",
+   "anexoNome": "Parecer PGR"
+  }
+ ],
  "IniAutorDeputados": null,
  "IniAutorGruposParlamentares": null,
  "IniAutorOutros": {
@@ -126,7 +147,44 @@
      "DatafimApreciacaoPublica": "2019-06-28",
      "DatainicioApreciacaoPublica": "2019-06-08",
      "DistribuicaoSubcomissao": null,
-     "Documentos": null,
+     "Documentos": [
+      {
+       "DataDocumento": "2019-07-04",
+       "TipoDocumento": "Pareceres AP",
+       "TituloDocumento": "Contributo - Prof.º J. Pinto da Costa - Professor Catedrático de Medicina Legal ",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453387851304644524578484c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764d6a63345a446b304f5749744e4467334e4330304e7a4e6a4c5745794d7a55745a6a6b785a54566c593249325a54686b4c6e426b5a673d3d&fich=278d949b-4874-473c-a235-f91e5ecb6e8d.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2019-06-25",
+       "TipoDocumento": "Informação",
+       "TituloDocumento": "Informação - Conselho Superior dos Tribunais Administrativos e Fiscais",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453387851304644524578484c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764f5749354d545a6b5a6d4d744e5752694f4330304d6a51334c5467784d4745745a4759774f44646b4d7a49304f4745344c6e426b5a673d3d&fich=9b916dfc-5db8-4247-810a-df087d3248a8.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2019-07-05",
+       "TipoDocumento": "Pareceres AP",
+       "TituloDocumento": "Parecer - Conselho Superior da Magistratura",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453387851304644524578484c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764e5755324d475a6d596a55744d6d59794e4330304e5455334c54677a596a41745a4745324d544e6b5a44686a4d5751794c6e426b5a673d3d&fich=5e60ffb5-2f24-4557-83b0-da613dd8c1d2.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2019-06-14",
+       "TipoDocumento": "Pareceres AP",
+       "TituloDocumento": "Parecer - Ordem dos Enfermeiros",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453387851304644524578484c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764f475933597a4e6c4f4751744e54526b4d5330304e544e6d4c57457a4e5463744f474a6b4f4749314d54466d4e474a6b4c6e426b5a673d3d&fich=8f7c3e8d-54d1-453f-a357-8bd8b511f4bd.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2019-06-27",
+       "TipoDocumento": "Pareceres AP",
+       "TituloDocumento": "Parecer - Ordem dos Médicos",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453387851304644524578484c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764d7a413259546b354e7a51744e6d52694e7930304d574e6c4c5467354e3259744f444d334d6a56694d544a6c5a6d4d774c6e426b5a673d3d&fich=306a9974-6db7-41ce-897f-83725b12efc0.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2019-07-03",
+       "TipoDocumento": "Parecer",
+       "TituloDocumento": "Parecer e Nota Técnica CACDLG",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453387851304644524578484c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764e5467354f44466b5a5745744f475a695a5330304d7a4e6d4c57493559545974596d4d775a5755314d6a4268596a67334c6e426b5a673d3d&fich=58981dea-8fbe-433f-b9a6-bc0ee520ab87.pdf&Inline=true"
+      }
+     ],
      "GpAgendamentoPlenario": null,
      "IdComissao": "4524",
      "Legislatura": null,
@@ -780,7 +838,14 @@
      "DatafimApreciacaoPublica": null,
      "DatainicioApreciacaoPublica": null,
      "DistribuicaoSubcomissao": null,
-     "Documentos": null,
+     "Documentos": [
+      {
+       "DataDocumento": "2019-07-16",
+       "TipoDocumento": "Informação",
+       "TituloDocumento": "Ofício 1.ª-CACDLG - Conclusão da apreciação",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453387851304644524578484c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738765a5746684e6d5a69593259744d7a68685a5330304e474e684c546c69595467745a574979597a5a684d6d457a4d7a45354c6e426b5a673d3d&fich=eaa6fbcf-38ae-44ca-9ba8-eb2c6a2a3319.pdf&Inline=true"
+      }
+     ],
      "GpAgendamentoPlenario": null,
      "IdComissao": "4524",
      "Legislatura": null,
@@ -857,7 +922,7 @@
  ],
  "IniId": "43718",
  "IniLeg": "XIII",
- "IniLinkTexto": "",
+ "IniLinkTexto": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c3251315a575a6a5a4755324c5749314d5445744e4759334e6931684e32466a4c5449314f4459794d5456684d474e695a69356b62324d3d&fich=d5efcde6-b511-4f76-a7ac-2586215a0cbf.doc&Inline=true",
  "IniNr": "200",
  "IniObs": null,
  "IniSel": "4",

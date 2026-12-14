@@ -1,7 +1,20 @@
 {
  "DataFimleg": "2019-10-24",
  "DataInicioleg": "2018-09-15",
- "IniAnexos": null,
+ "IniAnexos": [
+  {
+   "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a646d5954417a5a5749784c544d32596d4d744e4456684f5331684e7a59314c574978596d466c4d32466d4e4745795a53356b62324e34&fich=7fa03eb1-36bc-45a9-a765-b1bae3af4a2e.docx&Inline=true",
+   "anexoNome": "Versão Estónia"
+  },
+  {
+   "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a566a4d6a63304f4755314c544d325a6a41744e4746695a693169595455354c57466d4e6a45324e445a6c4e44566c5969356b62324d3d&fich=5c2748e5-36f0-4abf-ba59-af61646e45eb.doc&Inline=true",
+   "anexoNome": "Versão Inglesa"
+  },
+  {
+   "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a453159324d784e5755784c544e6b4f546b744e4755314d5330354d3249314c54466c5954466d4f544e6b4d7a41775969356b62324d3d&fich=15cc15e1-3d99-4e51-93b5-1ea1f93d300b.doc&Inline=true",
+   "anexoNome": "Versão Portuguesa"
+  }
+ ],
  "IniAutorDeputados": null,
  "IniAutorGruposParlamentares": null,
  "IniAutorOutros": {
@@ -126,7 +139,14 @@
      "DatafimApreciacaoPublica": null,
      "DatainicioApreciacaoPublica": null,
      "DistribuicaoSubcomissao": null,
-     "Documentos": null,
+     "Documentos": [
+      {
+       "DataDocumento": "2019-01-16",
+       "TipoDocumento": "Parecer",
+       "TituloDocumento": "Parecer da Comissão de Negócios Estrangeiros e Comunidades Portuguesas",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453387951303546513141765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e6862793879596d4d33595455314e7930784e444a6b4c545268593251744f446332597930305a444d314d325a6d4d5445344e3259756347526d&fich=2bc7a557-142d-4acd-876c-4d353ff1187f.pdf&Inline=true"
+      }
+     ],
      "GpAgendamentoPlenario": null,
      "IdComissao": "4525",
      "Legislatura": null,
@@ -663,7 +683,7 @@
  ],
  "IniId": "43161",
  "IniLeg": "XIII",
- "IniLinkTexto": "",
+ "IniLinkTexto": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a67354f4745324e6d566c4c545132597a63744e4467314e7930354f4445794c5751314d7a4d345a6a52695a4441314f43356b62324e34&fich=898a66ee-46c7-4857-9812-d5338f4bd058.docx&Inline=true",
  "IniNr": "81",
  "IniObs": null,
  "IniSel": "4",

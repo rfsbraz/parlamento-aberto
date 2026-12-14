@@ -123,7 +123,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a41774e7a4a6a5a6a49344c5459774e6a4d744e474578595331695a474e6d4c5463784e7a6c6b596a41794f444d7a4d7935775a47593d&fich=0072cf28-6063-4a1a-bdcf-7179db028333.pdf&Inline=true",
+     "anexoNome": "Nota de admissibilidade"
+    }
+   ],
    "CodigoFase": "10",
    "Comissao": null,
    "DataFase": "2017-04-12",
@@ -257,7 +262,20 @@
      "DatafimApreciacaoPublica": null,
      "DatainicioApreciacaoPublica": null,
      "DistribuicaoSubcomissao": null,
-     "Documentos": null,
+     "Documentos": [
+      {
+       "DataDocumento": "2017-05-05",
+       "TipoDocumento": "Nota técnica",
+       "TituloDocumento": "Nota Técnica",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e50545338784d554e4254315245554578494c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764e4749344e4749325a6a5174596d59305a4330305a544d304c574930593259745a546b344d545933595459354d7a4d334c6d52765933673d&fich=4b84b6f4-bf4d-4e34-b4cf-e98167a69337.docx&Inline=true"
+      },
+      {
+       "DataDocumento": "2017-05-05",
+       "TipoDocumento": "Parecer",
+       "TituloDocumento": "Parecer da CAOTDPLH",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e50545338784d554e4254315245554578494c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764d6a4e684e6a55775a5749745a4756694e6930304f4759344c54686c596d49744d5451774d6a55784f4451354d7a4a694c6e52705a673d3d&fich=23a650eb-deb6-48f8-8ebb-14025184932b.tif&Inline=true"
+      }
+     ],
      "GpAgendamentoPlenario": null,
      "IdComissao": "4534",
      "Legislatura": null,

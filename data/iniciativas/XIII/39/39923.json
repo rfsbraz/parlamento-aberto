@@ -1,0 +1,930 @@
+{
+ "DataFimleg": "2016-09-14",
+ "DataInicioleg": "2015-10-23",
+ "IniAnexos": null,
+ "IniAutorDeputados": [
+  {
+   "GP": "PCP",
+   "idCadastro": "3934",
+   "nome": "João Ramos"
+  },
+  {
+   "GP": "PCP",
+   "idCadastro": "1715",
+   "nome": "Bruno Dias"
+  },
+  {
+   "GP": "PCP",
+   "idCadastro": "4197",
+   "nome": "Paula Santos"
+  },
+  {
+   "GP": "PCP",
+   "idCadastro": "2234",
+   "nome": "João Oliveira"
+  },
+  {
+   "GP": "PCP",
+   "idCadastro": "4297",
+   "nome": "Carla Cruz"
+  },
+  {
+   "GP": "PCP",
+   "idCadastro": "2069",
+   "nome": "Jorge Machado"
+  },
+  {
+   "GP": "PCP",
+   "idCadastro": "5705",
+   "nome": "Ana Mesquita"
+  },
+  {
+   "GP": "PCP",
+   "idCadastro": "4623",
+   "nome": "Diana Ferreira"
+  },
+  {
+   "GP": "PCP",
+   "idCadastro": "4471",
+   "nome": "Paulo Sá"
+  }
+ ],
+ "IniAutorGruposParlamentares": [
+  {
+   "GP": "PCP"
+  }
+ ],
+ "IniAutorOutros": {
+  "iniAutorComissao": null,
+  "nome": "Grupos Parlamentares",
+  "sigla": "G"
+ },
+ "IniDescTipo": "Projeto de Resolução",
+ "IniEpigrafe": null,
+ "IniEventos": [
+  {
+   "ActId": null,
+   "ActividadesConjuntas": null,
+   "AnexosFase": null,
+   "CodigoFase": "10",
+   "Comissao": null,
+   "DataFase": "2015-12-23",
+   "EvtId": "1",
+   "Fase": "Entrada",
+   "IniciativasConjuntas": null,
+   "Intervencoesdebates": null,
+   "Links": null,
+   "ObsFase": null,
+   "OevId": "312172",
+   "OevTextId": null,
+   "PcpublicasConjuntas": null,
+   "PeticoesConjuntas": null,
+   "PublicacaoFase": null,
+   "RecursoDeputados": null,
+   "RecursoGP": null,
+   "TextosAprovados": null,
+   "Votacao": null
+  },
+  {
+   "ActId": null,
+   "ActividadesConjuntas": null,
+   "AnexosFase": null,
+   "CodigoFase": "50",
+   "Comissao": null,
+   "DataFase": "2015-12-28",
+   "EvtId": "51",
+   "Fase": "Publicação",
+   "IniciativasConjuntas": null,
+   "Intervencoesdebates": null,
+   "Links": null,
+   "ObsFase": null,
+   "OevId": "312276",
+   "OevTextId": null,
+   "PcpublicasConjuntas": null,
+   "PeticoesConjuntas": null,
+   "PublicacaoFase": [
+    {
+     "URLDiario": "https://debates.parlamento.pt/catalogo/r3/dar/s2a/13/01/023/2015-12-28/34?pgs=34-36&org=PLC",
+     "debateDtReu": null,
+     "idAct": null,
+     "idDeb": null,
+     "idInt": null,
+     "idPag": "756243",
+     "obs": null,
+     "pag": [
+      "34-36"
+     ],
+     "pagFinalDiarioSupl": null,
+     "pubLeg": "XIII",
+     "pubNr": "23",
+     "pubSL": "1",
+     "pubTipo": "DAR II série A",
+     "pubTp": "A",
+     "pubdt": "2015-12-28",
+     "supl": null
+    }
+   ],
+   "RecursoDeputados": null,
+   "RecursoGP": null,
+   "TextosAprovados": null,
+   "Votacao": null
+  },
+  {
+   "ActId": null,
+   "ActividadesConjuntas": null,
+   "AnexosFase": null,
+   "CodigoFase": "20",
+   "Comissao": null,
+   "DataFase": "2015-12-29",
+   "EvtId": "2",
+   "Fase": "Admissão",
+   "IniciativasConjuntas": null,
+   "Intervencoesdebates": null,
+   "Links": null,
+   "ObsFase": null,
+   "OevId": "312198",
+   "OevTextId": null,
+   "PcpublicasConjuntas": null,
+   "PeticoesConjuntas": null,
+   "PublicacaoFase": null,
+   "RecursoDeputados": null,
+   "RecursoGP": null,
+   "TextosAprovados": null,
+   "Votacao": null
+  },
+  {
+   "ActId": null,
+   "ActividadesConjuntas": null,
+   "AnexosFase": null,
+   "CodigoFase": "21",
+   "Comissao": null,
+   "DataFase": "2016-01-06",
+   "EvtId": "3",
+   "Fase": "Anúncio",
+   "IniciativasConjuntas": null,
+   "Intervencoesdebates": null,
+   "Links": null,
+   "ObsFase": null,
+   "OevId": "312315",
+   "OevTextId": null,
+   "PcpublicasConjuntas": null,
+   "PeticoesConjuntas": null,
+   "PublicacaoFase": null,
+   "RecursoDeputados": null,
+   "RecursoGP": null,
+   "TextosAprovados": null,
+   "Votacao": null
+  },
+  {
+   "ActId": "10947",
+   "ActividadesConjuntas": null,
+   "AnexosFase": null,
+   "CodigoFase": "243",
+   "Comissao": null,
+   "DataFase": "2016-01-07",
+   "EvtId": "64",
+   "Fase": "Apreciação",
+   "IniciativasConjuntas": [
+    {
+     "autor": "PSD, CDS-PP",
+     "dataEntrada": null,
+     "descTipo": "Projeto de Resolução",
+     "id": "39841",
+     "leg": "XIII",
+     "nr": "18",
+     "publicacao": [
+      {
+       "URLDiario": "https://debates.parlamento.pt/catalogo/r3/dar/01/13/01/022/2016-01-08/22?pgs=22-28&org=PLC",
+       "debateDtReu": null,
+       "idAct": null,
+       "idDeb": null,
+       "idInt": null,
+       "idPag": "2118",
+       "obs": null,
+       "pag": [
+        "22-28"
+       ],
+       "pagFinalDiarioSupl": null,
+       "pubLeg": "XIII",
+       "pubNr": "22",
+       "pubSL": "1",
+       "pubTipo": "DAR I série",
+       "pubTp": "D",
+       "pubdt": "2016-01-08",
+       "supl": null
+      },
+      {
+       "URLDiario": "https://debates.parlamento.pt/catalogo/r3/dar/01/13/01/022/2016-01-08/22?pgs=22-28&org=PLC",
+       "debateDtReu": null,
+       "idAct": null,
+       "idDeb": null,
+       "idInt": null,
+       "idPag": "2118",
+       "obs": null,
+       "pag": [
+        "22-28"
+       ],
+       "pagFinalDiarioSupl": null,
+       "pubLeg": "XIII",
+       "pubNr": "22",
+       "pubSL": "1",
+       "pubTipo": "DAR I série",
+       "pubTp": "D",
+       "pubdt": "2016-01-08",
+       "supl": null
+      }
+     ],
+     "sel": "1",
+     "tipo": "R",
+     "titulo": "Recomenda ao Governo a defesa de medidas comunitárias adicionais para a Bovinicultura de leite"
+    },
+    {
+     "autor": "BE",
+     "dataEntrada": null,
+     "descTipo": "Projeto de Resolução",
+     "id": "39917",
+     "leg": "XIII",
+     "nr": "57",
+     "publicacao": [
+      {
+       "URLDiario": "https://debates.parlamento.pt/catalogo/r3/dar/01/13/01/022/2016-01-08/22?pgs=22-28&org=PLC",
+       "debateDtReu": null,
+       "idAct": null,
+       "idDeb": null,
+       "idInt": null,
+       "idPag": "2118",
+       "obs": null,
+       "pag": [
+        "22-28"
+       ],
+       "pagFinalDiarioSupl": null,
+       "pubLeg": "XIII",
+       "pubNr": "22",
+       "pubSL": "1",
+       "pubTipo": "DAR I série",
+       "pubTp": "D",
+       "pubdt": "2016-01-08",
+       "supl": null
+      },
+      {
+       "URLDiario": "https://debates.parlamento.pt/catalogo/r3/dar/01/13/01/022/2016-01-08/22?pgs=22-28&org=PLC",
+       "debateDtReu": null,
+       "idAct": null,
+       "idDeb": null,
+       "idInt": null,
+       "idPag": "2118",
+       "obs": null,
+       "pag": [
+        "22-28"
+       ],
+       "pagFinalDiarioSupl": null,
+       "pubLeg": "XIII",
+       "pubNr": "22",
+       "pubSL": "1",
+       "pubTipo": "DAR I série",
+       "pubTp": "D",
+       "pubdt": "2016-01-08",
+       "supl": null
+      }
+     ],
+     "sel": "1",
+     "tipo": "R",
+     "titulo": "Recomenda a adoção de iniciativas urgentes para a defesa e sustentabilidade do setor leiteiro nacional na sequência do fim do regime de quotas leiteiras na União Europeia"
+    }
+   ],
+   "Intervencoesdebates": [
+    {
+     "dataReuniaoPlenaria": "2016-01-07",
+     "oradores": [
+      {
+       "convidados": {
+        "cargo": null,
+        "honra": null,
+        "nome": null,
+        "pais": null
+       },
+       "deputadosOradores": [
+        {
+         "GP": "PSD",
+         "idCadastro": "6148",
+         "nome": "António Ventura"
+        }
+       ],
+       "faseDebate": null,
+       "faseSessao": "P",
+       "horaInicio": "15:04",
+       "horaTermo": "17:47",
+       "linkVideo": [
+        {
+         "link": "http://av.parlamento.pt/asx.aspx?id=20160107pln&url=l13/sl1/a2016/m01/&tI=01:21:56:314&drc=00:03:07:009"
+        },
+        {
+         "link": "http://av.parlamento.pt/asx.aspx?id=20160107pln&url=l13/sl1/a2016/m01/&tI=01:48:00:095&drc=00:02:18:166"
+        }
+       ],
+       "membrosGoverno": {
+        "cargo": null,
+        "governo": null,
+        "nome": null
+       },
+       "publicacao": [
+        {
+         "URLDiario": "https://debates.parlamento.pt/catalogo/r3/dar/01/13/01/022/2016-01-08/22?pgs=22-23,27-28&org=PLC",
+         "debateDtReu": null,
+         "idAct": null,
+         "idDeb": null,
+         "idInt": "200535",
+         "idPag": null,
+         "obs": null,
+         "pag": [
+          "22-23",
+          "27-28"
+         ],
+         "pagFinalDiarioSupl": null,
+         "pubLeg": "XIII",
+         "pubNr": "22",
+         "pubSL": "1",
+         "pubTipo": "DAR I série",
+         "pubTp": "D",
+         "pubdt": "2016-01-08",
+         "supl": null
+        }
+       ],
+       "sumario": "Recomenda ao Governo a defesa de medidas comunitárias adicionais para a bovinicultura de leite; Recomenda a adoção de iniciativas urgentes para a defesa e sustentabilidade do setor leiteiro nacional na sequência do fim do regime de quotas leiteiras na União Europeia; Recomenda a promoção de medidas de defesa da produção leiteira nacional.",
+       "teor": null
+      },
+      {
+       "convidados": {
+        "cargo": null,
+        "honra": null,
+        "nome": null,
+        "pais": null
+       },
+       "deputadosOradores": [
+        {
+         "GP": "BE",
+         "idCadastro": "839",
+         "nome": "Pedro Soares"
+        }
+       ],
+       "faseDebate": null,
+       "faseSessao": "P",
+       "horaInicio": "15:04",
+       "horaTermo": "17:47",
+       "linkVideo": [
+        {
+         "link": "http://av.parlamento.pt/asx.aspx?id=20160107pln&url=l13/sl1/a2016/m01/&tI=01:25:11:800&drc=00:04:39:313"
+        }
+       ],
+       "membrosGoverno": {
+        "cargo": null,
+        "governo": null,
+        "nome": null
+       },
+       "publicacao": [
+        {
+         "URLDiario": "https://debates.parlamento.pt/catalogo/r3/dar/01/13/01/022/2016-01-08/23?pgs=23&org=PLC",
+         "debateDtReu": null,
+         "idAct": null,
+         "idDeb": null,
+         "idInt": "200536",
+         "idPag": null,
+         "obs": null,
+         "pag": [
+          "23-23"
+         ],
+         "pagFinalDiarioSupl": null,
+         "pubLeg": "XIII",
+         "pubNr": "22",
+         "pubSL": "1",
+         "pubTipo": "DAR I série",
+         "pubTp": "D",
+         "pubdt": "2016-01-08",
+         "supl": null
+        }
+       ],
+       "sumario": "Recomenda ao Governo a defesa de medidas comunitárias adicionais para a bovinicultura de leite; Recomenda a adoção de iniciativas urgentes para a defesa e sustentabilidade do setor leiteiro nacional na sequência do fim do regime de quotas leiteiras na União Europeia; Recomenda a promoção de medidas de defesa da produção leiteira nacional.",
+       "teor": null
+      },
+      {
+       "convidados": {
+        "cargo": null,
+        "honra": null,
+        "nome": null,
+        "pais": null
+       },
+       "deputadosOradores": [
+        {
+         "GP": "PCP",
+         "idCadastro": "3934",
+         "nome": "João Ramos"
+        }
+       ],
+       "faseDebate": null,
+       "faseSessao": "P",
+       "horaInicio": "15:04",
+       "horaTermo": "17:47",
+       "linkVideo": [
+        {
+         "link": "http://av.parlamento.pt/asx.aspx?id=20160107pln&url=l13/sl1/a2016/m01/&tI=01:29:55:385&drc=00:04:47:324"
+        }
+       ],
+       "membrosGoverno": {
+        "cargo": null,
+        "governo": null,
+        "nome": null
+       },
+       "publicacao": [
+        {
+         "URLDiario": "https://debates.parlamento.pt/catalogo/r3/dar/01/13/01/022/2016-01-08/23?pgs=23-24&org=PLC",
+         "debateDtReu": null,
+         "idAct": null,
+         "idDeb": null,
+         "idInt": "200537",
+         "idPag": null,
+         "obs": null,
+         "pag": [
+          "23-24"
+         ],
+         "pagFinalDiarioSupl": null,
+         "pubLeg": "XIII",
+         "pubNr": "22",
+         "pubSL": "1",
+         "pubTipo": "DAR I série",
+         "pubTp": "D",
+         "pubdt": "2016-01-08",
+         "supl": null
+        }
+       ],
+       "sumario": "Recomenda ao Governo a defesa de medidas comunitárias adicionais para a bovinicultura de leite; Recomenda a adoção de iniciativas urgentes para a defesa e sustentabilidade do setor leiteiro nacional na sequência do fim do regime de quotas leiteiras na União Europeia; Recomenda a promoção de medidas de defesa da produção leiteira nacional.",
+       "teor": null
+      },
+      {
+       "convidados": {
+        "cargo": null,
+        "honra": null,
+        "nome": null,
+        "pais": null
+       },
+       "deputadosOradores": [
+        {
+         "GP": "PAN",
+         "idCadastro": "5777",
+         "nome": "André Silva"
+        }
+       ],
+       "faseDebate": null,
+       "faseSessao": "P",
+       "horaInicio": "15:04",
+       "horaTermo": "17:47",
+       "linkVideo": [
+        {
+         "link": "http://av.parlamento.pt/asx.aspx?id=20160107pln&url=l13/sl1/a2016/m01/&tI=01:34:49:119&drc=00:01:37:127"
+        }
+       ],
+       "membrosGoverno": {
+        "cargo": null,
+        "governo": null,
+        "nome": null
+       },
+       "publicacao": [
+        {
+         "URLDiario": "https://debates.parlamento.pt/catalogo/r3/dar/01/13/01/022/2016-01-08/24?pgs=24-25&org=PLC",
+         "debateDtReu": null,
+         "idAct": null,
+         "idDeb": null,
+         "idInt": "200538",
+         "idPag": null,
+         "obs": null,
+         "pag": [
+          "24-25"
+         ],
+         "pagFinalDiarioSupl": null,
+         "pubLeg": "XIII",
+         "pubNr": "22",
+         "pubSL": "1",
+         "pubTipo": "DAR I série",
+         "pubTp": "D",
+         "pubdt": "2016-01-08",
+         "supl": null
+        }
+       ],
+       "sumario": "Recomenda ao Governo a defesa de medidas comunitárias adicionais para a bovinicultura de leite; Recomenda a adoção de iniciativas urgentes para a defesa e sustentabilidade do setor leiteiro nacional na sequência do fim do regime de quotas leiteiras na União Europeia; Recomenda a promoção de medidas de defesa da produção leiteira nacional.",
+       "teor": null
+      },
+      {
+       "convidados": {
+        "cargo": null,
+        "honra": null,
+        "nome": null,
+        "pais": null
+       },
+       "deputadosOradores": [
+        {
+         "GP": "PS",
+         "idCadastro": "6158",
+         "nome": "João Azevedo Castro"
+        }
+       ],
+       "faseDebate": null,
+       "faseSessao": "P",
+       "horaInicio": "15:04",
+       "horaTermo": "17:47",
+       "linkVideo": [
+        {
+         "link": "http://av.parlamento.pt/asx.aspx?id=20160107pln&url=l13/sl1/a2016/m01/&tI=01:36:37:975&drc=00:03:22:799"
+        }
+       ],
+       "membrosGoverno": {
+        "cargo": null,
+        "governo": null,
+        "nome": null
+       },
+       "publicacao": [
+        {
+         "URLDiario": "https://debates.parlamento.pt/catalogo/r3/dar/01/13/01/022/2016-01-08/25?pgs=25-26&org=PLC",
+         "debateDtReu": null,
+         "idAct": null,
+         "idDeb": null,
+         "idInt": "200539",
+         "idPag": null,
+         "obs": null,
+         "pag": [
+          "25-26"
+         ],
+         "pagFinalDiarioSupl": null,
+         "pubLeg": "XIII",
+         "pubNr": "22",
+         "pubSL": "1",
+         "pubTipo": "DAR I série",
+         "pubTp": "D",
+         "pubdt": "2016-01-08",
+         "supl": null
+        }
+       ],
+       "sumario": "Recomenda ao Governo a defesa de medidas comunitárias adicionais para a bovinicultura de leite; Recomenda a adoção de iniciativas urgentes para a defesa e sustentabilidade do setor leiteiro nacional na sequência do fim do regime de quotas leiteiras na União Europeia; Recomenda a promoção de medidas de defesa da produção leiteira nacional.",
+       "teor": null
+      },
+      {
+       "convidados": {
+        "cargo": null,
+        "honra": null,
+        "nome": null,
+        "pais": null
+       },
+       "deputadosOradores": [
+        {
+         "GP": "CDS-PP",
+         "idCadastro": "2167",
+         "nome": "Abel Baptista"
+        }
+       ],
+       "faseDebate": null,
+       "faseSessao": "P",
+       "horaInicio": "15:04",
+       "horaTermo": "17:47",
+       "linkVideo": [
+        {
+         "link": "http://av.parlamento.pt/asx.aspx?id=20160107pln&url=l13/sl1/a2016/m01/&tI=01:40:05:331&drc=00:04:39:283"
+        }
+       ],
+       "membrosGoverno": {
+        "cargo": null,
+        "governo": null,
+        "nome": null
+       },
+       "publicacao": [
+        {
+         "URLDiario": "https://debates.parlamento.pt/catalogo/r3/dar/01/13/01/022/2016-01-08/26?pgs=26&org=PLC",
+         "debateDtReu": null,
+         "idAct": null,
+         "idDeb": null,
+         "idInt": "200540",
+         "idPag": null,
+         "obs": null,
+         "pag": [
+          "26-26"
+         ],
+         "pagFinalDiarioSupl": null,
+         "pubLeg": "XIII",
+         "pubNr": "22",
+         "pubSL": "1",
+         "pubTipo": "DAR I série",
+         "pubTp": "D",
+         "pubdt": "2016-01-08",
+         "supl": null
+        }
+       ],
+       "sumario": "Recomenda ao Governo a defesa de medidas comunitárias adicionais para a bovinicultura de leite; Recomenda a adoção de iniciativas urgentes para a defesa e sustentabilidade do setor leiteiro nacional na sequência do fim do regime de quotas leiteiras na União Europeia; Recomenda a promoção de medidas de defesa da produção leiteira nacional.",
+       "teor": null
+      },
+      {
+       "convidados": {
+        "cargo": null,
+        "honra": null,
+        "nome": null,
+        "pais": null
+       },
+       "deputadosOradores": [
+        {
+         "GP": "PEV",
+         "idCadastro": "780",
+         "nome": "José Luís Ferreira"
+        }
+       ],
+       "faseDebate": null,
+       "faseSessao": "P",
+       "horaInicio": "15:04",
+       "horaTermo": "17:47",
+       "linkVideo": [
+        {
+         "link": "http://av.parlamento.pt/asx.aspx?id=20160107pln&url=l13/sl1/a2016/m01/&tI=01:44:50:740&drc=00:03:04:744"
+        }
+       ],
+       "membrosGoverno": {
+        "cargo": null,
+        "governo": null,
+        "nome": null
+       },
+       "publicacao": [
+        {
+         "URLDiario": "https://debates.parlamento.pt/catalogo/r3/dar/01/13/01/022/2016-01-08/27?pgs=27&org=PLC",
+         "debateDtReu": null,
+         "idAct": null,
+         "idDeb": null,
+         "idInt": "200541",
+         "idPag": null,
+         "obs": null,
+         "pag": [
+          "27-27"
+         ],
+         "pagFinalDiarioSupl": null,
+         "pubLeg": "XIII",
+         "pubNr": "22",
+         "pubSL": "1",
+         "pubTipo": "DAR I série",
+         "pubTp": "D",
+         "pubdt": "2016-01-08",
+         "supl": null
+        }
+       ],
+       "sumario": "Recomenda ao Governo a defesa de medidas comunitárias adicionais para a bovinicultura de leite; Recomenda a adoção de iniciativas urgentes para a defesa e sustentabilidade do setor leiteiro nacional na sequência do fim do regime de quotas leiteiras na União Europeia; Recomenda a promoção de medidas de defesa da produção leiteira nacional.",
+       "teor": null
+      },
+      {
+       "convidados": {
+        "cargo": null,
+        "honra": null,
+        "nome": null,
+        "pais": null
+       },
+       "deputadosOradores": [
+        {
+         "GP": "PCP",
+         "idCadastro": "3934",
+         "nome": "João Ramos"
+        }
+       ],
+       "faseDebate": null,
+       "faseSessao": "P",
+       "horaInicio": "15:04",
+       "horaTermo": "17:47",
+       "linkVideo": [
+        {
+         "link": "http://av.parlamento.pt/asx.aspx?id=20160107pln&url=l13/sl1/a2016/m01/&tI=01:50:22:515&drc=00:00:27:484"
+        }
+       ],
+       "membrosGoverno": {
+        "cargo": null,
+        "governo": null,
+        "nome": null
+       },
+       "publicacao": [
+        {
+         "URLDiario": "https://debates.parlamento.pt/catalogo/r3/dar/01/13/01/022/2016-01-08/28?pgs=28&org=PLC",
+         "debateDtReu": null,
+         "idAct": null,
+         "idDeb": null,
+         "idInt": "200542",
+         "idPag": null,
+         "obs": null,
+         "pag": [
+          "28-28"
+         ],
+         "pagFinalDiarioSupl": null,
+         "pubLeg": "XIII",
+         "pubNr": "22",
+         "pubSL": "1",
+         "pubTipo": "DAR I série",
+         "pubTp": "D",
+         "pubdt": "2016-01-08",
+         "supl": null
+        }
+       ],
+       "sumario": "Recomenda ao Governo a defesa de medidas comunitárias adicionais para a bovinicultura de leite; Recomenda a adoção de iniciativas urgentes para a defesa e sustentabilidade do setor leiteiro nacional na sequência do fim do regime de quotas leiteiras na União Europeia; Recomenda a promoção de medidas de defesa da produção leiteira nacional.",
+       "teor": null
+      }
+     ]
+    }
+   ],
+   "Links": null,
+   "ObsFase": null,
+   "OevId": "312245",
+   "OevTextId": null,
+   "PcpublicasConjuntas": null,
+   "PeticoesConjuntas": null,
+   "PublicacaoFase": [
+    {
+     "URLDiario": "https://debates.parlamento.pt/catalogo/r3/dar/01/13/01/022/2016-01-08/22?pgs=22-28&org=PLC",
+     "debateDtReu": null,
+     "idAct": null,
+     "idDeb": null,
+     "idInt": null,
+     "idPag": "757046",
+     "obs": null,
+     "pag": [
+      "22-28"
+     ],
+     "pagFinalDiarioSupl": null,
+     "pubLeg": "XIII",
+     "pubNr": "22",
+     "pubSL": "1",
+     "pubTipo": "DAR I série",
+     "pubTp": "D",
+     "pubdt": "2016-01-08",
+     "supl": null
+    }
+   ],
+   "RecursoDeputados": null,
+   "RecursoGP": null,
+   "TextosAprovados": null,
+   "Votacao": null
+  },
+  {
+   "ActId": null,
+   "ActividadesConjuntas": null,
+   "AnexosFase": null,
+   "CodigoFase": "335",
+   "Comissao": null,
+   "DataFase": "2016-01-08",
+   "EvtId": "73",
+   "Fase": "Votação Deliberação",
+   "IniciativasConjuntas": null,
+   "Intervencoesdebates": null,
+   "Links": null,
+   "ObsFase": null,
+   "OevId": "312432",
+   "OevTextId": null,
+   "PcpublicasConjuntas": null,
+   "PeticoesConjuntas": null,
+   "PublicacaoFase": [
+    {
+     "URLDiario": "https://debates.parlamento.pt/catalogo/r3/dar/01/13/01/023/2016-01-09/49?pgs=49&org=PLC",
+     "debateDtReu": null,
+     "idAct": null,
+     "idDeb": null,
+     "idInt": null,
+     "idPag": "757098",
+     "obs": null,
+     "pag": [
+      "49-49"
+     ],
+     "pagFinalDiarioSupl": null,
+     "pubLeg": "XIII",
+     "pubNr": "23",
+     "pubSL": "1",
+     "pubTipo": "DAR I série",
+     "pubTp": "D",
+     "pubdt": "2016-01-09",
+     "supl": null
+    }
+   ],
+   "RecursoDeputados": null,
+   "RecursoGP": null,
+   "TextosAprovados": null,
+   "Votacao": [
+    {
+     "ausencias": null,
+     "data": "2016-01-08",
+     "descricao": "Pontos 1, 3, 5 e 6",
+     "detalhe": "A Favor: <I>BE</I>, <I> PCP</I>, <I> PEV</I><BR>Contra:<I>PSD</I>, <I> PS</I>, <I> CDS-PP</I>, <I> PAN</I>",
+     "id": "71142",
+     "publicacao": null,
+     "resultado": "Rejeitado",
+     "reuniao": "23",
+     "tipoReuniao": "RP",
+     "unanime": null
+    },
+    {
+     "ausencias": null,
+     "data": "2016-01-08",
+     "descricao": "Pontos 2, 4 e 7",
+     "detalhe": "A Favor: <I>PS</I>, <I> BE</I>, <I> PCP</I>, <I> PEV</I><BR>Contra:<I>PSD</I>, <I> CDS-PP</I>, <I> PAN</I>",
+     "id": "71143",
+     "publicacao": null,
+     "resultado": "Aprovado",
+     "reuniao": "23",
+     "tipoReuniao": "RP",
+     "unanime": null
+    },
+    {
+     "ausencias": null,
+     "data": "2016-01-08",
+     "descricao": "Ponto 8",
+     "detalhe": "A Favor: <I>BE</I>, <I> PCP</I>, <I> PEV</I><BR>Contra:<I>PSD</I>, <I> CDS-PP</I>, <I> PAN</I><BR>Abstenção:<I>PS</I>",
+     "id": "71144",
+     "publicacao": null,
+     "resultado": "Rejeitado",
+     "reuniao": "23",
+     "tipoReuniao": "RP",
+     "unanime": null
+    }
+   ]
+  },
+  {
+   "ActId": null,
+   "ActividadesConjuntas": null,
+   "AnexosFase": null,
+   "CodigoFase": "360",
+   "Comissao": null,
+   "DataFase": "2016-01-13",
+   "EvtId": "57",
+   "Fase": "Resolução (Publicação DAR)",
+   "IniciativasConjuntas": null,
+   "Intervencoesdebates": null,
+   "Links": null,
+   "ObsFase": null,
+   "OevId": "312553",
+   "OevTextId": "19089",
+   "PcpublicasConjuntas": null,
+   "PeticoesConjuntas": null,
+   "PublicacaoFase": null,
+   "RecursoDeputados": null,
+   "RecursoGP": null,
+   "TextosAprovados": "19089",
+   "Votacao": null
+  },
+  {
+   "ActId": null,
+   "ActividadesConjuntas": null,
+   "AnexosFase": null,
+   "CodigoFase": "400",
+   "Comissao": null,
+   "DataFase": "2016-01-13",
+   "EvtId": "26",
+   "Fase": "Envio INCM",
+   "IniciativasConjuntas": null,
+   "Intervencoesdebates": null,
+   "Links": null,
+   "ObsFase": null,
+   "OevId": "312558",
+   "OevTextId": null,
+   "PcpublicasConjuntas": null,
+   "PeticoesConjuntas": null,
+   "PublicacaoFase": null,
+   "RecursoDeputados": null,
+   "RecursoGP": null,
+   "TextosAprovados": null,
+   "Votacao": null
+  },
+  {
+   "ActId": null,
+   "ActividadesConjuntas": null,
+   "AnexosFase": null,
+   "CodigoFase": "600",
+   "Comissao": null,
+   "DataFase": "2016-01-20",
+   "EvtId": "44",
+   "Fase": "Resolução da AR (Publicação DR)",
+   "IniciativasConjuntas": null,
+   "Intervencoesdebates": null,
+   "Links": null,
+   "ObsFase": null,
+   "OevId": "312734",
+   "OevTextId": "19099",
+   "PcpublicasConjuntas": null,
+   "PeticoesConjuntas": null,
+   "PublicacaoFase": null,
+   "RecursoDeputados": null,
+   "RecursoGP": null,
+   "TextosAprovados": "19099",
+   "Votacao": null
+  }
+ ],
+ "IniId": "39923",
+ "IniLeg": "XIII",
+ "IniLinkTexto": "",
+ "IniNr": "59",
+ "IniObs": null,
+ "IniSel": "1",
+ "IniTextoSubst": "NAO",
+ "IniTextoSubstCampo": null,
+ "IniTipo": "R",
+ "IniTitulo": "Recomenda a promoção de medidas de defesa da produção leiteira nacional",
+ "IniciativasEuropeias": null,
+ "IniciativasOrigem": null,
+ "IniciativasOriginadas": null,
+ "Links": null,
+ "Peticoes": null,
+ "PropostasAlteracao": null
+}

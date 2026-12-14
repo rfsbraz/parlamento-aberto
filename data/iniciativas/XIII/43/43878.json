@@ -114,7 +114,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a4a6c4f446b304f4756694c575a6c4f5463744e44686a5a5331695a6a466a4c5441785a44566c5a474d77596a5532597935775a47593d&fich=2e8948eb-fe97-48ce-bf1c-01d5edc0b56c.pdf&Inline=true",
+     "anexoNome": "Nota de Admissibilidade"
+    }
+   ],
    "CodigoFase": "10",
    "Comissao": null,
    "DataFase": "2019-06-26",
@@ -181,7 +186,14 @@
      "DatafimApreciacaoPublica": null,
      "DatainicioApreciacaoPublica": null,
      "DistribuicaoSubcomissao": null,
-     "Documentos": null,
+     "Documentos": [
+      {
+       "DataDocumento": "2019-07-03",
+       "TipoDocumento": "Outro",
+       "TituloDocumento": "Oficío 1.ª CACDLG - Não Emissão de Parecer",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453387851304644524578484c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764d4755794d6d4e6b5a6a67744d444d33597930304f5745304c546b335a444d744d6a6c6b4e574579596a49324d325a6d4c6e426b5a673d3d&fich=0e22cdf8-037c-49a4-97d3-29d5a2b263ff.pdf&Inline=true"
+      }
+     ],
      "GpAgendamentoPlenario": null,
      "IdComissao": "4524",
      "Legislatura": null,

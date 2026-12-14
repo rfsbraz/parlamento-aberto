@@ -88,7 +88,14 @@
      "DatafimApreciacaoPublica": null,
      "DatainicioApreciacaoPublica": null,
      "DistribuicaoSubcomissao": null,
-     "Documentos": null,
+     "Documentos": [
+      {
+       "DataDocumento": "2019-10-02",
+       "TipoDocumento": "Parecer",
+       "TituloDocumento": "Parecer da Comissão de Negócios Estrangeiros e Comunidades Portuguesas",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453387951303546513141765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e686279396959575a6c5a6d597a4e7930314d3245784c54526a596a51744f5451794d4331694e6a49774d7a4d314d5745305a5445756347526d&fich=bafeff37-53a1-4cb4-9420-b6203351a4e1.pdf&Inline=true"
+      }
+     ],
      "GpAgendamentoPlenario": null,
      "IdComissao": "4525",
      "Legislatura": null,
@@ -309,7 +316,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c3259354d7a6735597a4e684c546b794e5441744e44466a4f4331694d7a45354c544e6c4e44526c4e5745354e574a6b4d5335775a47593d&fich=f9389c3a-9250-41c8-b319-3e44e5a95bd1.pdf&Inline=true",
+     "anexoNome": "Carta do Presidente - viagem anulada"
+    }
+   ],
    "CodigoFase": "600",
    "Comissao": null,
    "DataFase": "2019-09-18",
@@ -332,7 +344,7 @@
  ],
  "IniId": "43939",
  "IniLeg": "XIII",
- "IniLinkTexto": "",
+ "IniLinkTexto": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a49305957566d4d3251324c546c694f4449744e444a694e5331694e6a56684c5752694e6a6c6b4e544d784e7a466b4d69356b62324d3d&fich=24aef3d6-9b82-42b5-b65a-db69d53171d2.doc&Inline=true",
  "IniNr": "2277",
  "IniObs": null,
  "IniSel": "4",

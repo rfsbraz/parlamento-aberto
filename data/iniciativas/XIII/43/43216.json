@@ -1,7 +1,12 @@
 {
  "DataFimleg": "2019-10-24",
  "DataInicioleg": "2018-09-15",
- "IniAnexos": null,
+ "IniAnexos": [
+  {
+   "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a5a6d5a5745355a6d4d324c57526b4e6a51744e4755345a4331684e6d5a6d4c5463774e4451334e474d794f574d785a4335775a47593d&fich=6fea9fc6-dd64-4e8d-a6ff-704474c29c1d.pdf&Inline=true",
+   "anexoNome": "A.I.G."
+  }
+ ],
  "IniAutorDeputados": [
   {
    "GP": "BE",
@@ -226,7 +231,14 @@
      "DatafimApreciacaoPublica": null,
      "DatainicioApreciacaoPublica": null,
      "DistribuicaoSubcomissao": null,
-     "Documentos": null,
+     "Documentos": [
+      {
+       "DataDocumento": "2019-01-16",
+       "TipoDocumento": "Parecer",
+       "TituloDocumento": "Parecer e Nota Técnica da 9.ª CS",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453387851304644524578484c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764e5449334d5446684e546b74596a5535596930304f5467314c574669596d5574597a49304f445a6b4e7a6734595451354c6e426b5a673d3d&fich=52711a59-b59b-4985-abbe-c2486d788a49.pdf&Inline=true"
+      }
+     ],
      "GpAgendamentoPlenario": null,
      "IdComissao": "4524",
      "Legislatura": null,
@@ -2212,7 +2224,7 @@
  ],
  "IniId": "43216",
  "IniLeg": "XIII",
- "IniLinkTexto": "",
+ "IniLinkTexto": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a4d315a6d466b4e54517a4c54686b4d574d744e4445305a5331695954686c4c54466c4d6a64684e4745334e7a67314d53356b62324d3d&fich=35fad543-8d1c-414e-ba8e-1e27a4a77851.doc&Inline=true",
  "IniNr": "1050",
  "IniObs": null,
  "IniSel": "4",

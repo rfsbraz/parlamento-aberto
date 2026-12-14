@@ -1,7 +1,12 @@
 {
  "DataFimleg": "2019-10-24",
  "DataInicioleg": "2018-09-15",
- "IniAnexos": null,
+ "IniAnexos": [
+  {
+   "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c32557a5a6a67314f5449304c574d335a5449744e474e6d4e793035596d466a4c544a6a4f54526a4f475177596d46685a6935775a47593d&fich=e3f85924-c7e2-4cf7-9bac-2c94c8d0baaf.pdf&Inline=true",
+   "anexoNome": "A.I.G."
+  }
+ ],
  "IniAutorDeputados": [
   {
    "GP": "BE",
@@ -115,7 +120,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a4931593251784e47466c4c5463304e4455744e44417a4d6931684f574e6c4c544133596a6b335a5751315957526c4f5335775a47593d&fich=25cd14ae-7445-4032-a9ce-07b97ed5ade9.pdf&Inline=true",
+     "anexoNome": "Nota de Admissibilidade"
+    }
+   ],
    "CodigoFase": "10",
    "Comissao": null,
    "DataFase": "2019-01-11",
@@ -817,7 +827,14 @@
      "DatafimApreciacaoPublica": null,
      "DatainicioApreciacaoPublica": null,
      "DistribuicaoSubcomissao": null,
-     "Documentos": null,
+     "Documentos": [
+      {
+       "DataDocumento": "2019-07-17",
+       "TipoDocumento": "Outro",
+       "TituloDocumento": "Ofício PAR - Rejeição do PJL 1069/XIII/4.ª",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e50545338784d454e5555314d765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e686279387859544a6d5a4446684f53316a4e5751794c54517a5a575574596a51344e69307959324e694d7a6c6d4e7a646a5a4751756347526d&fich=1a2fd1a9-c5d2-43ee-b486-2ccb39f77cdd.pdf&Inline=true"
+      }
+     ],
      "GpAgendamentoPlenario": null,
      "IdComissao": "4533",
      "Legislatura": null,
@@ -911,7 +928,7 @@
  ],
  "IniId": "43302",
  "IniLeg": "XIII",
- "IniLinkTexto": "",
+ "IniLinkTexto": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a41794e474d794d6a51354c5459335a6d45744e475a6a59793035596a6b334c5459324d7a6b354f4455305932526d4d53356b62324d3d&fich=024c2249-67fa-4fcc-9b97-66399854cdf1.doc&Inline=true",
  "IniNr": "1069",
  "IniObs": null,
  "IniSel": "4",

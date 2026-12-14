@@ -1,7 +1,12 @@
 {
  "DataFimleg": "2019-10-24",
  "DataInicioleg": "2018-09-15",
- "IniAnexos": null,
+ "IniAnexos": [
+  {
+   "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c32466c4d7a67324d4455774c5759344e4751744e444e684f5331694f5455784c54457a4f4745355a5449794e474a6a4f4335775a47593d&fich=ae386050-f84d-43a9-b951-138a9e224bc8.pdf&Inline=true",
+   "anexoNome": "Parecer da ALRAM"
+  }
+ ],
  "IniAutorDeputados": [
   {
    "GP": "PCP",
@@ -226,7 +231,14 @@
      "DatafimApreciacaoPublica": null,
      "DatainicioApreciacaoPublica": null,
      "DistribuicaoSubcomissao": null,
-     "Documentos": null,
+     "Documentos": [
+      {
+       "DataDocumento": "2019-06-06",
+       "TipoDocumento": "Informação",
+       "TituloDocumento": "Informação Discussão PJR 2118 - XIII",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e50545338784d554e4254315245554578494c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764f5452684f44517a4e3259744d4459774e5330304e6a4d344c574932596a41744e5449334d4745344e4459794d546b354c6e426b5a673d3d&fich=94a8437f-0605-4638-b6b0-5270a8462199.pdf&Inline=true"
+      }
+     ],
      "GpAgendamentoPlenario": null,
      "IdComissao": "4534",
      "Legislatura": null,
@@ -832,7 +844,7 @@
  ],
  "IniId": "43686",
  "IniLeg": "XIII",
- "IniLinkTexto": "",
+ "IniLinkTexto": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a45795a6a68684d325a694c54686c4f4463744e4463344e7930354d5463334c57526a5a445133595449784f546c684d79356b62324d3d&fich=12f8a3fb-8e87-4787-9177-dcd47a2199a3.doc&Inline=true",
  "IniNr": "2118",
  "IniObs": null,
  "IniSel": "4",

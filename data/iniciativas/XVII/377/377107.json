@@ -1,5 +1,5 @@
 {
- "DataFimleg": "2026-09-15",
+ "DataFimleg": "2026-09-14",
  "DataInicioleg": "2025-06-03",
  "IniAnexos": [
   {
@@ -47,12 +47,7 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": [
-    {
-     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a517a59324d774d6d466b4c546c685a5751744e44686b4e4330354e4467354c5463355a6d49785a4459324e54646c4e79356b62324e34&fich=43cc02ad-9aed-48d4-9489-79fb1d6657e7.docx&Inline=true",
-     "anexoNome": "Nota de admissibilidade"
-    }
-   ],
+   "AnexosFase": null,
    "CodigoFase": "20",
    "Comissao": null,
    "DataFase": "2026-08-03",
@@ -102,12 +97,6 @@
        "TipoDocumento": "Link",
        "TituloDocumento": "Contributos de Consulta Pública",
        "URL": "https://www.parlamento.pt/Cidadania/Paginas/08_ContributosIniciativasII.aspx?ID_Ini=962"
-      },
-      {
-       "DataDocumento": "2026-09-18",
-       "TipoDocumento": "Nota técnica",
-       "TituloDocumento": "Nota Técnica",
-       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c304e505453383151303947515641765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e686279396d59575a6a4e574530597930345a6d45354c54517a4f546774596d4933595331694e7a4d795a6a426859544d314f4467756347526d&fich=fafc5a4c-8fa9-4398-bb7a-b732f0aa3588.pdf&Inline=true"
       }
      ],
      "GpAgendamentoPlenario": null,
@@ -187,7 +176,28 @@
      "id": "377288",
      "leg": "XVII",
      "nr": "784",
-     "publicacao": null,
+     "publicacao": [
+      {
+       "URLDiario": "https://debates.parlamento.pt/catalogo/r3/dar/01/17/02/008/2026-10-08/33?pgs=33-45&org=PLC",
+       "debateDtReu": null,
+       "idAct": null,
+       "idDeb": null,
+       "idInt": null,
+       "idPag": "76945",
+       "obs": null,
+       "pag": [
+        "33-45"
+       ],
+       "pagFinalDiarioSupl": null,
+       "pubLeg": "XVII",
+       "pubNr": "8",
+       "pubSL": "2",
+       "pubTipo": "DAR I série",
+       "pubTp": "D",
+       "pubdt": "2026-10-08",
+       "supl": null
+      }
+     ],
      "sel": "2",
      "tipo": "J",
      "titulo": "Alarga os protocolos de acesso do Conselho das Finanças Públicas aos dados regionais e torna obrigatória a audição parlamentar dos membros propostos para o conselho superior"
@@ -196,7 +206,732 @@
    "Intervencoesdebates": [
     {
      "dataReuniaoPlenaria": "2026-10-07",
-     "oradores": null
+     "oradores": [
+      {
+       "convidados": {
+        "cargo": null,
+        "honra": null,
+        "nome": null,
+        "pais": null
+       },
+       "deputadosOradores": null,
+       "faseDebate": null,
+       "faseSessao": "P",
+       "horaInicio": "15:03",
+       "horaTermo": "18:32",
+       "linkVideo": [
+        {
+         "link": "https://av.parlamento.pt/videos/Plenary/17/2/8/35"
+        }
+       ],
+       "membrosGoverno": {
+        "cargo": "Secretário de Estado Adjunto e do Orçamento",
+        "governo": "XXV GOVERNO CONSTITUCIONAL",
+        "nome": "José Maria Brandão de Brito"
+       },
+       "publicacao": [
+        {
+         "URLDiario": "https://debates.parlamento.pt/catalogo/r3/dar/01/17/02/008/2026-10-08/33?pgs=33-34&org=PLC",
+         "debateDtReu": null,
+         "idAct": null,
+         "idDeb": null,
+         "idInt": "505775",
+         "idPag": null,
+         "obs": null,
+         "pag": [
+          "33-34"
+         ],
+         "pagFinalDiarioSupl": null,
+         "pubLeg": "XVII",
+         "pubNr": "8",
+         "pubSL": "2",
+         "pubTipo": "DAR I série",
+         "pubTp": "D",
+         "pubdt": "2026-10-08",
+         "supl": null
+        }
+       ],
+       "sumario": "Altera os estatutos do Conselho das Finanças Públicas; Alarga os protocolos de acesso do Conselho das Finanças Públicas aos dados regionais e torna obrigatória a audição parlamentar dos membros propostos para o conselho superior.",
+       "teor": null
+      },
+      {
+       "convidados": {
+        "cargo": null,
+        "honra": null,
+        "nome": null,
+        "pais": null
+       },
+       "deputadosOradores": [
+        {
+         "GP": "CH",
+         "idCadastro": "8591",
+         "nome": "João Ribeiro"
+        }
+       ],
+       "faseDebate": null,
+       "faseSessao": "P",
+       "horaInicio": "15:03",
+       "horaTermo": "18:32",
+       "linkVideo": [
+        {
+         "link": "https://av.parlamento.pt/videos/Plenary/17/2/8/36"
+        }
+       ],
+       "membrosGoverno": {
+        "cargo": null,
+        "governo": null,
+        "nome": null
+       },
+       "publicacao": [
+        {
+         "URLDiario": "https://debates.parlamento.pt/catalogo/r3/dar/01/17/02/008/2026-10-08/34?pgs=34-35&org=PLC",
+         "debateDtReu": null,
+         "idAct": null,
+         "idDeb": null,
+         "idInt": "505776",
+         "idPag": null,
+         "obs": null,
+         "pag": [
+          "34-35"
+         ],
+         "pagFinalDiarioSupl": null,
+         "pubLeg": "XVII",
+         "pubNr": "8",
+         "pubSL": "2",
+         "pubTipo": "DAR I série",
+         "pubTp": "D",
+         "pubdt": "2026-10-08",
+         "supl": null
+        }
+       ],
+       "sumario": "Altera os estatutos do Conselho das Finanças Públicas; Alarga os protocolos de acesso do Conselho das Finanças Públicas aos dados regionais e torna obrigatória a audição parlamentar dos membros propostos para o conselho superior.",
+       "teor": null
+      },
+      {
+       "convidados": {
+        "cargo": null,
+        "honra": null,
+        "nome": null,
+        "pais": null
+       },
+       "deputadosOradores": [
+        {
+         "GP": "PSD",
+         "idCadastro": "7489",
+         "nome": "Adriana Rodrigues"
+        }
+       ],
+       "faseDebate": null,
+       "faseSessao": "P",
+       "horaInicio": "15:03",
+       "horaTermo": "18:32",
+       "linkVideo": [
+        {
+         "link": "https://av.parlamento.pt/videos/Plenary/17/2/8/37"
+        }
+       ],
+       "membrosGoverno": {
+        "cargo": null,
+        "governo": null,
+        "nome": null
+       },
+       "publicacao": [
+        {
+         "URLDiario": "https://debates.parlamento.pt/catalogo/r3/dar/01/17/02/008/2026-10-08/35?pgs=35&org=PLC",
+         "debateDtReu": null,
+         "idAct": null,
+         "idDeb": null,
+         "idInt": "505777",
+         "idPag": null,
+         "obs": null,
+         "pag": [
+          "35-35"
+         ],
+         "pagFinalDiarioSupl": null,
+         "pubLeg": "XVII",
+         "pubNr": "8",
+         "pubSL": "2",
+         "pubTipo": "DAR I série",
+         "pubTp": "D",
+         "pubdt": "2026-10-08",
+         "supl": null
+        }
+       ],
+       "sumario": "Altera os estatutos do Conselho das Finanças Públicas; Alarga os protocolos de acesso do Conselho das Finanças Públicas aos dados regionais e torna obrigatória a audição parlamentar dos membros propostos para o conselho superior.",
+       "teor": null
+      },
+      {
+       "convidados": {
+        "cargo": null,
+        "honra": null,
+        "nome": null,
+        "pais": null
+       },
+       "deputadosOradores": null,
+       "faseDebate": null,
+       "faseSessao": "P",
+       "horaInicio": "15:03",
+       "horaTermo": "18:32",
+       "linkVideo": [
+        {
+         "link": "https://av.parlamento.pt/videos/Plenary/17/2/8/38"
+        }
+       ],
+       "membrosGoverno": {
+        "cargo": "Secretário de Estado Adjunto e do Orçamento",
+        "governo": "XXV GOVERNO CONSTITUCIONAL",
+        "nome": "José Maria Brandão de Brito"
+       },
+       "publicacao": [
+        {
+         "URLDiario": "https://debates.parlamento.pt/catalogo/r3/dar/01/17/02/008/2026-10-08/36?pgs=36&org=PLC",
+         "debateDtReu": null,
+         "idAct": null,
+         "idDeb": null,
+         "idInt": "505778",
+         "idPag": null,
+         "obs": null,
+         "pag": [
+          "36-36"
+         ],
+         "pagFinalDiarioSupl": null,
+         "pubLeg": "XVII",
+         "pubNr": "8",
+         "pubSL": "2",
+         "pubTipo": "DAR I série",
+         "pubTp": "D",
+         "pubdt": "2026-10-08",
+         "supl": null
+        }
+       ],
+       "sumario": "Altera os estatutos do Conselho das Finanças Públicas; Alarga os protocolos de acesso do Conselho das Finanças Públicas aos dados regionais e torna obrigatória a audição parlamentar dos membros propostos para o conselho superior.",
+       "teor": null
+      },
+      {
+       "convidados": {
+        "cargo": null,
+        "honra": null,
+        "nome": null,
+        "pais": null
+       },
+       "deputadosOradores": [
+        {
+         "GP": "JPP",
+         "idCadastro": "9378",
+         "nome": "Filipe Sousa"
+        }
+       ],
+       "faseDebate": null,
+       "faseSessao": "P",
+       "horaInicio": "15:03",
+       "horaTermo": "18:32",
+       "linkVideo": [
+        {
+         "link": "https://av.parlamento.pt/videos/Plenary/17/2/8/39"
+        }
+       ],
+       "membrosGoverno": {
+        "cargo": null,
+        "governo": null,
+        "nome": null
+       },
+       "publicacao": [
+        {
+         "URLDiario": "https://debates.parlamento.pt/catalogo/r3/dar/01/17/02/008/2026-10-08/36?pgs=36-37&org=PLC",
+         "debateDtReu": null,
+         "idAct": null,
+         "idDeb": null,
+         "idInt": "505779",
+         "idPag": null,
+         "obs": null,
+         "pag": [
+          "36-37"
+         ],
+         "pagFinalDiarioSupl": null,
+         "pubLeg": "XVII",
+         "pubNr": "8",
+         "pubSL": "2",
+         "pubTipo": "DAR I série",
+         "pubTp": "D",
+         "pubdt": "2026-10-08",
+         "supl": null
+        }
+       ],
+       "sumario": "Altera os estatutos do Conselho das Finanças Públicas; Alarga os protocolos de acesso do Conselho das Finanças Públicas aos dados regionais e torna obrigatória a audição parlamentar dos membros propostos para o conselho superior.",
+       "teor": null
+      },
+      {
+       "convidados": {
+        "cargo": null,
+        "honra": null,
+        "nome": null,
+        "pais": null
+       },
+       "deputadosOradores": [
+        {
+         "GP": "PS",
+         "idCadastro": "2885",
+         "nome": "Joana Lima"
+        }
+       ],
+       "faseDebate": null,
+       "faseSessao": "P",
+       "horaInicio": "15:03",
+       "horaTermo": "18:32",
+       "linkVideo": [
+        {
+         "link": "https://av.parlamento.pt/videos/Plenary/17/2/8/40"
+        }
+       ],
+       "membrosGoverno": {
+        "cargo": null,
+        "governo": null,
+        "nome": null
+       },
+       "publicacao": [
+        {
+         "URLDiario": "https://debates.parlamento.pt/catalogo/r3/dar/01/17/02/008/2026-10-08/37?pgs=37-38&org=PLC",
+         "debateDtReu": null,
+         "idAct": null,
+         "idDeb": null,
+         "idInt": "505780",
+         "idPag": null,
+         "obs": null,
+         "pag": [
+          "37-38"
+         ],
+         "pagFinalDiarioSupl": null,
+         "pubLeg": "XVII",
+         "pubNr": "8",
+         "pubSL": "2",
+         "pubTipo": "DAR I série",
+         "pubTp": "D",
+         "pubdt": "2026-10-08",
+         "supl": null
+        }
+       ],
+       "sumario": "Altera os estatutos do Conselho das Finanças Públicas; Alarga os protocolos de acesso do Conselho das Finanças Públicas aos dados regionais e torna obrigatória a audição parlamentar dos membros propostos para o conselho superior.",
+       "teor": null
+      },
+      {
+       "convidados": {
+        "cargo": null,
+        "honra": null,
+        "nome": null,
+        "pais": null
+       },
+       "deputadosOradores": [
+        {
+         "GP": "CDS-PP",
+         "idCadastro": "8723",
+         "nome": "Paulo Núncio"
+        }
+       ],
+       "faseDebate": null,
+       "faseSessao": "P",
+       "horaInicio": "15:03",
+       "horaTermo": "18:32",
+       "linkVideo": [
+        {
+         "link": "https://av.parlamento.pt/videos/Plenary/17/2/8/41"
+        }
+       ],
+       "membrosGoverno": {
+        "cargo": null,
+        "governo": null,
+        "nome": null
+       },
+       "publicacao": [
+        {
+         "URLDiario": "https://debates.parlamento.pt/catalogo/r3/dar/01/17/02/008/2026-10-08/38?pgs=38-39&org=PLC",
+         "debateDtReu": null,
+         "idAct": null,
+         "idDeb": null,
+         "idInt": "505781",
+         "idPag": null,
+         "obs": null,
+         "pag": [
+          "38-39"
+         ],
+         "pagFinalDiarioSupl": null,
+         "pubLeg": "XVII",
+         "pubNr": "8",
+         "pubSL": "2",
+         "pubTipo": "DAR I série",
+         "pubTp": "D",
+         "pubdt": "2026-10-08",
+         "supl": null
+        }
+       ],
+       "sumario": "Altera os estatutos do Conselho das Finanças Públicas; Alarga os protocolos de acesso do Conselho das Finanças Públicas aos dados regionais e torna obrigatória a audição parlamentar dos membros propostos para o conselho superior.",
+       "teor": null
+      },
+      {
+       "convidados": {
+        "cargo": null,
+        "honra": null,
+        "nome": null,
+        "pais": null
+       },
+       "deputadosOradores": [
+        {
+         "GP": "PCP",
+         "idCadastro": "817",
+         "nome": "Alfredo Maia"
+        }
+       ],
+       "faseDebate": null,
+       "faseSessao": "P",
+       "horaInicio": "15:03",
+       "horaTermo": "18:32",
+       "linkVideo": [
+        {
+         "link": "https://av.parlamento.pt/videos/Plenary/17/2/8/42"
+        }
+       ],
+       "membrosGoverno": {
+        "cargo": null,
+        "governo": null,
+        "nome": null
+       },
+       "publicacao": [
+        {
+         "URLDiario": "https://debates.parlamento.pt/catalogo/r3/dar/01/17/02/008/2026-10-08/39?pgs=39-40&org=PLC",
+         "debateDtReu": null,
+         "idAct": null,
+         "idDeb": null,
+         "idInt": "505782",
+         "idPag": null,
+         "obs": null,
+         "pag": [
+          "39-40"
+         ],
+         "pagFinalDiarioSupl": null,
+         "pubLeg": "XVII",
+         "pubNr": "8",
+         "pubSL": "2",
+         "pubTipo": "DAR I série",
+         "pubTp": "D",
+         "pubdt": "2026-10-08",
+         "supl": null
+        }
+       ],
+       "sumario": "Altera os estatutos do Conselho das Finanças Públicas; Alarga os protocolos de acesso do Conselho das Finanças Públicas aos dados regionais e torna obrigatória a audição parlamentar dos membros propostos para o conselho superior.",
+       "teor": null
+      },
+      {
+       "convidados": {
+        "cargo": null,
+        "honra": null,
+        "nome": null,
+        "pais": null
+       },
+       "deputadosOradores": [
+        {
+         "GP": "PAN",
+         "idCadastro": "6864",
+         "nome": "Inês de Sousa Real"
+        }
+       ],
+       "faseDebate": null,
+       "faseSessao": "P",
+       "horaInicio": "15:03",
+       "horaTermo": "18:32",
+       "linkVideo": [
+        {
+         "link": "https://av.parlamento.pt/videos/Plenary/17/2/8/43"
+        }
+       ],
+       "membrosGoverno": {
+        "cargo": null,
+        "governo": null,
+        "nome": null
+       },
+       "publicacao": [
+        {
+         "URLDiario": "https://debates.parlamento.pt/catalogo/r3/dar/01/17/02/008/2026-10-08/40?pgs=40&org=PLC",
+         "debateDtReu": null,
+         "idAct": null,
+         "idDeb": null,
+         "idInt": "505783",
+         "idPag": null,
+         "obs": null,
+         "pag": [
+          "40-40"
+         ],
+         "pagFinalDiarioSupl": null,
+         "pubLeg": "XVII",
+         "pubNr": "8",
+         "pubSL": "2",
+         "pubTipo": "DAR I série",
+         "pubTp": "D",
+         "pubdt": "2026-10-08",
+         "supl": null
+        }
+       ],
+       "sumario": "Altera os estatutos do Conselho das Finanças Públicas; Alarga os protocolos de acesso do Conselho das Finanças Públicas aos dados regionais e torna obrigatória a audição parlamentar dos membros propostos para o conselho superior.",
+       "teor": null
+      },
+      {
+       "convidados": {
+        "cargo": null,
+        "honra": null,
+        "nome": null,
+        "pais": null
+       },
+       "deputadosOradores": [
+        {
+         "GP": "IL",
+         "idCadastro": "8636",
+         "nome": "Mário Amorim Lopes"
+        }
+       ],
+       "faseDebate": null,
+       "faseSessao": "P",
+       "horaInicio": "15:03",
+       "horaTermo": "18:32",
+       "linkVideo": [
+        {
+         "link": "https://av.parlamento.pt/videos/Plenary/17/2/8/44"
+        }
+       ],
+       "membrosGoverno": {
+        "cargo": null,
+        "governo": null,
+        "nome": null
+       },
+       "publicacao": [
+        {
+         "URLDiario": "https://debates.parlamento.pt/catalogo/r3/dar/01/17/02/008/2026-10-08/41?pgs=41&org=PLC",
+         "debateDtReu": null,
+         "idAct": null,
+         "idDeb": null,
+         "idInt": "505784",
+         "idPag": null,
+         "obs": null,
+         "pag": [
+          "41-41"
+         ],
+         "pagFinalDiarioSupl": null,
+         "pubLeg": "XVII",
+         "pubNr": "8",
+         "pubSL": "2",
+         "pubTipo": "DAR I série",
+         "pubTp": "D",
+         "pubdt": "2026-10-08",
+         "supl": null
+        }
+       ],
+       "sumario": "Altera os estatutos do Conselho das Finanças Públicas; Alarga os protocolos de acesso do Conselho das Finanças Públicas aos dados regionais e torna obrigatória a audição parlamentar dos membros propostos para o conselho superior.",
+       "teor": null
+      },
+      {
+       "convidados": {
+        "cargo": null,
+        "honra": null,
+        "nome": null,
+        "pais": null
+       },
+       "deputadosOradores": [
+        {
+         "GP": "PSD",
+         "idCadastro": "4484",
+         "nome": "Marco Claudino"
+        }
+       ],
+       "faseDebate": null,
+       "faseSessao": "P",
+       "horaInicio": "15:03",
+       "horaTermo": "18:32",
+       "linkVideo": [
+        {
+         "link": "https://av.parlamento.pt/videos/Plenary/17/2/8/46"
+        }
+       ],
+       "membrosGoverno": {
+        "cargo": null,
+        "governo": null,
+        "nome": null
+       },
+       "publicacao": [
+        {
+         "URLDiario": "https://debates.parlamento.pt/catalogo/r3/dar/01/17/02/008/2026-10-08/42?pgs=42-43&org=PLC",
+         "debateDtReu": null,
+         "idAct": null,
+         "idDeb": null,
+         "idInt": "505785",
+         "idPag": null,
+         "obs": null,
+         "pag": [
+          "42-43"
+         ],
+         "pagFinalDiarioSupl": null,
+         "pubLeg": "XVII",
+         "pubNr": "8",
+         "pubSL": "2",
+         "pubTipo": "DAR I série",
+         "pubTp": "D",
+         "pubdt": "2026-10-08",
+         "supl": null
+        }
+       ],
+       "sumario": "Altera os estatutos do Conselho das Finanças Públicas; Alarga os protocolos de acesso do Conselho das Finanças Públicas aos dados regionais e torna obrigatória a audição parlamentar dos membros propostos para o conselho superior.",
+       "teor": null
+      },
+      {
+       "convidados": {
+        "cargo": null,
+        "honra": null,
+        "nome": null,
+        "pais": null
+       },
+       "deputadosOradores": [
+        {
+         "GP": "IL",
+         "idCadastro": "8636",
+         "nome": "Mário Amorim Lopes"
+        }
+       ],
+       "faseDebate": null,
+       "faseSessao": "P",
+       "horaInicio": "15:03",
+       "horaTermo": "18:32",
+       "linkVideo": [
+        {
+         "link": "https://av.parlamento.pt/videos/Plenary/17/2/8/47"
+        }
+       ],
+       "membrosGoverno": {
+        "cargo": null,
+        "governo": null,
+        "nome": null
+       },
+       "publicacao": [
+        {
+         "URLDiario": "https://debates.parlamento.pt/catalogo/r3/dar/01/17/02/008/2026-10-08/43?pgs=43&org=PLC",
+         "debateDtReu": null,
+         "idAct": null,
+         "idDeb": null,
+         "idInt": "505786",
+         "idPag": null,
+         "obs": null,
+         "pag": [
+          "43-43"
+         ],
+         "pagFinalDiarioSupl": null,
+         "pubLeg": "XVII",
+         "pubNr": "8",
+         "pubSL": "2",
+         "pubTipo": "DAR I série",
+         "pubTp": "D",
+         "pubdt": "2026-10-08",
+         "supl": null
+        }
+       ],
+       "sumario": "Altera os estatutos do Conselho das Finanças Públicas; Alarga os protocolos de acesso do Conselho das Finanças Públicas aos dados regionais e torna obrigatória a audição parlamentar dos membros propostos para o conselho superior.",
+       "teor": null
+      },
+      {
+       "convidados": {
+        "cargo": null,
+        "honra": null,
+        "nome": null,
+        "pais": null
+       },
+       "deputadosOradores": [
+        {
+         "GP": "CH",
+         "idCadastro": "2576",
+         "nome": "Eduardo Teixeira"
+        }
+       ],
+       "faseDebate": null,
+       "faseSessao": "P",
+       "horaInicio": "15:03",
+       "horaTermo": "18:32",
+       "linkVideo": [
+        {
+         "link": "https://av.parlamento.pt/videos/Plenary/17/2/8/48"
+        }
+       ],
+       "membrosGoverno": {
+        "cargo": null,
+        "governo": null,
+        "nome": null
+       },
+       "publicacao": [
+        {
+         "URLDiario": "https://debates.parlamento.pt/catalogo/r3/dar/01/17/02/008/2026-10-08/43?pgs=43-44&org=PLC",
+         "debateDtReu": null,
+         "idAct": null,
+         "idDeb": null,
+         "idInt": "505787",
+         "idPag": null,
+         "obs": null,
+         "pag": [
+          "43-44"
+         ],
+         "pagFinalDiarioSupl": null,
+         "pubLeg": "XVII",
+         "pubNr": "8",
+         "pubSL": "2",
+         "pubTipo": "DAR I série",
+         "pubTp": "D",
+         "pubdt": "2026-10-08",
+         "supl": null
+        }
+       ],
+       "sumario": "Altera os estatutos do Conselho das Finanças Públicas; Alarga os protocolos de acesso do Conselho das Finanças Públicas aos dados regionais e torna obrigatória a audição parlamentar dos membros propostos para o conselho superior.",
+       "teor": null
+      },
+      {
+       "convidados": {
+        "cargo": null,
+        "honra": null,
+        "nome": null,
+        "pais": null
+       },
+       "deputadosOradores": null,
+       "faseDebate": null,
+       "faseSessao": "P",
+       "horaInicio": "15:03",
+       "horaTermo": "18:32",
+       "linkVideo": [
+        {
+         "link": "https://av.parlamento.pt/videos/Plenary/17/2/8/49"
+        }
+       ],
+       "membrosGoverno": {
+        "cargo": "Secretário de Estado Adjunto e do Orçamento",
+        "governo": "XXV GOVERNO CONSTITUCIONAL",
+        "nome": "José Maria Brandão de Brito"
+       },
+       "publicacao": [
+        {
+         "URLDiario": "https://debates.parlamento.pt/catalogo/r3/dar/01/17/02/008/2026-10-08/45?pgs=45&org=PLC",
+         "debateDtReu": null,
+         "idAct": null,
+         "idDeb": null,
+         "idInt": "505788",
+         "idPag": null,
+         "obs": null,
+         "pag": [
+          "45-45"
+         ],
+         "pagFinalDiarioSupl": null,
+         "pubLeg": "XVII",
+         "pubNr": "8",
+         "pubSL": "2",
+         "pubTipo": "DAR I série",
+         "pubTp": "D",
+         "pubdt": "2026-10-08",
+         "supl": null
+        }
+       ],
+       "sumario": "Altera os estatutos do Conselho das Finanças Públicas; Alarga os protocolos de acesso do Conselho das Finanças Públicas aos dados regionais e torna obrigatória a audição parlamentar dos membros propostos para o conselho superior.",
+       "teor": null
+      }
+     ]
     }
    ],
    "Links": null,
@@ -205,7 +940,28 @@
    "OevTextId": null,
    "PcpublicasConjuntas": null,
    "PeticoesConjuntas": null,
-   "PublicacaoFase": null,
+   "PublicacaoFase": [
+    {
+     "URLDiario": "https://debates.parlamento.pt/catalogo/r3/dar/01/17/02/008/2026-10-08/33?pgs=33-45&org=PLC",
+     "debateDtReu": null,
+     "idAct": null,
+     "idDeb": null,
+     "idInt": null,
+     "idPag": "1036159",
+     "obs": null,
+     "pag": [
+      "33-45"
+     ],
+     "pagFinalDiarioSupl": null,
+     "pubLeg": "XVII",
+     "pubNr": "8",
+     "pubSL": "2",
+     "pubTipo": "DAR I série",
+     "pubTp": "D",
+     "pubdt": "2026-10-08",
+     "supl": null
+    }
+   ],
    "RecursoDeputados": null,
    "RecursoGP": null,
    "TextosAprovados": null,
@@ -228,7 +984,28 @@
    "OevTextId": null,
    "PcpublicasConjuntas": null,
    "PeticoesConjuntas": null,
-   "PublicacaoFase": null,
+   "PublicacaoFase": [
+    {
+     "URLDiario": "https://debates.parlamento.pt/catalogo/r3/dar/01/17/02/010/2026-10-10/79?pgs=79&org=PLC",
+     "debateDtReu": null,
+     "idAct": null,
+     "idDeb": null,
+     "idInt": null,
+     "idPag": "1036087",
+     "obs": null,
+     "pag": [
+      "79-79"
+     ],
+     "pagFinalDiarioSupl": null,
+     "pubLeg": "XVII",
+     "pubNr": "10",
+     "pubSL": "2",
+     "pubTipo": "DAR I série",
+     "pubTp": "D",
+     "pubdt": "2026-10-10",
+     "supl": null
+    }
+   ],
    "RecursoDeputados": null,
    "RecursoGP": null,
    "TextosAprovados": null,
@@ -256,7 +1033,13 @@
     {
      "AccId": "119922",
      "AguardaAgendamentoPlenario": null,
-     "Audicoes": null,
+     "Audicoes": [
+      {
+       "data": "2026-12-09",
+       "id": "190657",
+       "tipo": "AUP"
+      }
+     ],
      "Audiencias": null,
      "Competente": "S",
      "DataAgendamentoDiscussao": null,
@@ -289,6 +1072,10 @@
        "nome": "Tribunal de Contas em 2026-11-03"
       },
       {
+       "link": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c304e505453383151303947515641765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e68627938774e6a59354d6d4d355a5330324d6d517a4c54526b5a545974595459795a69316a4e474d314f546c6a4e444e6a4d5749756347526d&fich=06692c9e-62d3-4de6-a62f-c4c599c43c1b.pdf&Inline=true",
+       "nome": "Banco de Portugal em 2026-11-18"
+      },
+      {
        "link": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c304e505453383151303947515641765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e686279396b4e444d774e5451304d433031596d45354c54517a4e6d49744f47557a4d5330305a5751325a5755345a47497a5a5745756347526d&fich=d4305440-5ba9-436b-8e31-4ed6ee8db3ea.pdf&Inline=true",
        "nome": "Unidade Técnica de Apoio Orçamental em 2026-10-30"
       },
@@ -307,7 +1094,7 @@
        "nome": "Tribunal de Contas em 2026-10-23"
       },
       {
-       "link": "",
+       "link": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c304e505453383151303947515641765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e68627938774e6a59354d6d4d355a5330324d6d517a4c54526b5a545974595459795a69316a4e474d314f546c6a4e444e6a4d5749756347526d&fich=06692c9e-62d3-4de6-a62f-c4c599c43c1b.pdf&Inline=true",
        "nome": "Banco de Portugal em 2026-10-23"
       },
       {

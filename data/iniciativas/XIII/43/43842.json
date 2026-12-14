@@ -265,7 +265,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c32466b4f5442685a446b304c57526b5a574d744e4749354e5330354d7a64684c5459354d444d784e57566c4e54466c4e5335775a47593d&fich=ad90ad94-ddec-4b95-937a-690315ee51e5.pdf&Inline=true",
+     "anexoNome": "Carta GP PS"
+    }
+   ],
    "CodigoFase": "181",
    "Comissao": [
     {
@@ -286,7 +291,14 @@
      "DatafimApreciacaoPublica": null,
      "DatainicioApreciacaoPublica": null,
      "DistribuicaoSubcomissao": null,
-     "Documentos": null,
+     "Documentos": [
+      {
+       "DataDocumento": "2019-07-17",
+       "TipoDocumento": "Texto de Substituição",
+       "TituloDocumento": "Texto de Substituição do PJR 2093/XIII/4ª (PCP), 2175/XIII/4ª (BE), 2207/XIII/4ª (PS) e do PJR 2215/XIII/4ª (CDS-PP)",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e50545338335130464e4c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764f5445314d6a49784d5445744e5451344f4330304d4751354c57457a596d45745a6d55334d6d5a6b595759304e4451314c6e426b5a673d3d&fich=91522111-5488-40d9-a3ba-fe72fdaf4445.pdf&Inline=true"
+      }
+     ],
      "GpAgendamentoPlenario": null,
      "IdComissao": "4530",
      "Legislatura": null,

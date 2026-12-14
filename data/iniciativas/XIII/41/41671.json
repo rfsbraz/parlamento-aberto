@@ -115,7 +115,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a526d4d4746694d7a526a4c5467784d4467744e4459775a6931694d5467794c5749785a546b324e32526d4e7a497a4f4335775a47593d&fich=4f0ab34c-8108-460f-b182-b1e967df7238.pdf&Inline=true",
+     "anexoNome": "Nota de admissibilidade"
+    }
+   ],
    "CodigoFase": "10",
    "Comissao": null,
    "DataFase": "2017-09-12",
@@ -840,7 +845,14 @@
      "DatafimApreciacaoPublica": null,
      "DatainicioApreciacaoPublica": null,
      "DistribuicaoSubcomissao": null,
-     "Documentos": null,
+     "Documentos": [
+      {
+       "DataDocumento": "2018-05-29",
+       "TipoDocumento": "Redacção final",
+       "TituloDocumento": "Redação Final das Apreciações Parlamentares n.ºs 45/XIII/2.ª (BE) e 46/XIII/3.ª (PCP)",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e50545338784d454e5555314d765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e686279396d5a47526b4e5459334d533031595445314c54513259574d74595442695a69316b4d5446684e6a4a6a4d6a52694f4759756347526d&fich=fddd5671-5a15-46ac-a0bf-d11a62c24b8f.pdf&Inline=true"
+      }
+     ],
      "GpAgendamentoPlenario": null,
      "IdComissao": "4533",
      "Legislatura": null,
@@ -1040,7 +1052,7 @@
  ],
  "IniId": "41671",
  "IniLeg": "XIII",
- "IniLinkTexto": "",
+ "IniLinkTexto": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c324e6b4e546731597a51354c574577596d45744e475133595330355954457a4c5749774d7a4d334e6a646c597a517a4d43356b62324d3d&fich=cd585c49-a0ba-4d7a-9a13-b033767ec430.doc&Inline=true",
  "IniNr": "45",
  "IniObs": null,
  "IniSel": "2",

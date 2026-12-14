@@ -362,7 +362,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c324d774d446b334d5755354c5459304d5467744e4455794e4330344e544a694c574d304e6d49774f574e6a4e5459774e6935775a47593d&fich=c00971e9-6418-4524-852b-c46b09cc5606.pdf&Inline=true",
+     "anexoNome": "Texto do Parecer"
+    }
+   ],
    "CodigoFase": "173",
    "Comissao": null,
    "DataFase": "2017-06-09",
@@ -385,7 +390,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a67304f544d775a6a6b304c544e6a593251744e475930595331684e47566b4c57466b4d4455304e4752684e47526d4f5335775a47593d&fich=84930f94-3ccd-4f4a-a4ed-ad0544da4df9.pdf&Inline=true",
+     "anexoNome": "Texto do Parecer"
+    }
+   ],
    "CodigoFase": "174",
    "Comissao": null,
    "DataFase": "2017-06-16",
@@ -1097,7 +1107,14 @@
      "DatafimApreciacaoPublica": null,
      "DatainicioApreciacaoPublica": null,
      "DistribuicaoSubcomissao": null,
-     "Documentos": null,
+     "Documentos": [
+      {
+       "DataDocumento": "2017-12-13",
+       "TipoDocumento": "Redacção final",
+       "TituloDocumento": "Redação Final ",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e50545338784d6b4e44513070454c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764f574d344e6d51354f474d745a4455784f4330304e54637a4c54686d5a5467744d7a59324e444d314d4759334e6a41334c6c424552673d3d&fich=9c86d98c-d518-4573-8fe8-3664350f7607.PDF&Inline=true"
+      }
+     ],
      "GpAgendamentoPlenario": null,
      "IdComissao": "4535",
      "Legislatura": null,
@@ -1215,7 +1232,7 @@
  ],
  "IniId": "41385",
  "IniLeg": "XIII",
- "IniLinkTexto": "",
+ "IniLinkTexto": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a45774e32526d4d7a63324c5468684e6a4d744e4759304d7931694d5468684c546b784d5451324d47526a4e325a6a5a43356b62324d3d&fich=107df376-8a63-4f43-b18a-911460dc7fcd.doc&Inline=true",
  "IniNr": "877",
  "IniObs": null,
  "IniSel": "2",

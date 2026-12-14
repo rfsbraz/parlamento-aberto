@@ -775,7 +775,16 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a55775a6a67334d6a67334c57497a4e4459744e444d794d4330354f47457a4c54526d4f5746684e6a646a4f5445334f5335775a47593d&fich=50f87287-b346-4320-98a3-4f9aa67c9179.pdf&Inline=true",
+     "anexoNome": "Propostas de alteração BE"
+    },
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a59774e7a686c4e446c694c546b354d4755744e446c6859793034596d59324c545579595445354f475269596d466d4e5335775a47593d&fich=6078e49b-990e-49ac-8bf6-52a198dbbaf5.pdf&Inline=true",
+     "anexoNome": "Propostas de alteração PCP"
+    }
+   ],
    "CodigoFase": "260",
    "Comissao": null,
    "DataFase": "2017-02-24",

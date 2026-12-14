@@ -90,7 +90,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c3245354f544d784f47497a4c57557a4d7a59744e4759794e6931684e4455314c54646a596a5a694d7a566d4e3249304e6935775a47593d&fich=a99318b3-e336-4f26-a455-7cb6b35f7b46.pdf&Inline=true",
+     "anexoNome": "Nota de Admissibilidade"
+    }
+   ],
    "CodigoFase": "10",
    "Comissao": null,
    "DataFase": "2019-02-07",
@@ -201,7 +206,20 @@
      "DatafimApreciacaoPublica": null,
      "DatainicioApreciacaoPublica": null,
      "DistribuicaoSubcomissao": null,
-     "Documentos": null,
+     "Documentos": [
+      {
+       "DataDocumento": "2019-07-10",
+       "TipoDocumento": "Parecer",
+       "TituloDocumento": "Parecer e Nota Técnica da 9.ª CS",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453383551314d765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e686279396b4e5751775a6d5531596930304d47466d4c5452694e546b744f4745785a4330334d6d4d784e7a45354d3256684f5755756347526d&fich=d5d0fe5b-40af-4b59-8a1d-72c17193ea9e.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2019-07-10",
+       "TipoDocumento": "Parecer",
+       "TituloDocumento": "Parecer e Nota Técnica da 9.ª CS",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453383551314d765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e6862793878595751314f44597a5a5330784e3245784c5451334e6a51744f5468694e7930774d54426a4f4752694d44466d4e574d756347526d&fich=1ad5863e-17a1-4764-98b7-010c8db01f5c.pdf&Inline=true"
+      }
+     ],
      "GpAgendamentoPlenario": null,
      "IdComissao": "4532",
      "Legislatura": null,

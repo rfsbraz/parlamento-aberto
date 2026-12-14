@@ -1,7 +1,20 @@
 {
  "DataFimleg": "2019-10-24",
  "DataInicioleg": "2018-09-15",
- "IniAnexos": null,
+ "IniAnexos": [
+  {
+   "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a64684e5749344e5459334c544d304f5755744e475a6d4e6930354e5749334c5449344e4751345a6a686d4e6d55334e6935775a47593d&fich=7a5b8567-349e-4ff6-95b7-284d8f8f6e76.pdf&Inline=true",
+   "anexoNome": "Protocolo PT"
+  },
+  {
+   "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c32526a4e7a41774d6a566d4c57526b4e6d51744e4456694f5330345a6a41794c5749795a6a49794d54426d596a6b785a6935775a47593d&fich=dc70025f-dd6d-45b9-8f02-b2f2210fb91f.pdf&Inline=true",
+   "anexoNome": "Protocolo ING"
+  },
+  {
+   "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c3251344d7a49355a5467784c57526c4e574d744e44457859793169596d517a4c575934596d466c4d4749324d324668595335775a47593d&fich=d8329e81-de5c-411c-bbd3-f8bae0b63aaa.pdf&Inline=true",
+   "anexoNome": "Protocolo ING digitalizado"
+  }
+ ],
  "IniAutorDeputados": null,
  "IniAutorGruposParlamentares": null,
  "IniAutorOutros": {
@@ -126,7 +139,14 @@
      "DatafimApreciacaoPublica": null,
      "DatainicioApreciacaoPublica": null,
      "DistribuicaoSubcomissao": null,
-     "Documentos": null,
+     "Documentos": [
+      {
+       "DataDocumento": "2018-11-21",
+       "TipoDocumento": "Parecer",
+       "TituloDocumento": "Parecer da Comissão de Negócios Estrangeiros e Comunidades Portuguesas",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453387951303546513141765247396a6457316c626e527663306c7561574e7059585270646d46446232317063334e68627938314e7a6b794e5755794d69316a593249794c54526d4d446b74596a49784f5330334e4441354e6a517859545a6b4f5451756347526d&fich=57925e22-ccb2-4f09-b219-7409641a6d94.pdf&Inline=true"
+      }
+     ],
      "GpAgendamentoPlenario": null,
      "IdComissao": "4525",
      "Legislatura": null,
@@ -412,7 +432,7 @@
  ],
  "IniId": "43078",
  "IniLeg": "XIII",
- "IniLinkTexto": "",
+ "IniLinkTexto": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c3255784d6a45324d32566b4c57497a4e5445744e475135597930344d474d774c5749784f575a6b5a5451334e6a45325a43356b62324e34&fich=e12163ed-b351-4d9c-80c0-b19fde47616d.docx&Inline=true",
  "IniNr": "78",
  "IniObs": null,
  "IniSel": "4",

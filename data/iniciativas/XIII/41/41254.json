@@ -2112,7 +2112,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c3251314d44686c4d54557a4c544533595445744e4467315a4331694f546b784c575134596d51344d7a426c4e6d49784d6935775a47593d&fich=d508e153-17a1-485d-b991-d8bd830e6b12.pdf&Inline=true",
+     "anexoNome": "Texto do Parecer"
+    }
+   ],
    "CodigoFase": "173",
    "Comissao": null,
    "DataFase": "2017-05-17",
@@ -2135,7 +2140,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a6b77593255784e6d4e694c545130593249744e4755335a4331694f4455784c574d344d574d315a5745794e6d45345a6935775a47593d&fich=90ce16cb-44cb-4e7d-b851-c81c5ea26a8f.pdf&Inline=true",
+     "anexoNome": "Texto do Parecer"
+    }
+   ],
    "CodigoFase": "174",
    "Comissao": null,
    "DataFase": "2017-05-23",
@@ -2484,7 +2494,14 @@
      "DatafimApreciacaoPublica": null,
      "DatainicioApreciacaoPublica": null,
      "DistribuicaoSubcomissao": null,
-     "Documentos": null,
+     "Documentos": [
+      {
+       "DataDocumento": "2017-07-28",
+       "TipoDocumento": "Redacção final",
+       "TituloDocumento": "Redação Final - PPL 69/XIII/2ª (GOV)",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e50545338335130464e4c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764f4464694d3249314d544d744e3249774e6930304d7a4a6d4c5746694d6a4574596a4d774d544a6c4f47526a4f5759354c6e426b5a673d3d&fich=87b3b513-7b06-432f-ab21-b3012e8dc9f9.pdf&Inline=true"
+      }
+     ],
      "GpAgendamentoPlenario": null,
      "IdComissao": "4530",
      "Legislatura": null,

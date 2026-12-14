@@ -1,16 +1,7 @@
 {
  "DataFimleg": "2017-09-14",
  "DataInicioleg": "2016-09-15",
- "IniAnexos": [
-  {
-   "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a686859324e6d5a4745344c57526c4f5449744e474a684e5331684e6d4d344c544d345a6a45785a5441794e7a49355a6935775a47593d&fich=8accfda8-de92-4ba5-a6c8-38f11e02729f.pdf&Inline=true",
-   "anexoNome": "Parecer CNPD"
-  },
-  {
-   "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a526c4e546732596a686b4c5456694d4451744e4456694e4331695a6a4a6b4c5463334d7a42695a4467794f574d334d6935775a47593d&fich=4e586b8d-5b04-45b4-bf2d-7730bd829c72.pdf&Inline=true",
-   "anexoNome": "Parecer CSMP"
-  }
- ],
+ "IniAnexos": null,
  "IniAutorDeputados": null,
  "IniAutorGruposParlamentares": null,
  "IniAutorOutros": {
@@ -24,12 +15,7 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": [
-    {
-     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a51335a4755314d7a497a4c574a684d324d744e47466c4f4330345a474e6a4c574a6b596d49345a44466c5a6a5a684d4335775a47593d&fich=47de5323-ba3c-4ae8-8dcc-bdbb8d1ef6a0.pdf&Inline=true",
-     "anexoNome": "Nota de admissibilidade"
-    }
-   ],
+   "AnexosFase": null,
    "CodigoFase": "10",
    "Comissao": null,
    "DataFase": "2017-04-10",
@@ -96,44 +82,7 @@
      "DatafimApreciacaoPublica": null,
      "DatainicioApreciacaoPublica": null,
      "DistribuicaoSubcomissao": null,
-     "Documentos": [
-      {
-       "DataDocumento": "2017-05-23",
-       "TipoDocumento": "Pareceres AP",
-       "TituloDocumento": "Ofício - Conselho Superior dos Tribunais Administrativos e Fiscais",
-       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453387851304644524578484c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764d7a6c6d4e5459354e445174597a6c6a4d433030597a6b794c54686a4d6d55744d6d4d344f5752684f446b79597a5a6d4c6c424552673d3d&fich=39f56944-c9c0-4c92-8c2e-2c89da892c6f.PDF&Inline=true"
-      },
-      {
-       "DataDocumento": "2017-05-02",
-       "TipoDocumento": "Pareceres AP",
-       "TituloDocumento": "Parecer - Comissão Nacional da Proteção de Dados",
-       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453387851304644524578484c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764d7a4a684e546379596a51744d4749314d4330304f5751324c546b334f4459744e6d55355a4463344e6a45325a5455304c6c424552673d3d&fich=32a572b4-0b50-49d6-9786-6e9d78616e54.PDF&Inline=true"
-      },
-      {
-       "DataDocumento": "2017-05-11",
-       "TipoDocumento": "Pareceres AP",
-       "TituloDocumento": "Parecer - Conselho Superior da Magistratura",
-       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453387851304644524578484c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738765a445a6b5a475930595459744d546b334d4330304e7a55354c5749344d474d744e5759775a546c6d4f5749354f474e6c4c6e426b5a673d3d&fich=d6ddf4a6-1970-4759-b80c-5f0e9f9b98ce.pdf&Inline=true"
-      },
-      {
-       "DataDocumento": "2017-05-23",
-       "TipoDocumento": "Pareceres AP",
-       "TituloDocumento": "Parecer - Ordem dos Advogados",
-       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453387851304644524578484c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738765a4449775a6a6c6c5a475574593255324d4330304d32566c4c57466d4d444d745a4759795a6d52684d444a6a5a57526d4c6c424552673d3d&fich=d20f9ede-ce60-43ee-af03-df2fda02cedf.PDF&Inline=true"
-      },
-      {
-       "DataDocumento": "2017-06-06",
-       "TipoDocumento": "Pareceres AP",
-       "TituloDocumento": "Parecer - Procuradoria-Geral da República ",
-       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453387851304644524578484c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a59573876596d55305a47526c4d7a59744e7a686d5a5330305a6d4d794c5745314f4749744e5449314f4445334e6d4e6b4e4467314c6e426b5a673d3d&fich=be4dde36-78fe-4fc2-a58b-5258176cd485.pdf&Inline=true"
-      },
-      {
-       "DataDocumento": "2017-04-19",
-       "TipoDocumento": "Parecer",
-       "TituloDocumento": "Parecer e Nota Técnica CACDLG",
-       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453387851304644524578484c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764f544d774e54517a4e6a4174593245304f5330304d44557a4c574a6a4e574d744e575a685a6a63324d4442694e6a426c4c6e426b5a673d3d&fich=93054360-ca49-4053-bc5c-5faf7600b60e.pdf&Inline=true"
-      }
-     ],
+     "Documentos": null,
      "GpAgendamentoPlenario": null,
      "IdComissao": "4524",
      "Legislatura": null,
@@ -1011,14 +960,7 @@
      "DatafimApreciacaoPublica": null,
      "DatainicioApreciacaoPublica": null,
      "DistribuicaoSubcomissao": null,
-     "Documentos": [
-      {
-       "DataDocumento": "2017-07-13",
-       "TipoDocumento": "Redacção final",
-       "TituloDocumento": "Redação Final",
-       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453387851304644524578484c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764d7a566d4d6d4e6b4d6d59744f5749324f533030596a566a4c574a6c595451744d6a6b774e6d5a695a544e684e6d51354c6c424552673d3d&fich=35f2cd2f-9b69-4b5c-bea4-2906fbe3a6d9.PDF&Inline=true"
-      }
-     ],
+     "Documentos": null,
      "GpAgendamentoPlenario": null,
      "IdComissao": "4524",
      "Legislatura": null,
@@ -1218,7 +1160,7 @@
  ],
  "IniId": "41248",
  "IniLeg": "XIII",
- "IniLinkTexto": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a45304d3252695a5755774c544932597a63744e4749324f5331694d7a59334c5459344e444e6b4d47526b4d5449314f53356b62324d3d&fich=143dbee0-26c7-4b69-b367-6843d0dd1259.doc&Inline=true",
+ "IniLinkTexto": "",
  "IniNr": "64",
  "IniObs": null,
  "IniSel": "2",

@@ -1559,7 +1559,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a4e684f5745304e5755304c54597959574d744e44566b4d7930344d7a6c6d4c544e694e4449784e546b3059324e6b4e6935775a47593d&fich=3a9a45e4-62ac-45d3-839f-3b421594ccd6.pdf&Inline=true",
+     "anexoNome": "Texto do Parecer"
+    }
+   ],
    "CodigoFase": "174",
    "Comissao": null,
    "DataFase": "2017-05-09",

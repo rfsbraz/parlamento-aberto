@@ -1,7 +1,12 @@
 {
  "DataFimleg": "2019-10-24",
  "DataInicioleg": "2018-09-15",
- "IniAnexos": null,
+ "IniAnexos": [
+  {
+   "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a64694d444d344d6d49324c545a695a544d744e47457a4e4330345a4459354c545a6b5a44426d4d7a6b344e446b304f4335775a47593d&fich=7b0382b6-6be3-4a34-8d69-6dd0f3984948.pdf&Inline=true",
+   "anexoNome": "A.I.G."
+  }
+ ],
  "IniAutorDeputados": null,
  "IniAutorGruposParlamentares": null,
  "IniAutorOutros": {
@@ -15,7 +20,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a4d314f4449794f5752694c546b344e4759744e4749314f4330354e4755344c544a6c59546b335a6a63774e6a49324d5335775a47593d&fich=358229db-984f-4b58-94e8-2ea97f706261.pdf&Inline=true",
+     "anexoNome": "Nota de Admissibilidade"
+    }
+   ],
    "CodigoFase": "10",
    "Comissao": null,
    "DataFase": "2018-10-25",
@@ -268,7 +278,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a6c6b4d574578596a45334c54526a4e6d4d744e446b324e4330354e6a59774c544d794d7a5a6c597a49774f44466b4d4335775a47593d&fich=9d1a1b17-4c6c-4964-9660-3236ec2081d0.pdf&Inline=true",
+     "anexoNome": "Texto do Parecer"
+    }
+   ],
    "CodigoFase": "172",
    "Comissao": null,
    "DataFase": "2018-11-23",
@@ -314,7 +329,7 @@
  ],
  "IniId": "43127",
  "IniLeg": "XIII",
- "IniLinkTexto": "",
+ "IniLinkTexto": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c324a685a6a5a6a4e545a6a4c545a69593259744e4451304d693034596d59354c546733596a5978595467784f474a6b4d79356b62324d3d&fich=baf6c56c-6bcf-4442-8bf9-87b61a818bd3.doc&Inline=true",
  "IniNr": "157",
  "IniObs": null,
  "IniSel": "4",

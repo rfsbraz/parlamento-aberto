@@ -1,7 +1,12 @@
 {
  "DataFimleg": "2019-10-24",
  "DataInicioleg": "2018-09-15",
- "IniAnexos": null,
+ "IniAnexos": [
+  {
+   "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a41304d7a45324f57526a4c5745305a574d744e475131595331685a6a45354c54566d4e54466c5a4759355a5467335a4335775a47593d&fich=043169dc-a4ec-4d5a-af19-5f51edf9e87d.pdf&Inline=true",
+   "anexoNome": "A.I.G."
+  }
+ ],
  "IniAutorDeputados": [
   {
    "GP": "PEV",
@@ -369,7 +374,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c3256694f44457a4f47497a4c57526d4d5745744e44526c4e4330345a5755784c5441354d6a646a5a6a4978596a4a6b597935775a47593d&fich=eb8138b3-df1a-44e4-8ee1-0927cf21b2dc.pdf&Inline=true",
+     "anexoNome": "Texto do Parecer"
+    }
+   ],
    "CodigoFase": "173",
    "Comissao": null,
    "DataFase": "2019-05-22",
@@ -415,7 +425,7 @@
  ],
  "IniId": "43713",
  "IniLeg": "XIII",
- "IniLinkTexto": "",
+ "IniLinkTexto": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c32466a4f4445334f4749354c544d34595451744e47457a4d4330354d6a6c6d4c574578596a55774f5451794f544d335969356b62324d3d&fich=ac8178b9-38a4-4a30-929f-a1b50942937b.doc&Inline=true",
  "IniNr": "1207",
  "IniObs": null,
  "IniSel": "4",

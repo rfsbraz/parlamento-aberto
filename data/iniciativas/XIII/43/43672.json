@@ -21,7 +21,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a6c6a5a5451774f474d7a4c5749304f4463744e445a695a5330344e5451324c5745355a4751304e7a4d354e6a4d35595335775a47593d&fich=9ce408c3-b487-46be-8546-a9dd4739639a.pdf&Inline=true",
+     "anexoNome": "Nota de Admissibilidade"
+    }
+   ],
    "CodigoFase": "10",
    "Comissao": null,
    "DataFase": "2019-04-12",
@@ -152,7 +157,14 @@
      "DatafimApreciacaoPublica": null,
      "DatainicioApreciacaoPublica": null,
      "DistribuicaoSubcomissao": null,
-     "Documentos": null,
+     "Documentos": [
+      {
+       "DataDocumento": "2019-06-12",
+       "TipoDocumento": "Parecer",
+       "TituloDocumento": "Parecer e Nota Técnica 14.ª CERTEFP",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453394452564a5552555a514c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764f4752685a444935595451744d54686a5a6930304e6d466b4c54677a4d6a45745a545a685957526c4e7a417a596a4e694c6e426b5a673d3d&fich=8dad29a4-18cf-46ad-8321-e6aade703b3b.pdf&Inline=true"
+      }
+     ],
      "GpAgendamentoPlenario": null,
      "IdComissao": "5024",
      "Legislatura": null,
@@ -1768,7 +1780,14 @@
      "DatafimApreciacaoPublica": null,
      "DatainicioApreciacaoPublica": null,
      "DistribuicaoSubcomissao": null,
-     "Documentos": null,
+     "Documentos": [
+      {
+       "DataDocumento": "2019-07-17",
+       "TipoDocumento": "Informação",
+       "TituloDocumento": "Ofício 14.ª-CERTEFP- Subida a Plenário para votação",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c6379395953556c4a5447566e4c304e505453394452564a5552555a514c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764f44686c4e7a55304f5751745a5759775a533030597a42684c54686d4f474d744d7a466a5a6d4a6c4e47526c4e7a41314c6e426b5a673d3d&fich=88e7549d-ef0e-4c0a-8f8c-31cfbe4de705.pdf&Inline=true"
+      }
+     ],
      "GpAgendamentoPlenario": null,
      "IdComissao": "5024",
      "Legislatura": null,

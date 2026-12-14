@@ -5,6 +5,7 @@ import gzip
 import hashlib
 import io
 import json
+import re
 import shutil
 from pathlib import Path
 
@@ -14,6 +15,7 @@ import pytest
 from parlamento_aberto import release
 from parlamento_aberto.build import MODELS, load_schema
 
+ROOT = Path(__file__).parent.parent
 FIXTURES = Path(__file__).parent / "fixtures" / "data"
 SHA = "0123456789abcdef0123456789abcdef01234567"
 
@@ -278,3 +280,15 @@ def test_no_data_means_no_release(tmp_path):
     with pytest.raises(SystemExit):
         release.main(["build", "--data", str(tmp_path / "data"), "--out", str(tmp_path / "o"),
                       "--sha", SHA, "--date", "2026-10-20", "--tags", ""])  # fmt: skip
+
+
+def test_changelog_ends_on_the_current_schema_version():
+    """The newest schema line in the changelog names schema_version, so two PRs cannot share one."""
+    text = (ROOT / "docs" / "data-changelog.md").read_text(encoding="utf-8")
+    tagged = [
+        re.search(r"\(schema (\d+\.\d+\.\d+)", line)
+        for line in text.splitlines()
+        if line.startswith("- schema:")
+    ]
+    latest = [m.group(1) for m in tagged if m][-1]
+    assert latest == release.schema_version()

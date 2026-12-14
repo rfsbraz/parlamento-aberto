@@ -6,6 +6,7 @@ same checks on a real sync; the fixture-only checks skip then.
 
 import json
 import os
+import re
 from pathlib import Path
 
 import pytest
@@ -393,3 +394,28 @@ def test_resent_date_is_read(tmp_path):
         "select question_id, resent_date from question_recipients where resent_date is not null"
     ).fetchall()
     assert [str(d) for _, d in rows] == ["2026-03-02"]
+
+
+def test_recipient_struct_keeps_its_published_field_order(con):
+    """New fields go at the end of the struct, so data read by position keeps its layout."""
+    (ddl,) = con.sql(
+        "select data_type from information_schema.columns "
+        "where table_name = 'stg_perguntas_requerimentos__questions' and column_name = 'recipients'"
+    ).fetchone()
+    names = re.findall(r"(\w+) (?:VARCHAR|DATE|BOOLEAN|INTEGER|DATE\[\])\b", ddl)
+    assert names == [
+        "recipient",
+        "sent_date",
+        "is_extended",
+        "is_returned",
+        "is_withdrawn",
+        "answer_dates",
+        "extension_date",
+        "extension_days",
+        "resent_date",
+    ]
+
+
+def test_recipient_mart_columns_end_with_the_new_fields(con):
+    cols = [r[0] for r in con.sql("describe question_recipients").fetchall()]
+    assert cols[-3:] == ["extension_date", "extension_days", "resent_date"]

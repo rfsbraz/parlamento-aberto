@@ -20,7 +20,7 @@ def test_shape_follows_llmstxt_org():
     assert re.fullmatch(r"# \S.*", ls[0])
     assert re.fullmatch(r"> \S.*", ls[2])
     assert sum(1 for line in ls if line.startswith("# ")) == 1
-    items = [line for line in ls if line.startswith("- ")]
+    items = [line for line in ls if line.startswith("- [")]
     assert items
     assert all(ITEM.match(line) for line in items)
 

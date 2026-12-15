@@ -1,6 +1,6 @@
 # Version of the published schema, in manifest.json. Bump the major on a breaking change
 # (a column removed or renamed, a type changed); the site refuses an unknown major.
-schema_version: "1.7.0"
+schema_version: "1.8.0"
 
 # Every model, in run order, with a description of every column.
 # The data dictionary in docs/dictionary is generated from this file
@@ -107,6 +107,21 @@ models:
       birth_date: Data de nascimento (CadDtNascimento).
       sex: Sexo tal como publicado pela AR, M ou F (CadSexo).
       profession: Profissão (CadProfissao).
+      legislature: Legislatura em numeração romana, a partir do caminho do ficheiro.
+      source_file: Ficheiro normalizado de onde a linha foi lida, relativo a data/.
+
+  stg_registo_biografico__qualifications:
+    description: >-
+      RegistoBiografico CadHabilitacoes, uma linha por habilitação declarada. A XVII e o
+      instantâneo mais antigo guardado como I publicam uma lista; a Constituinte, a II e a III
+      usam o formato mais antigo (chaves em camelCase, um invólucro SOAP que é um objeto ou
+      uma lista).
+    columns:
+      cadastro_id: Id da pessoa, comum a todas as legislaturas e conjuntos de dados (CadId).
+      qualification_id: Id da habilitação no registo (HabId).
+      description_raw: Texto da habilitação tal como publicado (HabDes), nulo quando a AR não o publica.
+      type_code: Código do tipo de habilitação (HabTipoId), tal como publicado.
+      status_code: Código do estado da habilitação (HabEstado), tal como publicado, nulo quando a AR não o publica.
       legislature: Legislatura em numeração romana, a partir do caminho do ficheiro.
       source_file: Ficheiro normalizado de onde a linha foi lida, relativo a data/.
 
@@ -331,6 +346,36 @@ models:
         Legislatura do registo do RegistoBiografico de onde vêm os campos biográficos, a mais
         recente para a pessoa. Só há biografias reais por legislatura para a Constituinte, a II e
         a III; a XVII é o registo atual. Nulo sem registo no RegistoBiografico.
+
+  deputy_qualifications:
+    description: >-
+      Uma linha por habilitação académica declarada no RegistoBiografico (CadHabilitacoes),
+      com a legislatura do ficheiro de onde vem. A XVII é o registo atual; a pasta I é um
+      instantâneo mais antigo do mesmo registo, não as biografias da legislatura I; a
+      Constituinte, a II e a III são os registos históricos (docs/known-gaps.md).
+    quirks:
+      - >-
+        A AR não documenta HabTipoId nem HabEstado. O mart guarda type_code e status_code tal
+        como publicados, sem lhes atribuir um significado. Nos dados atuais aparecem os códigos
+        0 e 9 a 16, e C, F ou nulo, mas isso não é uma documentação da fonte.
+      - >-
+        A ausência de uma linha não significa que a pessoa não tenha habilitações: só que aquele
+        registo não declara nenhuma. "Sem habilitação declarada" não é o mesmo que "sem
+        habilitação". No registo atual (XVII) só parte das pessoas tem pelo menos uma entrada.
+      - >-
+        HabDes é texto livre. description tira só os espaços das pontas; description_raw
+        mantém o texto publicado, incluindo um espaço no fim quando a AR o envia.
+      - >-
+        HabId pode repetir-se de um registo para outro (a mesma pessoa na Constituinte e na
+        II). A unicidade é a combinação de biography_legislature e qualification_id.
+    columns:
+      cadastro_id: Id da pessoa, liga a deputies.
+      biography_legislature: Legislatura do ficheiro do RegistoBiografico de onde vem a linha.
+      qualification_id: Id da habilitação no registo (HabId).
+      description: Texto da habilitação (HabDes), sem espaços nas pontas. Nulo quando a AR não o publica.
+      description_raw: Texto da habilitação (HabDes) tal como publicado, incluindo espaços nas pontas quando os há.
+      type_code: Código do tipo de habilitação (HabTipoId) tal como publicado, sem rótulo.
+      status_code: Código do estado da habilitação (HabEstado) tal como publicado, sem rótulo. Nulo quando a AR não o publica.
 
   mandates:
     description: >-

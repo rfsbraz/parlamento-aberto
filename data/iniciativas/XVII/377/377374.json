@@ -142,6 +142,12 @@
        "TipoDocumento": "Nota técnica",
        "TituloDocumento": "Nota técnica",
        "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c304e5054533834513056444c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764f445931596a64695a6a59744e6a55315a5330304f5759354c546b345a4751744f4464694d544d355a6a4a69596a4d334c6e426b5a673d3d&fich=865b7bf6-655e-49f9-98dd-87b139f2bb37.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2026-12-09",
+       "TipoDocumento": "Relatório",
+       "TituloDocumento": "Relatório projeto de Lei 815-XVII-2.ª (PCP)",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c304e5054533834513056444c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764f5751324d546b794e6a45745a6a63794d5330305a54417a4c546c6a4f5467744e575a685a5455784d7a5179596a42694c6e426b5a673d3d&fich=9d619261-f721-4e03-9c98-5fae51342b0b.pdf&Inline=true"
       }
      ],
      "GpAgendamentoPlenario": null,
@@ -158,10 +164,35 @@
      "PublicacaoRelatorio": null,
      "Relatores": null,
      "RemessaRedaccaoFinal": null,
-     "Remessas": null,
+     "Remessas": [
+      {
+       "dataDocumento": "2026-11-26",
+       "dataRemessa": "2026-12-09",
+       "numeroOficio": null,
+       "observacoes": null,
+       "tipoRemessa": "Relatório/Parecer"
+      }
+     ],
      "Sessao": null,
      "Sigla": null,
-     "Votacao": null
+     "Votacao": [
+      {
+       "ausencias": [
+        "IL",
+        "PCP",
+        "CDS-PP"
+       ],
+       "data": "2026-12-09",
+       "descricao": null,
+       "detalhe": "A Favor: <I>PSD</I>, <I> CH</I>, <I> PS</I>, <I> L</I><BR>Ausência: <I>IL</I>, <I> PCP</I>, <I> CDS-PP</I>",
+       "id": "193434",
+       "publicacao": null,
+       "resultado": "Aprovado",
+       "reuniao": "61",
+       "tipoReuniao": null,
+       "unanime": "unanime"
+      }
+     ]
     }
    ],
    "DataFase": "2026-10-27",

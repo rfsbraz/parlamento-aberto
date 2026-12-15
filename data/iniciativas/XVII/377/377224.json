@@ -1,12 +1,7 @@
 {
  "DataFimleg": null,
  "DataInicioleg": "2026-09-15",
- "IniAnexos": [
-  {
-   "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a49795a47526d4d4449354c546b7a596a59744e44597a4f5331684f575a6d4c57466a4d6a4d774f474e6b4e47526c4d43356b62324e34&fich=22ddf029-93b6-4639-a9ff-ac2308cd4de0.docx&Inline=true",
-   "anexoNome": "Texto (versão 1- de 2026-09-18)"
-  }
- ],
+ "IniAnexos": null,
  "IniAutorDeputados": [
   {
    "GP": "PS",
@@ -2439,7 +2434,20 @@
      "DatafimApreciacaoPublica": null,
      "DatainicioApreciacaoPublica": null,
      "DistribuicaoSubcomissao": null,
-     "Documentos": null,
+     "Documentos": [
+      {
+       "DataDocumento": "2026-12-09",
+       "TipoDocumento": "Relatório",
+       "TituloDocumento": "Relatório da votação na especialidade",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c304e50545338784d6b4e44513070454c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a5957387659574d784e6a6b355a446374597a45314e4330304d5468694c5467344d325174597a67354f444d7a597a52684e7a63334c6e426b5a673d3d&fich=ac1699d7-c154-418b-883d-c89833c4a777.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2026-12-09",
+       "TipoDocumento": "Texto final",
+       "TituloDocumento": "Texto final",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c304e50545338784d6b4e44513070454c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a59573876595455314d546b794e574d744d546b794f4330304e5442694c54677859325974593249324e44566a596a67335a5449314c6e426b5a673d3d&fich=a551925c-1928-450b-81cf-cb645cb87e25.pdf&Inline=true"
+      }
+     ],
      "GpAgendamentoPlenario": null,
      "IdComissao": "8458",
      "Legislatura": null,
@@ -2480,7 +2488,7 @@
  ],
  "IniId": "377224",
  "IniLeg": "XVII",
- "IniLinkTexto": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a4d334e445934595745774c54426d5a5459744e44426c4f4331694e7a4d774c545a6b4e7a4d7a4e5749334d6a49334e79356b62324e34&fich=37468aa0-0fe6-40e8-b730-6d7335b72277.docx&Inline=true",
+ "IniLinkTexto": "",
  "IniNr": "1250",
  "IniObs": null,
  "IniSel": "2",

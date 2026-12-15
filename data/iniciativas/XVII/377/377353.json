@@ -141,6 +141,18 @@
        "TipoDocumento": "Link",
        "TituloDocumento": "Contributos - Consulta Pública",
        "URL": "https://www.parlamento.pt/Cidadania/Paginas/08_ContributosIniciativasII.aspx?ID_Ini=1071"
+      },
+      {
+       "DataDocumento": "2026-12-09",
+       "TipoDocumento": "Nota técnica",
+       "TituloDocumento": "Nota Técnica",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c304e505453387a5130524f4c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a59573876597a42694e7a526c596a4174596a6733597930304f546c684c5749344e4455744e3249784d446b7a4e4755344e6d4a684c6e426b5a673d3d&fich=c0b74eb0-b87c-499a-b845-7b10934e86ba.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2026-12-09",
+       "TipoDocumento": "Relatório",
+       "TituloDocumento": "Relatório - Comissão de Defesa Nacional",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c304e505453387a5130524f4c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764d6d55344e6d55344e546b745a6a5a6c4d7930304f544d784c5745344d6d59744f5459784d544e6d5a574d304d5745324c6e426b5a673d3d&fich=2e86e859-f6e3-4931-a82f-96113fec41a6.pdf&Inline=true"
       }
      ],
      "GpAgendamentoPlenario": null,
@@ -169,7 +181,24 @@
      "Remessas": null,
      "Sessao": null,
      "Sigla": null,
-     "Votacao": null
+     "Votacao": [
+      {
+       "ausencias": [
+        "IL",
+        "L",
+        "CDS-PP"
+       ],
+       "data": "2026-12-09",
+       "descricao": null,
+       "detalhe": "A Favor: <I>PSD</I>, <I> CH</I>, <I> PS</I><BR>Ausência: <I>IL</I>, <I> L</I>, <I> CDS-PP</I>",
+       "id": "193419",
+       "publicacao": null,
+       "resultado": "Aprovado",
+       "reuniao": "52",
+       "tipoReuniao": null,
+       "unanime": "unanime"
+      }
+     ]
     }
    ],
    "DataFase": "2026-10-14",

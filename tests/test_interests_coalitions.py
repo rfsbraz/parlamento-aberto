@@ -207,7 +207,7 @@ def test_every_item_belongs_to_a_declaration(con):
 
 
 # Declarations, items and people per legislature and format.
-# AR rows from the 20 Oct 2026 sync; EpT XVI/XVII from #166 (merged 2026-11-30).
+# AR rows from the 20 Oct 2026 sync; EpT XVI/XVII from #176 (merged 2026-12-07).
 # V3 in XIV has several declarations for some people (111 for 56).
 EXPECTED_FULL = [
     ("XI", "V1", 24, 76, 24),
@@ -216,8 +216,8 @@ EXPECTED_FULL = [
     ("XIV", "V3", 111, 905, 56),
     ("XIV", "V5", 15, 165, 15),
     ("XV", "V5", 98, 678, 98),
-    ("XVI", "EPT", 968, 4650, 293),
-    ("XVII", "EPT", 257, 1095, 138),
+    ("XVI", "EPT", 969, 4656, 293),
+    ("XVII", "EPT", 258, 1108, 138),
 ]
 
 

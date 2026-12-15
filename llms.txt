@@ -81,9 +81,11 @@ Para construir os ficheiros de uma publicação em local, com o uv: `uv run pyth
 
 ## Licença e dados pessoais
 
-- Os marts e o dicionário estão sob CC BY 4.0, com a AR como fonte. Cite assim, com a data `source_updated` do `manifest.json`: Fonte: Assembleia da República, dados abertos, atualizados a AAAA-MM-DD.
+- Os marts e o dicionário estão sob CC BY 4.0, com a AR como fonte, salvo as exceções abaixo. A licença e a atribuição de cada mart estão em `licence` e `attribution` no `manifest.json`, e a data `downloaded` de cada mart é a data de descarga. Para a AR, cite assim, com a data `source_updated`: Fonte: Assembleia da República, dados abertos, atualizados a AAAA-MM-DD.
+- Exceção, EpT: os dados da Entidade para a Transparência (registo de interesses da XVI e da XVII) ficam fora da CC BY e citam a EpT como fonte. Isto vale para `data/ept_*`, para os marts derivados e para as linhas com source = ept.
+- Exceção, listas eleitorais: `ballot_list_seats` vem dos ficheiros da CNE e da SGMAI e `ballot_list_elected` das relações do Diário da República digitalizadas pela CNE. Estão reutilizados ao abrigo da Lei n.º 26/2016, e a CC BY 4.0 cobre só a compilação.
 - Os dados brutos em `data/` são reutilizados nos termos da AR, não sob CC BY. O código é MIT.
-- O repositório republica apenas o que a AR publica. Os números de contribuinte em texto livre são substituídos por `[removido]`.
+- O repositório republica apenas o que a AR publica. O sync substitui por `[removido]` os NIF e números de beneficiário reconhecidos em texto livre, mas isto não cobre todos os identificadores possíveis e o histórico do git não é reescrito: os commits anteriores mantêm os dados tal como a AR os publicou.
 - [LICENSE-DATA](https://github.com/rfsbraz/parlamento-aberto/blob/main/LICENSE-DATA): as regras de licença dos dados.
 
 ## Optional

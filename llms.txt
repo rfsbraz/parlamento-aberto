@@ -1,0 +1,96 @@
+# parlamento-aberto
+
+> Dados abertos da Assembleia da República (AR), limpos, versionados em git e documentados. A fonte em bruto fica em `data/` e cada publicação de dados traz um ficheiro Parquet e um CSV comprimido com gzip por mart. Fonte: Assembleia da República, dados abertos.
+
+Texto em português de Portugal. Os nomes de marts e de colunas estão em inglês.
+
+## Estado atual
+
+- Schema dos dados publicados: schema 1.8.0 em main. Cada publicação indica a sua versão em `schema_version` no `manifest.json`. A versão major muda numa alteração incompatível (uma coluna removida ou renomeada, um tipo alterado).
+- Cada publicação é uma GitHub Release com a tag `data-AAAA-MM-DD` (`-2`, `-3` para a segunda ou terceira do dia).
+- A publicação mais recente fica sempre em https://github.com/rfsbraz/parlamento-aberto/releases/latest/download/<mart>.parquet e https://github.com/rfsbraz/parlamento-aberto/releases/latest/download/<mart>.csv.gz. Troque `latest/download` por `download/<tag>` para fixar uma publicação.
+- Cada publicação tem ainda o `manifest.json` (tag, commit de dados, linhas por mart e por legislatura, licença e hashes dos ficheiros) e o `CHANGELOG.md`.
+
+## Conjuntos de dados
+
+Dados brutos da AR, normalizados, em `data/<conjunto>/<legislatura>/`. Conjuntos: `agenda_parlamentar`, `atividade_deputado`, `atividades`, `composicao_orgaos`, `cooperacao_parlamentar`, `delegacoes_eventuais`, `delegacoes_permanentes`, `diplomas_aprovados`, `grupos_amizade`, `informacao_base`, `iniciativas`, `intervencoes`, `orcamento_estado`, `orcamento_estado_propostas_alteracao`, `perguntas_requerimentos`, `peticoes`, `registo_biografico`, `registo_interesses`, `reunioes_nacionais`, `reunioes_visitas`. O registo de interesses da Entidade para a Transparência (EpT), da XVI e da XVII, fica em `data/ept_registo_interesses/`.
+
+Legislaturas em `data/informacao_base/`: Constituinte, I-A, I-B, II a XVII. A mais recente em `sources.yaml` é a atual.
+
+Os marts publicados, 31, são construídos a partir destes dados. As linhas com source = ept ficam fora dos ficheiros publicados, porque a EpT não está coberta pela CC BY 4.0.
+
+## Estrutura dos ficheiros
+
+- Cada conjunto está dividido por legislatura, com as chaves JSON ordenadas e o UTF-8 como está.
+- Conjuntos aninhados e com muitos registos, como as iniciativas: um ficheiro JSON por registo, em pastas por id, por exemplo `data/iniciativas/XVII/315/315031.json`.
+- Conjuntos planos, como as intervenções: NDJSON com chaves ordenadas, por exemplo `data/intervencoes/XVII/records.ndjson`.
+- `data/_meta/sources.lock.json`: por ficheiro da AR, o SHA-256 da última descarga boa, a data, o número de registos e se está desatualizado (stale).
+- Nenhum ficheiro pode passar os 50 MB.
+- `sources.yaml` lista cada ficheiro da AR por conjunto e legislatura.
+
+## Como consultar
+
+Os CSV começam com uma linha de atribuição antes do cabeçalho: salte uma linha (`skip = 1` no DuckDB, `skiprows=1` no pandas). Os Parquet não a têm. O DuckDB lê os ficheiros diretamente do URL.
+
+```sql
+select year(date) as year, count(*) as votes
+from 'https://github.com/rfsbraz/parlamento-aberto/releases/latest/download/votes.parquet'
+where body = 'plenary'
+group by year
+order by year;
+```
+
+- [Consultar uma publicação](https://github.com/rfsbraz/parlamento-aberto/blob/main/docs/querying.md): exemplos em DuckDB, pandas e R, e como citar a fonte.
+- [Dicionário de dados](https://github.com/rfsbraz/parlamento-aberto/blob/main/docs/dictionary/README.md): uma página por mart, com os tipos e as descrições das colunas.
+
+Para construir os ficheiros de uma publicação em local, com o uv: `uv run python -m parlamento_aberto.release build --data data --out dist --sha "$(git rev-parse HEAD)" --date "$(date +%F)"`.
+
+## Marts
+
+- [legislatures](https://github.com/rfsbraz/parlamento-aberto/blob/main/docs/dictionary/legislatures.md): Uma linha por legislatura.
+- [sessions](https://github.com/rfsbraz/parlamento-aberto/blob/main/docs/dictionary/sessions.md): Uma linha por sessão legislativa.
+- [agenda](https://github.com/rfsbraz/parlamento-aberto/blob/main/docs/dictionary/agenda.md): Uma linha por evento da agenda parlamentar da legislatura atual, a partir de data/agenda_parlamentar/.
+- [electoral_circles](https://github.com/rfsbraz/parlamento-aberto/blob/main/docs/dictionary/electoral_circles.md): Uma linha por círculo eleitoral e por legislatura.
+- [parliamentary_groups](https://github.com/rfsbraz/parlamento-aberto/blob/main/docs/dictionary/parliamentary_groups.md): Uma linha por grupo parlamentar e por legislatura.
+- [coalitions](https://github.com/rfsbraz/parlamento-aberto/blob/main/docs/dictionary/coalitions.md): Uma linha por legislatura, lista da coligação e grupo parlamentar, a partir de seed_coalitions.
+- [ballot_list_seats](https://github.com/rfsbraz/parlamento-aberto/blob/main/docs/dictionary/ballot_list_seats.md): Uma linha por eleição, círculo eleitoral e lista que ganhou pelo menos um lugar, com os lugares tal como publicados pela CNE, de 1979 (I-B) a 2005 (X), e pela SGMAI, de 2009 (XI) a 2025 (XVII).
+- [ballot_list_elected](https://github.com/rfsbraz/parlamento-aberto/blob/main/docs/dictionary/ballot_list_elected.md): Uma linha por deputado eleito, por eleição, círculo eleitoral e lista, de 1979 (I-B) a 1991 (VI), com o nome tal como publicado no Diário da República e o cadastro_id da AR.
+- [deputies](https://github.com/rfsbraz/parlamento-aberto/blob/main/docs/dictionary/deputies.md): Uma linha por pessoa (cadastro_id) que aparece em qualquer lista, eleita ou não.
+- [deputy_qualifications](https://github.com/rfsbraz/parlamento-aberto/blob/main/docs/dictionary/deputy_qualifications.md): Uma linha por habilitação académica declarada no RegistoBiografico (CadHabilitacoes), com a legislatura do ficheiro de onde vem.
+- [mandates](https://github.com/rfsbraz/parlamento-aberto/blob/main/docs/dictionary/mandates.md): Uma linha por deputado, legislatura e período de situação (DepSituacao), tal como publicado.
+- [group_memberships](https://github.com/rfsbraz/parlamento-aberto/blob/main/docs/dictionary/group_memberships.md): Uma linha por deputado, legislatura e período num grupo parlamentar (DepGP).
+- [initiatives](https://github.com/rfsbraz/parlamento-aberto/blob/main/docs/dictionary/initiatives.md): Uma linha por iniciativa.
+- [initiative_authors](https://github.com/rfsbraz/parlamento-aberto/blob/main/docs/dictionary/initiative_authors.md): Uma linha por autor de uma iniciativa.
+- [votes](https://github.com/rfsbraz/parlamento-aberto/blob/main/docs/dictionary/votes.md): Uma linha por id de votação, a partir dos arrays Votacao dos eventos das Iniciativas (plenário), das suas entradas Comissao (comissão) e dos arrays VotacaoDebate das Atividades (plenário).
+- [initiative_votes](https://github.com/rfsbraz/parlamento-aberto/blob/main/docs/dictionary/initiative_votes.md): Liga as votações em plenário e em comissão às iniciativas e eventos em que são publicadas.
+- [initiative_events](https://github.com/rfsbraz/parlamento-aberto/blob/main/docs/dictionary/initiative_events.md): Uma linha por evento (fase) de uma iniciativa, a partir de IniEventos, com a ordem dos eventos dentro da iniciativa.
+- [phase_codes](https://github.com/rfsbraz/parlamento-aberto/blob/main/docs/dictionary/phase_codes.md): Uma linha por código de fase dos eventos das iniciativas, com a categoria de desfecho que a fase indica.
+- [vote_group_positions](https://github.com/rfsbraz/parlamento-aberto/blob/main/docs/dictionary/vote_group_positions.md): Uma linha por votação, grupo e sentido de voto, a partir do detalhe lido.
+- [vote_deputy_dissents](https://github.com/rfsbraz/parlamento-aberto/blob/main/docs/dictionary/vote_deputy_dissents.md): Uma linha por deputado nomeado no detalhe de uma votação, normalmente por votar de forma diferente do seu grupo, ou nomeado como ausente no campo ausencias de uma votação sem detalhe.
+- [interventions](https://github.com/rfsbraz/parlamento-aberto/blob/main/docs/dictionary/interventions.md): Uma linha por intervenção em plenário, com debate, orador e referência no Diário.
+- [questions](https://github.com/rfsbraz/parlamento-aberto/blob/main/docs/dictionary/questions.md): Uma linha por pergunta ou requerimento que um deputado enviou ao Governo ou a outro organismo público.
+- [question_authors](https://github.com/rfsbraz/parlamento-aberto/blob/main/docs/dictionary/question_authors.md): Uma linha por pergunta e autor.
+- [question_recipients](https://github.com/rfsbraz/parlamento-aberto/blob/main/docs/dictionary/question_recipients.md): Uma linha por pergunta e organismo destinatário.
+- [interest_declarations](https://github.com/rfsbraz/parlamento-aberto/blob/main/docs/dictionary/interest_declarations.md): Uma linha por declaração no registo de interesses, de duas fontes: os dados abertos da AR (source = ar_open_data, XI a XV) e a Entidade para a Transparência (source = ept, XVI e XVII).
+- [interests](https://github.com/rfsbraz/parlamento-aberto/blob/main/docs/dictionary/interests.md): Uma linha por interesse declarado, das mesmas duas fontes de interest_declarations (ar_open_data, XI a XV, e ept, XVI e XVII): atividades e cargos, cargos sociais, sociedades, apoios, serviços e outras situações.
+- [interest_declaration_fields](https://github.com/rfsbraz/parlamento-aberto/blob/main/docs/dictionary/interest_declaration_fields.md): Uma linha por campo visível dos separadores 2 (dados pessoais) e 3 (rendimentos e património) das declarações da EpT da XVI e da XVII.
+- [interest_declaration_attachments](https://github.com/rfsbraz/parlamento-aberto/blob/main/docs/dictionary/interest_declaration_attachments.md): Uma linha por anexo das declarações da EpT da XVI e da XVII.
+- [interest_associations](https://github.com/rfsbraz/parlamento-aberto/blob/main/docs/dictionary/interest_associations.md): Uma linha por filiação ou função em entidades de natureza associativa declarada à EpT na XVI e na XVII. Fica fora de interests para poder sair sozinha.
+- [plenary_attendance](https://github.com/rfsbraz/parlamento-aberto/blob/main/docs/dictionary/plenary_attendance.md): Uma linha por reunião plenária e pessoa na sua lista de presenças.
+- [plenary_attendance_summary](https://github.com/rfsbraz/parlamento-aberto/blob/main/docs/dictionary/plenary_attendance_summary.md): Uma linha por legislatura, pessoa, grupo e tipo de reunião (solene ou comemorativa, ou não), a partir de plenary_attendance: o número de reuniões nas listas de presenças e quantas caem em cada categoria, para que qualquer taxa se possa calcular.
+
+## Licença e dados pessoais
+
+- Os marts e o dicionário estão sob CC BY 4.0, com a AR como fonte, salvo as exceções abaixo. A licença e a atribuição de cada mart estão em `licence` e `attribution` no `manifest.json`, e a data `downloaded` de cada mart é a data de descarga. Para a AR, cite assim, com a data `source_updated`: Fonte: Assembleia da República, dados abertos, atualizados a AAAA-MM-DD.
+- Exceção, EpT: os dados da Entidade para a Transparência (registo de interesses da XVI e da XVII) ficam fora da CC BY e citam a EpT como fonte. Isto vale para `data/ept_*`, para os marts derivados e para as linhas com source = ept.
+- Exceção, listas eleitorais: `ballot_list_seats` vem dos ficheiros da CNE e da SGMAI e `ballot_list_elected` das relações do Diário da República digitalizadas pela CNE. Estão reutilizados ao abrigo da Lei n.º 26/2016, e a CC BY 4.0 cobre só a compilação.
+- Os dados brutos em `data/` são reutilizados nos termos da AR, não sob CC BY. O código é MIT.
+- O repositório republica apenas o que a AR publica. O sync substitui por `[removido]` os NIF e números de beneficiário reconhecidos em texto livre, mas isto não cobre todos os identificadores possíveis e o histórico do git não é reescrito: os commits anteriores mantêm os dados tal como a AR os publicou.
+- [LICENSE-DATA](https://github.com/rfsbraz/parlamento-aberto/blob/main/LICENSE-DATA): as regras de licença dos dados.
+
+## Optional
+
+- [README](https://github.com/rfsbraz/parlamento-aberto/blob/main/README.md): desenvolvimento, descarga dos dados da AR e publicações de dados.
+- [Lacunas conhecidas na fonte](https://github.com/rfsbraz/parlamento-aberto/blob/main/docs/known-gaps.md): o que a AR não publica.
+- [Changelog dos dados](https://github.com/rfsbraz/parlamento-aberto/blob/main/docs/data-changelog.md): alterações aos marts publicados.
+- [Desenho](https://github.com/rfsbraz/parlamento-aberto/blob/main/docs/design.md): o desenho do pipeline.

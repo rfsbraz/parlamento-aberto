@@ -3,6 +3,10 @@
  "DataInicioleg": "2026-09-15",
  "IniAnexos": [
   {
+   "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a51785a6a45785a5464684c57557a596d49744e4759354e793034597a526a4c544d31596d45794d3259344d6a5a695a43356b62324e34&fich=41f11e7a-e3bb-4f97-8c4c-35ba23f826bd.docx&Inline=true",
+   "anexoNome": "Texto da iniciativa"
+  },
+  {
    "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c324669595456694d6a526d4c546b30593259744e4751794f5330354e7a63354c54526a4e6d5a6a4e546b774e5463304d4335775a47593d&fich=aba5b24f-94cf-4d29-9779-4c6fc5905740.pdf&Inline=true",
    "anexoNome": "A.I.G"
   }
@@ -325,7 +329,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c3251334d6d49774d6a426a4c5749324e6a41744e445179596931695a6a497a4c54686a4e32497a596a4e6a4d7a41314d69356b62324e34&fich=d72b020c-b660-442b-bf23-8c7b3b3c3052.docx&Inline=true",
+     "anexoNome": "Nota de Admissibilidade"
+    }
+   ],
    "CodigoFase": "10",
    "Comissao": null,
    "DataFase": "2026-11-27",
@@ -376,7 +385,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c3251334d6d49774d6a426a4c5749324e6a41744e445179596931695a6a497a4c54686a4e32497a596a4e6a4d7a41314d69356b62324e34&fich=d72b020c-b660-442b-bf23-8c7b3b3c3052.docx&Inline=true",
+     "anexoNome": "Nota de Admissibilidade"
+    }
+   ],
    "CodigoFase": "180",
    "Comissao": [
     {
@@ -445,7 +459,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c3251334d6d49774d6a426a4c5749324e6a41744e445179596931695a6a497a4c54686a4e32497a596a4e6a4d7a41314d69356b62324e34&fich=d72b020c-b660-442b-bf23-8c7b3b3c3052.docx&Inline=true",
+     "anexoNome": "Nota de Admissibilidade"
+    }
+   ],
    "CodigoFase": "21",
    "Comissao": null,
    "DataFase": "2026-12-04",
@@ -464,11 +483,225 @@
    "RecursoGP": null,
    "TextosAprovados": null,
    "Votacao": null
+  },
+  {
+   "ActId": "82872",
+   "ActividadesConjuntas": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c3251334d6d49774d6a426a4c5749324e6a41744e445179596931695a6a497a4c54686a4e32497a596a4e6a4d7a41314d69356b62324e34&fich=d72b020c-b660-442b-bf23-8c7b3b3c3052.docx&Inline=true",
+     "anexoNome": "Nota de Admissibilidade"
+    }
+   ],
+   "CodigoFase": "190",
+   "Comissao": null,
+   "DataFase": "2026-12-09",
+   "EvtId": "10",
+   "Fase": "Discussão generalidade",
+   "IniciativasConjuntas": [
+    {
+     "autor": "PSD",
+     "dataEntrada": null,
+     "descTipo": "Projeto de Lei",
+     "id": "377345",
+     "leg": "XVII",
+     "nr": "804",
+     "publicacao": null,
+     "sel": "2",
+     "tipo": "J",
+     "titulo": "Reforça a proteção dos advogados em matéria de parentalidade, doença grave e gravidez de risco"
+    },
+    {
+     "autor": "PS",
+     "dataEntrada": null,
+     "descTipo": "Projeto de Lei",
+     "id": "377351",
+     "leg": "XVII",
+     "nr": "805",
+     "publicacao": null,
+     "sel": "2",
+     "tipo": "J",
+     "titulo": "Altera o Código de Processo Civil e o Código de Processo Penal, reforçando os direitos dos Advogados em caso de doença grave ou exercício dos direitos de parentalidade, bem como à 3ª alteração ao Decreto-Lei n.º 131/2009, de 1 de junho, na sua redação em vigor"
+    },
+    {
+     "autor": "PCP",
+     "dataEntrada": null,
+     "descTipo": "Projeto de Lei",
+     "id": "377389",
+     "leg": "XVII",
+     "nr": "820",
+     "publicacao": null,
+     "sel": "2",
+     "tipo": "J",
+     "titulo": "Regula as relações de trabalho no exercício profissional da advocacia e reforça a proteção social dos advogados na parentalidade, na doença, na gravidez de risco e no luto, procede à terceira alteração ao Decreto-Lei n.º 131/2009, de 1 de junho, e altera o Código de Processo Civil"
+    },
+    {
+     "autor": "L",
+     "dataEntrada": null,
+     "descTipo": "Projeto de Lei",
+     "id": "377420",
+     "leg": "XVII",
+     "nr": "830",
+     "publicacao": null,
+     "sel": "2",
+     "tipo": "J",
+     "titulo": "Alarga a proteção dos advogados em matéria de assistência a filho, luto e interrupção da gravidez"
+    },
+    {
+     "autor": "PAN",
+     "dataEntrada": null,
+     "descTipo": "Projeto de Lei",
+     "id": "377436",
+     "leg": "XVII",
+     "nr": "841",
+     "publicacao": null,
+     "sel": "2",
+     "tipo": "J",
+     "titulo": "Garante a advogados e solicitadores o direito a suspender prazos e a adiar atos processuais na parentalidade, na doença, nas complicações da gravidez e no luto "
+    },
+    {
+     "autor": "BE",
+     "dataEntrada": null,
+     "descTipo": "Projeto de Lei",
+     "id": "377451",
+     "leg": "XVII",
+     "nr": "849",
+     "publicacao": null,
+     "sel": "2",
+     "tipo": "J",
+     "titulo": "Aproxima os direitos de advogadas e advogados aos direitos reconhecidos a todos os trabalhadores em situação de doença, incapacidade, luto e parentalidade (Altera o Decreto-Lei n.º 131/2009, de 01 de junho, que consagra o direito dos advogados ao adiamento de atos processuais em que devam intervir em caso de maternidade, paternidade e luto e regula o respetivo exercício)"
+    }
+   ],
+   "Intervencoesdebates": [
+    {
+     "dataReuniaoPlenaria": "2026-12-09",
+     "oradores": null
+    }
+   ],
+   "Links": null,
+   "ObsFase": null,
+   "OevId": "1755079",
+   "OevTextId": null,
+   "PcpublicasConjuntas": null,
+   "PeticoesConjuntas": null,
+   "PublicacaoFase": null,
+   "RecursoDeputados": null,
+   "RecursoGP": null,
+   "TextosAprovados": null,
+   "Votacao": null
+  },
+  {
+   "ActId": null,
+   "ActividadesConjuntas": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c3251334d6d49774d6a426a4c5749324e6a41744e445179596931695a6a497a4c54686a4e32497a596a4e6a4d7a41314d69356b62324e34&fich=d72b020c-b660-442b-bf23-8c7b3b3c3052.docx&Inline=true",
+     "anexoNome": "Nota de Admissibilidade"
+    }
+   ],
+   "CodigoFase": "250",
+   "Comissao": null,
+   "DataFase": "2026-12-10",
+   "EvtId": "13",
+   "Fase": "Votação na generalidade",
+   "IniciativasConjuntas": null,
+   "Intervencoesdebates": null,
+   "Links": null,
+   "ObsFase": null,
+   "OevId": "1755177",
+   "OevTextId": null,
+   "PcpublicasConjuntas": null,
+   "PeticoesConjuntas": null,
+   "PublicacaoFase": null,
+   "RecursoDeputados": null,
+   "RecursoGP": null,
+   "TextosAprovados": null,
+   "Votacao": [
+    {
+     "ausencias": null,
+     "data": "2026-12-10",
+     "descricao": null,
+     "detalhe": "A Favor: <I>CH</I>, <I> BE</I>, <I> PAN</I>, <I> JPP</I><BR>Abstenção:<I>PSD</I>, <I> PS</I>, <I> IL</I>, <I> L</I>, <I> PCP</I>, <I> CDS-PP</I>",
+     "id": "193459",
+     "publicacao": null,
+     "resultado": "Aprovado",
+     "reuniao": "27",
+     "tipoReuniao": "RP",
+     "unanime": null
+    }
+   ]
+  },
+  {
+   "ActId": null,
+   "ActividadesConjuntas": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c3251334d6d49774d6a426a4c5749324e6a41744e445179596931695a6a497a4c54686a4e32497a596a4e6a4d7a41314d69356b62324e34&fich=d72b020c-b660-442b-bf23-8c7b3b3c3052.docx&Inline=true",
+     "anexoNome": "Nota de Admissibilidade"
+    }
+   ],
+   "CodigoFase": "270",
+   "Comissao": [
+    {
+     "AccId": "120087",
+     "AguardaAgendamentoPlenario": null,
+     "Audicoes": null,
+     "Audiencias": null,
+     "Competente": "S",
+     "DataAgendamentoDiscussao": null,
+     "DataAgendamentoPlenario": "0001-01-01T00:00:00",
+     "DataDistribuicao": "2026-12-10",
+     "DataDistruibuicaoSubcomissao": null,
+     "DataEntrada": null,
+     "DataMotivoNaoParecer": null,
+     "DataRelatorio": null,
+     "DataRemessa": null,
+     "DataReqAgendamentoPlenario": null,
+     "DatafimApreciacaoPublica": null,
+     "DatainicioApreciacaoPublica": null,
+     "DistribuicaoSubcomissao": null,
+     "Documentos": null,
+     "GpAgendamentoPlenario": null,
+     "IdComissao": "8447",
+     "Legislatura": null,
+     "MotivoNaoParecer": null,
+     "Nome": "Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias ",
+     "Numero": "8447",
+     "Observacao": null,
+     "PareceresRecebidos": null,
+     "PedidosParecer": null,
+     "Prorrogado": null,
+     "Publicacao": null,
+     "PublicacaoRelatorio": null,
+     "Relatores": null,
+     "RemessaRedaccaoFinal": null,
+     "Remessas": null,
+     "Sessao": null,
+     "Sigla": null,
+     "Votacao": null
+    }
+   ],
+   "DataFase": "2026-12-10",
+   "EvtId": "14",
+   "Fase": "Baixa comissão especialidade",
+   "IniciativasConjuntas": null,
+   "Intervencoesdebates": null,
+   "Links": null,
+   "ObsFase": null,
+   "OevId": "1755178",
+   "OevTextId": null,
+   "PcpublicasConjuntas": null,
+   "PeticoesConjuntas": null,
+   "PublicacaoFase": null,
+   "RecursoDeputados": null,
+   "RecursoGP": null,
+   "TextosAprovados": null,
+   "Votacao": null
   }
  ],
  "IniId": "377422",
  "IniLeg": "XVII",
- "IniLinkTexto": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a51785a6a45785a5464684c57557a596d49744e4759354e793034597a526a4c544d31596d45794d3259344d6a5a695a43356b62324e34&fich=41f11e7a-e3bb-4f97-8c4c-35ba23f826bd.docx&Inline=true",
+ "IniLinkTexto": "",
  "IniNr": "832",
  "IniObs": null,
  "IniSel": "2",

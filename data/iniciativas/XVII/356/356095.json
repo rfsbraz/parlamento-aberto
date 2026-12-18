@@ -1,7 +1,12 @@
 {
  "DataFimleg": "2026-09-14",
  "DataInicioleg": "2025-06-03",
- "IniAnexos": null,
+ "IniAnexos": [
+  {
+   "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a4d304d6d51794e6a59344c5451774f5755744e4451795a4330344d5745794c574e684e7a4d30595755774d445a684f53356b62324e34&fich=342d2668-409e-442d-81a2-ca734ae006a9.docx&Inline=true",
+   "anexoNome": "Texto "
+  }
+ ],
  "IniAutorDeputados": [
   {
    "GP": "PAN",
@@ -25,7 +30,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a646c4d7a5a6b593246684c5463304d4467744e44426c5a5330354e7a59354c546b33596a51344d544d794f47566d5953356b62324e34&fich=7e36dcaa-7408-40ee-9769-97b481328efa.docx&Inline=true",
+     "anexoNome": "Sugestão de redação final"
+    }
+   ],
    "CodigoFase": "10",
    "Comissao": null,
    "DataFase": "2026-02-09",
@@ -48,7 +58,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a646c4d7a5a6b593246684c5463304d4467744e44426c5a5330354e7a59354c546b33596a51344d544d794f47566d5953356b62324e34&fich=7e36dcaa-7408-40ee-9769-97b481328efa.docx&Inline=true",
+     "anexoNome": "Sugestão de redação final"
+    }
+   ],
    "CodigoFase": "20",
    "Comissao": null,
    "DataFase": "2026-02-11",
@@ -71,7 +86,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a646c4d7a5a6b593246684c5463304d4467744e44426c5a5330354e7a59354c546b33596a51344d544d794f47566d5953356b62324e34&fich=7e36dcaa-7408-40ee-9769-97b481328efa.docx&Inline=true",
+     "anexoNome": "Sugestão de redação final"
+    }
+   ],
    "CodigoFase": "181",
    "Comissao": [
     {
@@ -140,7 +160,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a646c4d7a5a6b593246684c5463304d4467744e44426c5a5330354e7a59354c546b33596a51344d544d794f47566d5953356b62324e34&fich=7e36dcaa-7408-40ee-9769-97b481328efa.docx&Inline=true",
+     "anexoNome": "Sugestão de redação final"
+    }
+   ],
    "CodigoFase": "21",
    "Comissao": null,
    "DataFase": "2026-02-12",
@@ -163,7 +188,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a646c4d7a5a6b593246684c5463304d4467744e44426c5a5330354e7a59354c546b33596a51344d544d794f47566d5953356b62324e34&fich=7e36dcaa-7408-40ee-9769-97b481328efa.docx&Inline=true",
+     "anexoNome": "Sugestão de redação final"
+    }
+   ],
    "CodigoFase": "335",
    "Comissao": null,
    "DataFase": "2026-03-06",
@@ -246,7 +276,14 @@
      "DatafimApreciacaoPublica": null,
      "DatainicioApreciacaoPublica": null,
      "DistribuicaoSubcomissao": null,
-     "Documentos": null,
+     "Documentos": [
+      {
+       "DataDocumento": "2026-04-08",
+       "TipoDocumento": "Redação final",
+       "TituloDocumento": "Redação Final – Deliberação da Comissão",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c304e50545338784d454e5555314e4a4c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764d5441785a6a6b344e3251745a4749774f4330304f54646d4c546732595449744e6a4d325a6a6b324d6d59795a574a684c6e426b5a673d3d&fich=101f987d-db08-497f-86a2-636f962f2eba.pdf&Inline=true"
+      }
+     ],
      "GpAgendamentoPlenario": null,
      "IdComissao": "8456",
      "Legislatura": null,
@@ -287,7 +324,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a646c4d7a5a6b593246684c5463304d4467744e44426c5a5330354e7a59354c546b33596a51344d544d794f47566d5953356b62324e34&fich=7e36dcaa-7408-40ee-9769-97b481328efa.docx&Inline=true",
+     "anexoNome": "Sugestão de redação final"
+    }
+   ],
    "CodigoFase": "360",
    "Comissao": null,
    "DataFase": "2026-04-16",
@@ -310,7 +352,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a646c4d7a5a6b593246684c5463304d4467744e44426c5a5330354e7a59354c546b33596a51344d544d794f47566d5953356b62324e34&fich=7e36dcaa-7408-40ee-9769-97b481328efa.docx&Inline=true",
+     "anexoNome": "Sugestão de redação final"
+    }
+   ],
    "CodigoFase": "400",
    "Comissao": null,
    "DataFase": "2026-04-16",
@@ -333,7 +380,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a646c4d7a5a6b593246684c5463304d4467744e44426c5a5330354e7a59354c546b33596a51344d544d794f47566d5953356b62324e34&fich=7e36dcaa-7408-40ee-9769-97b481328efa.docx&Inline=true",
+     "anexoNome": "Sugestão de redação final"
+    }
+   ],
    "CodigoFase": "600",
    "Comissao": null,
    "DataFase": "2026-04-20",
@@ -356,7 +408,7 @@
  ],
  "IniId": "356095",
  "IniLeg": "XVII",
- "IniLinkTexto": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a4d304d6d51794e6a59344c5451774f5755744e4451795a4330344d5745794c574e684e7a4d30595755774d445a684f53356b62324e34&fich=342d2668-409e-442d-81a2-ca734ae006a9.docx&Inline=true",
+ "IniLinkTexto": "",
  "IniNr": "559",
  "IniObs": null,
  "IniSel": "1",

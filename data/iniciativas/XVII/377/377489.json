@@ -1,7 +1,12 @@
 {
  "DataFimleg": null,
  "DataInicioleg": "2026-09-15",
- "IniAnexos": null,
+ "IniAnexos": [
+  {
+   "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a5178595459344e44686a4c574d30596d51744e4455315a43303559544e6c4c54646859575534595755304d5459324d69356b62324e34&fich=41a6848c-c4bd-455d-9a3e-7aae8ae41662.docx&Inline=true",
+   "anexoNome": "Texto"
+  }
+ ],
  "IniAutorDeputados": [
   {
    "GP": "PCP",
@@ -47,6 +52,11 @@
    "GP": "L",
    "idCadastro": "7337",
    "nome": "Rui Tavares"
+  },
+  {
+   "GP": "L",
+   "idCadastro": "8491",
+   "nome": "Filipa Pinto"
   }
  ],
  "IniAutorGruposParlamentares": [
@@ -94,7 +104,7 @@
  ],
  "IniId": "377489",
  "IniLeg": "XVII",
- "IniLinkTexto": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a5178595459344e44686a4c574d30596d51744e4455315a43303559544e6c4c54646859575534595755304d5459324d69356b62324e34&fich=41a6848c-c4bd-455d-9a3e-7aae8ae41662.docx&Inline=true",
+ "IniLinkTexto": "",
  "IniNr": "21",
  "IniObs": null,
  "IniSel": "2",

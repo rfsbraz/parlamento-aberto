@@ -1,7 +1,12 @@
 {
  "DataFimleg": null,
  "DataInicioleg": "2026-09-15",
- "IniAnexos": null,
+ "IniAnexos": [
+  {
+   "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a4178596d597a59544e6c4c546c684d6d49744e4467314f4330344e574e6b4c5463345a4441344d6a59314e6a466c4e43356b62324e34&fich=01bf3a3e-9a2b-4858-85cd-78d0826561e4.docx&Inline=true",
+   "anexoNome": "Texto"
+  }
+ ],
  "IniAutorDeputados": null,
  "IniAutorGruposParlamentares": null,
  "IniAutorOutros": {
@@ -85,6 +90,42 @@
    "ActId": null,
    "ActividadesConjuntas": null,
    "AnexosFase": null,
+   "CodigoFase": "315",
+   "Comissao": null,
+   "DataFase": "2026-12-04",
+   "EvtId": "196",
+   "Fase": "Votação final",
+   "IniciativasConjuntas": null,
+   "Intervencoesdebates": null,
+   "Links": null,
+   "ObsFase": null,
+   "OevId": "1755026",
+   "OevTextId": null,
+   "PcpublicasConjuntas": null,
+   "PeticoesConjuntas": null,
+   "PublicacaoFase": null,
+   "RecursoDeputados": null,
+   "RecursoGP": null,
+   "TextosAprovados": null,
+   "Votacao": [
+    {
+     "ausencias": null,
+     "data": "2026-12-04",
+     "descricao": null,
+     "detalhe": null,
+     "id": "193409",
+     "publicacao": null,
+     "resultado": "Aprovado",
+     "reuniao": "25",
+     "tipoReuniao": "RP",
+     "unanime": "unanime"
+    }
+   ]
+  },
+  {
+   "ActId": null,
+   "ActividadesConjuntas": null,
+   "AnexosFase": null,
    "CodigoFase": "360",
    "Comissao": null,
    "DataFase": "2026-12-04",
@@ -131,42 +172,29 @@
    "ActId": null,
    "ActividadesConjuntas": null,
    "AnexosFase": null,
-   "CodigoFase": "315",
+   "CodigoFase": "600",
    "Comissao": null,
-   "DataFase": "2026-12-04",
-   "EvtId": "196",
-   "Fase": "Votação final",
+   "DataFase": "2026-12-10",
+   "EvtId": "44",
+   "Fase": "Resolução da AR (Publicação DR)",
    "IniciativasConjuntas": null,
    "Intervencoesdebates": null,
    "Links": null,
    "ObsFase": null,
-   "OevId": "1755026",
-   "OevTextId": null,
+   "OevId": "1755064",
+   "OevTextId": "136100",
    "PcpublicasConjuntas": null,
    "PeticoesConjuntas": null,
    "PublicacaoFase": null,
    "RecursoDeputados": null,
    "RecursoGP": null,
-   "TextosAprovados": null,
-   "Votacao": [
-    {
-     "ausencias": null,
-     "data": "2026-12-04",
-     "descricao": null,
-     "detalhe": null,
-     "id": "193409",
-     "publicacao": null,
-     "resultado": "Aprovado",
-     "reuniao": "25",
-     "tipoReuniao": "RP",
-     "unanime": "unanime"
-    }
-   ]
+   "TextosAprovados": "136100",
+   "Votacao": null
   }
  ],
  "IniId": "377460",
  "IniLeg": "XVII",
- "IniLinkTexto": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a4178596d597a59544e6c4c546c684d6d49744e4467314f4330344e574e6b4c5463345a4441344d6a59314e6a466c4e43356b62324e34&fich=01bf3a3e-9a2b-4858-85cd-78d0826561e4.docx&Inline=true",
+ "IniLinkTexto": "",
  "IniNr": "1375",
  "IniObs": null,
  "IniSel": "2",

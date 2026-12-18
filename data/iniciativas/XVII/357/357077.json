@@ -1,7 +1,12 @@
 {
  "DataFimleg": "2026-09-14",
  "DataInicioleg": "2025-06-03",
- "IniAnexos": null,
+ "IniAnexos": [
+  {
+   "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a457a596a417a59574d314c545135596d45744e44426b4f4330354e6d5a6b4c5445784e44526b4f5445775a4441785979356b62324e34&fich=13b03ac5-49ba-40d8-96fd-1144d910d01c.docx&Inline=true",
+   "anexoNome": "Texto"
+  }
+ ],
  "IniAutorDeputados": [
   {
    "GP": "CDS-PP",
@@ -120,7 +125,14 @@
      "DatafimApreciacaoPublica": null,
      "DatainicioApreciacaoPublica": null,
      "DistribuicaoSubcomissao": null,
-     "Documentos": null,
+     "Documentos": [
+      {
+       "DataDocumento": "2026-09-09",
+       "TipoDocumento": "Outro",
+       "TituloDocumento": "Informação - Discussão em Plenário",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c304e50545338784d454e5555314e4a4c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764d325930597a517a596a49744d444a6a4e4330305a6a6c6a4c57466c597a49744f4445344f54566d4d44677a4e4445314c6e426b5a673d3d&fich=3f4c43b2-02c4-4f9c-aec2-81895f083415.pdf&Inline=true"
+      }
+     ],
      "GpAgendamentoPlenario": null,
      "IdComissao": "8456",
      "Legislatura": null,
@@ -175,7 +187,48 @@
      "id": "377301",
      "leg": "XVII",
      "nr": "1290",
-     "publicacao": null,
+     "publicacao": [
+      {
+       "URLDiario": "https://debates.parlamento.pt/catalogo/r3/dar/01/17/02/009/2026-10-09/96?pgs=96-111&org=PLC",
+       "debateDtReu": null,
+       "idAct": null,
+       "idDeb": null,
+       "idInt": null,
+       "idPag": "76961",
+       "obs": null,
+       "pag": [
+        "96-111"
+       ],
+       "pagFinalDiarioSupl": null,
+       "pubLeg": "XVII",
+       "pubNr": "9",
+       "pubSL": "2",
+       "pubTipo": "DAR I série",
+       "pubTp": "D",
+       "pubdt": "2026-10-09",
+       "supl": null
+      },
+      {
+       "URLDiario": "https://debates.parlamento.pt/catalogo/r3/dar/01/17/02/009/2026-10-09/96?pgs=96-111&org=PLC",
+       "debateDtReu": null,
+       "idAct": null,
+       "idDeb": null,
+       "idInt": null,
+       "idPag": "76961",
+       "obs": null,
+       "pag": [
+        "96-111"
+       ],
+       "pagFinalDiarioSupl": null,
+       "pubLeg": "XVII",
+       "pubNr": "9",
+       "pubSL": "2",
+       "pubTipo": "DAR I série",
+       "pubTp": "D",
+       "pubdt": "2026-10-09",
+       "supl": null
+      }
+     ],
      "sel": "2",
      "tipo": "R",
      "titulo": "Recomenda ao Governo a criação de um regime voluntário de reforma parcial, com proteção dos direitos à pensão e valorização das carreiras contributivas"
@@ -187,7 +240,48 @@
      "id": "377311",
      "leg": "XVII",
      "nr": "1293",
-     "publicacao": null,
+     "publicacao": [
+      {
+       "URLDiario": "https://debates.parlamento.pt/catalogo/r3/dar/01/17/02/009/2026-10-09/96?pgs=96-111&org=PLC",
+       "debateDtReu": null,
+       "idAct": null,
+       "idDeb": null,
+       "idInt": null,
+       "idPag": "76961",
+       "obs": null,
+       "pag": [
+        "96-111"
+       ],
+       "pagFinalDiarioSupl": null,
+       "pubLeg": "XVII",
+       "pubNr": "9",
+       "pubSL": "2",
+       "pubTipo": "DAR I série",
+       "pubTp": "D",
+       "pubdt": "2026-10-09",
+       "supl": null
+      },
+      {
+       "URLDiario": "https://debates.parlamento.pt/catalogo/r3/dar/01/17/02/009/2026-10-09/96?pgs=96-111&org=PLC",
+       "debateDtReu": null,
+       "idAct": null,
+       "idDeb": null,
+       "idInt": null,
+       "idPag": "76961",
+       "obs": null,
+       "pag": [
+        "96-111"
+       ],
+       "pagFinalDiarioSupl": null,
+       "pubLeg": "XVII",
+       "pubNr": "9",
+       "pubSL": "2",
+       "pubTipo": "DAR I série",
+       "pubTp": "D",
+       "pubdt": "2026-10-09",
+       "supl": null
+      }
+     ],
      "sel": "2",
      "tipo": "R",
      "titulo": "Recomenda ao Governo o desenvolvimento de um modelo de reforma parcial, priorizando trabalhadores por turnos e com trabalho noturno"
@@ -196,7 +290,61 @@
    "Intervencoesdebates": [
     {
      "dataReuniaoPlenaria": "2026-10-08",
-     "oradores": null
+     "oradores": [
+      {
+       "convidados": {
+        "cargo": null,
+        "honra": null,
+        "nome": null,
+        "pais": null
+       },
+       "deputadosOradores": [
+        {
+         "GP": "CDS-PP",
+         "idCadastro": "8723",
+         "nome": "Paulo Núncio"
+        }
+       ],
+       "faseDebate": null,
+       "faseSessao": "P",
+       "horaInicio": "14:30",
+       "horaTermo": "19:39",
+       "linkVideo": [
+        {
+         "link": "https://av.parlamento.pt/videos/Plenary/17/2/9/119"
+        }
+       ],
+       "membrosGoverno": {
+        "cargo": null,
+        "governo": null,
+        "nome": null
+       },
+       "publicacao": [
+        {
+         "URLDiario": "https://debates.parlamento.pt/catalogo/r3/dar/01/17/02/009/2026-10-09/96?pgs=96-97&org=PLC",
+         "debateDtReu": null,
+         "idAct": null,
+         "idDeb": null,
+         "idInt": "506308",
+         "idPag": null,
+         "obs": null,
+         "pag": [
+          "96-97"
+         ],
+         "pagFinalDiarioSupl": null,
+         "pubLeg": "XVII",
+         "pubNr": "9",
+         "pubSL": "2",
+         "pubTipo": "DAR I série",
+         "pubTp": "D",
+         "pubdt": "2026-10-09",
+         "supl": null
+        }
+       ],
+       "sumario": "Recomenda ao Governo que introduza mecanismos de reforma a tempo parcial que permitam prolongar a vida ativa, continuar a trabalhar e a acumular rendimentos do trabalho e de pensões; Recomenda ao Governo a criação de um regime voluntário de reforma parcial, com proteção dos direitos à pensão e valorização das carreiras contributivas; Recomenda ao Governo o desenvolvimento de um modelo de reforma parcial, priorizando trabalhadores por turnos e com trabalho noturno",
+       "teor": null
+      }
+     ]
     }
    ],
    "Links": null,
@@ -205,7 +353,28 @@
    "OevTextId": null,
    "PcpublicasConjuntas": null,
    "PeticoesConjuntas": null,
-   "PublicacaoFase": null,
+   "PublicacaoFase": [
+    {
+     "URLDiario": "https://debates.parlamento.pt/catalogo/r3/dar/01/17/02/009/2026-10-09/96?pgs=96-111&org=PLC",
+     "debateDtReu": null,
+     "idAct": null,
+     "idDeb": null,
+     "idInt": null,
+     "idPag": "1036267",
+     "obs": null,
+     "pag": [
+      "96-111"
+     ],
+     "pagFinalDiarioSupl": null,
+     "pubLeg": "XVII",
+     "pubNr": "9",
+     "pubSL": "2",
+     "pubTipo": "DAR I série",
+     "pubTp": "D",
+     "pubdt": "2026-10-09",
+     "supl": null
+    }
+   ],
    "RecursoDeputados": null,
    "RecursoGP": null,
    "TextosAprovados": null,
@@ -292,7 +461,20 @@
      "DatafimApreciacaoPublica": null,
      "DatainicioApreciacaoPublica": null,
      "DistribuicaoSubcomissao": null,
-     "Documentos": null,
+     "Documentos": [
+      {
+       "DataDocumento": "2026-12-09",
+       "TipoDocumento": "Outro",
+       "TituloDocumento": "Ofício da discussão e votação na especialidade",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c304e50545338784d454e5555314e4a4c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738765a47597a4d6a6c6a597a51744e6d51354f5330304d6a45304c574535597a6b744e574a6d4f4455315957453059324d344c6e426b5a673d3d&fich=df329cc4-6d99-4214-a9c9-5bf855aa4cc8.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2026-12-09",
+       "TipoDocumento": "Texto final",
+       "TituloDocumento": "Texto final",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c304e50545338784d454e5555314e4a4c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a59573876597a686c4e6d497a596a41744e5451794d4330304f475a694c5745324e5449744e6a67785a4755344f4445344d5751324c6e426b5a673d3d&fich=c8e6b3b0-5420-48fb-a652-681de88181d6.pdf&Inline=true"
+      }
+     ],
      "GpAgendamentoPlenario": null,
      "IdComissao": "8456",
      "Legislatura": null,
@@ -329,6 +511,42 @@
    "RecursoGP": null,
    "TextosAprovados": null,
    "Votacao": null
+  },
+  {
+   "ActId": null,
+   "ActividadesConjuntas": null,
+   "AnexosFase": null,
+   "CodigoFase": "320",
+   "Comissao": null,
+   "DataFase": "2026-12-10",
+   "EvtId": "18",
+   "Fase": "Votação final global",
+   "IniciativasConjuntas": null,
+   "Intervencoesdebates": null,
+   "Links": null,
+   "ObsFase": "Texto final, apresentado pela Comissão de Trabalho, Segurança Social e Inclusão.",
+   "OevId": "1755191",
+   "OevTextId": null,
+   "PcpublicasConjuntas": null,
+   "PeticoesConjuntas": null,
+   "PublicacaoFase": null,
+   "RecursoDeputados": null,
+   "RecursoGP": null,
+   "TextosAprovados": null,
+   "Votacao": [
+    {
+     "ausencias": null,
+     "data": "2026-12-10",
+     "descricao": null,
+     "detalhe": "A Favor: <I>PSD</I>, <I> CH</I>, <I> PS</I>, <I> IL</I>, <I> CDS-PP</I>, <I> JPP</I><BR>Contra:<I>L</I>, <I> PCP</I>, <I> BE</I>, <I> PAN</I>",
+     "id": "193471",
+     "publicacao": null,
+     "resultado": "Aprovado",
+     "reuniao": "27",
+     "tipoReuniao": "RP",
+     "unanime": null
+    }
+   ]
   }
  ],
  "IniId": "357077",

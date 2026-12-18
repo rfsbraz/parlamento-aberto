@@ -3,6 +3,10 @@
  "DataInicioleg": "2026-09-15",
  "IniAnexos": [
   {
+   "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a63354d446b324f5755314c544a6c595759744e4745314e43303459546b334c5456695a6a49784e54566a4e6d49354f53356b62324e34&fich=790969e5-2eaf-4a54-8a97-5bf2155c6b99.docx&Inline=true",
+   "anexoNome": "Texto"
+  },
+  {
    "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c3245784e5451324d444d344c5751774d4459744e4749345a4331684d5467344c5467325a4451334e5455794e325669596935775a47593d&fich=a1546038-d006-4b8d-a188-86d475527ebb.pdf&Inline=true",
    "anexoNome": "A.I.G"
   }
@@ -55,7 +59,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c3249354f474530597a42684c54426a5a5467744e474e6c5a6930344e7a637a4c574e694e54566d4f5459335a574d304e69356b62324e34&fich=b98a4c0a-0ce8-4cef-8773-cb55f967ec46.docx&Inline=true",
+     "anexoNome": "Nota de Admissibilidade"
+    }
+   ],
    "CodigoFase": "10",
    "Comissao": null,
    "DataFase": "2026-12-07",
@@ -104,9 +113,96 @@
    "Votacao": null
   },
   {
+   "ActId": "82866",
+   "ActividadesConjuntas": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c3249354f474530597a42684c54426a5a5467744e474e6c5a6930344e7a637a4c574e694e54566d4f5459335a574d304e69356b62324e34&fich=b98a4c0a-0ce8-4cef-8773-cb55f967ec46.docx&Inline=true",
+     "anexoNome": "Nota de Admissibilidade"
+    }
+   ],
+   "CodigoFase": "190",
+   "Comissao": null,
+   "DataFase": "2026-12-09",
+   "EvtId": "10",
+   "Fase": "Discussão generalidade",
+   "IniciativasConjuntas": [
+    {
+     "autor": "CH",
+     "dataEntrada": null,
+     "descTipo": "Projeto de Lei",
+     "id": "377305",
+     "leg": "XVII",
+     "nr": "790",
+     "publicacao": null,
+     "sel": "2",
+     "tipo": "J",
+     "titulo": "Cria uma bonificação extraordinária e temporária de 25 cêntimos por litro, no preço final de venda ao público, sobre os combustíveis líquidos rodoviários"
+    },
+    {
+     "autor": "PCP",
+     "dataEntrada": null,
+     "descTipo": "Projeto de Lei",
+     "id": "377500",
+     "leg": "XVII",
+     "nr": "861",
+     "publicacao": null,
+     "sel": "2",
+     "tipo": "J",
+     "titulo": "Contribuição Extraordinária sobre os Lucros dos Grupos Económicos e Financeiros"
+    },
+    {
+     "autor": "PAN",
+     "dataEntrada": null,
+     "descTipo": "Projeto de Lei",
+     "id": "377503",
+     "leg": "XVII",
+     "nr": "863",
+     "publicacao": null,
+     "sel": "2",
+     "tipo": "J",
+     "titulo": "Cria a contribuição de solidariedade climática sobre os lucros excedentários do setor energético, de caráter permanente, e afeta a respectiva receita à transição energética justa e ao combate à pobreza energética"
+    },
+    {
+     "autor": "Governo",
+     "dataEntrada": null,
+     "descTipo": "Proposta de Lei",
+     "id": "377190",
+     "leg": "XVII",
+     "nr": "106",
+     "publicacao": null,
+     "sel": "1",
+     "tipo": "P",
+     "titulo": "Cria a contribuição de solidariedade temporária sobre o setor petrolífero"
+    }
+   ],
+   "Intervencoesdebates": [
+    {
+     "dataReuniaoPlenaria": "2026-12-09",
+     "oradores": null
+    }
+   ],
+   "Links": null,
+   "ObsFase": null,
+   "OevId": "1755073",
+   "OevTextId": null,
+   "PcpublicasConjuntas": null,
+   "PeticoesConjuntas": null,
+   "PublicacaoFase": null,
+   "RecursoDeputados": null,
+   "RecursoGP": null,
+   "TextosAprovados": null,
+   "Votacao": null
+  },
+  {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c3249354f474530597a42684c54426a5a5467744e474e6c5a6930344e7a637a4c574e694e54566d4f5459335a574d304e69356b62324e34&fich=b98a4c0a-0ce8-4cef-8773-cb55f967ec46.docx&Inline=true",
+     "anexoNome": "Nota de Admissibilidade"
+    }
+   ],
    "CodigoFase": "21",
    "Comissao": null,
    "DataFase": "2026-12-10",
@@ -125,11 +221,52 @@
    "RecursoGP": null,
    "TextosAprovados": null,
    "Votacao": null
+  },
+  {
+   "ActId": null,
+   "ActividadesConjuntas": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c3249354f474530597a42684c54426a5a5467744e474e6c5a6930344e7a637a4c574e694e54566d4f5459335a574d304e69356b62324e34&fich=b98a4c0a-0ce8-4cef-8773-cb55f967ec46.docx&Inline=true",
+     "anexoNome": "Nota de Admissibilidade"
+    }
+   ],
+   "CodigoFase": "250",
+   "Comissao": null,
+   "DataFase": "2026-12-10",
+   "EvtId": "13",
+   "Fase": "Votação na generalidade",
+   "IniciativasConjuntas": null,
+   "Intervencoesdebates": null,
+   "Links": null,
+   "ObsFase": null,
+   "OevId": "1755169",
+   "OevTextId": null,
+   "PcpublicasConjuntas": null,
+   "PeticoesConjuntas": null,
+   "PublicacaoFase": null,
+   "RecursoDeputados": null,
+   "RecursoGP": null,
+   "TextosAprovados": null,
+   "Votacao": [
+    {
+     "ausencias": null,
+     "data": "2026-12-10",
+     "descricao": null,
+     "detalhe": "A Favor: <I>L</I>, <I> PCP</I>, <I> BE</I>, <I> PAN</I>, <I> JPP</I><BR>Contra:<I>PSD</I>, <I> IL</I>, <I> CDS-PP</I><BR>Abstenção:<I>CH</I>, <I> PS</I>",
+     "id": "193453",
+     "publicacao": null,
+     "resultado": "Rejeitado",
+     "reuniao": "27",
+     "tipoReuniao": "RP",
+     "unanime": null
+    }
+   ]
   }
  ],
  "IniId": "377502",
  "IniLeg": "XVII",
- "IniLinkTexto": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a63354d446b324f5755314c544a6c595759744e4745314e43303459546b334c5456695a6a49784e54566a4e6d49354f53356b62324e34&fich=790969e5-2eaf-4a54-8a97-5bf2155c6b99.docx&Inline=true",
+ "IniLinkTexto": "",
  "IniNr": "862",
  "IniObs": null,
  "IniSel": "2",

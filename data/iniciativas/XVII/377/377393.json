@@ -3,6 +3,10 @@
  "DataInicioleg": "2026-09-15",
  "IniAnexos": [
   {
+   "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a5578596d4d314e6d466a4c5441784e5445744e47593359693035597a526b4c5446694e3259794d7a63345a57457a5a53356b62324e34&fich=51bc56ac-0151-4f7b-9c4d-1b7f2378ea3e.docx&Inline=true",
+   "anexoNome": "Texto da iniciativa"
+  },
+  {
    "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a497a597a4a6c597a6b784c54677a4e4755744e475a6a4d5331694f474a6a4c5449344e7a5a6d4f546333596a63304e5335775a47593d&fich=23c2ec91-834e-4fc1-b8bc-2876f977b745.pdf&Inline=true",
    "anexoNome": "A.I.G"
   },
@@ -119,7 +123,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a646b59325a6d4e7a457a4c5751794e7a55744e44426b4f5331694d4759314c544e6b4d4759324d324a6d4d5745344d79356b62324e34&fich=7dcff713-d275-40d9-b0f5-3d0f63bf1a83.docx&Inline=true",
+     "anexoNome": "Nota de Admissibilidade"
+    }
+   ],
    "CodigoFase": "10",
    "Comissao": null,
    "DataFase": "2026-11-17",
@@ -142,7 +151,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a646b59325a6d4e7a457a4c5751794e7a55744e44426b4f5331694d4759314c544e6b4d4759324d324a6d4d5745344d79356b62324e34&fich=7dcff713-d275-40d9-b0f5-3d0f63bf1a83.docx&Inline=true",
+     "anexoNome": "Nota de Admissibilidade"
+    }
+   ],
    "CodigoFase": "20",
    "Comissao": null,
    "DataFase": "2026-11-24",
@@ -165,7 +179,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a646b59325a6d4e7a457a4c5751794e7a55744e44426b4f5331694d4759314c544e6b4d4759324d324a6d4d5745344d79356b62324e34&fich=7dcff713-d275-40d9-b0f5-3d0f63bf1a83.docx&Inline=true",
+     "anexoNome": "Nota de Admissibilidade"
+    }
+   ],
    "CodigoFase": "180",
    "Comissao": [
     {
@@ -192,6 +211,30 @@
        "TipoDocumento": "Link",
        "TituloDocumento": "Contributos - Consulta Pública",
        "URL": "https://www.parlamento.pt/Cidadania/Paginas/08_ContributosIniciativasII.aspx?ID_Ini=1081"
+      },
+      {
+       "DataDocumento": "2026-12-10",
+       "TipoDocumento": "Outro",
+       "TituloDocumento": "Certidão Assembleia Municipal",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c304e50545338784d304e535256424d4c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764e7a67304d4745334d4745744f54566a4f533030597a41304c5745304f5449744f54566c5957566a4e32493359574d334c6e426b5a673d3d&fich=7840a70a-95c9-4c04-a492-95eaec7b7ac7.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2026-12-10",
+       "TipoDocumento": "Outro",
+       "TituloDocumento": "Certidão Câmara Municipal",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c304e50545338784d304e535256424d4c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738765a444d774f57597a4d474d744d4468694f5330304f5449784c546c6b5a6a51744e6d59304e4749345a5459344f4459334c6e426b5a673d3d&fich=d309f30c-08b9-4921-9df4-6f44b8e68867.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2026-12-10",
+       "TipoDocumento": "Outro",
+       "TituloDocumento": "Deliberação Assembleia de Freguesia",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c304e50545338784d304e535256424d4c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738765a5749774d3255794d6a55745a6d59794e4330304e6a63314c546b345a5749745a6d4e6b4d7a566a4e4751305a6a45334c6e426b5a673d3d&fich=eb03e225-ff24-4675-98eb-fcd35c4d4f17.pdf&Inline=true"
+      },
+      {
+       "DataDocumento": "2026-12-10",
+       "TipoDocumento": "Outro",
+       "TituloDocumento": "Deliberação Junta de Freguesia",
+       "URL": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c304e50545338784d304e535256424d4c305276593356745a57353062334e4a626d6c6a6157463061585a685132397461584e7a595738764d4459305a6a6469597a59744d6a6732597930304e6a4d334c54686d4e6a55745a6d4532596a5a694d325a6d5a4445774c6e426b5a673d3d&fich=064f7bc6-286c-4637-8f65-fa6b6b3ffd10.pdf&Inline=true"
       }
      ],
      "GpAgendamentoPlenario": null,
@@ -202,7 +245,20 @@
      "Numero": "8459",
      "Observacao": null,
      "PareceresRecebidos": null,
-     "PedidosParecer": null,
+     "PedidosParecer": [
+      {
+       "link": "",
+       "nome": "Associação Nacional de Freguesias (ANAFRE) em 2026-12-10"
+      },
+      {
+       "link": "",
+       "nome": "Associação Nacional de Assembleias Municipais (ANAM) em 2026-12-10"
+      },
+      {
+       "link": "",
+       "nome": "Associação Nacional de Municípios Portugueses (ANMP) em 2026-12-10"
+      }
+     ],
      "Prorrogado": null,
      "Publicacao": null,
      "PublicacaoRelatorio": null,
@@ -243,7 +299,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a646b59325a6d4e7a457a4c5751794e7a55744e44426b4f5331694d4759314c544e6b4d4759324d324a6d4d5745344d79356b62324e34&fich=7dcff713-d275-40d9-b0f5-3d0f63bf1a83.docx&Inline=true",
+     "anexoNome": "Nota de Admissibilidade"
+    }
+   ],
    "CodigoFase": "21",
    "Comissao": null,
    "DataFase": "2026-11-24",
@@ -266,7 +327,7 @@
  ],
  "IniId": "377393",
  "IniLeg": "XVII",
- "IniLinkTexto": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a5578596d4d314e6d466a4c5441784e5445744e47593359693035597a526b4c5446694e3259794d7a63345a57457a5a53356b62324e34&fich=51bc56ac-0151-4f7b-9c4d-1b7f2378ea3e.docx&Inline=true",
+ "IniLinkTexto": "",
  "IniNr": "822",
  "IniObs": null,
  "IniSel": "2",

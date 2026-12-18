@@ -1,7 +1,12 @@
 {
  "DataFimleg": null,
  "DataInicioleg": "2026-09-15",
- "IniAnexos": null,
+ "IniAnexos": [
+  {
+   "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c325a6a596d51325a5463344c5446684d7a41744e444e6d597931684f4467774c574935597a63794d574e6859574d335953356b62324e34&fich=fcbd6e78-1a30-43fc-a880-b9c721caac7a.docx&Inline=true",
+   "anexoNome": "Texto da iniciativa"
+  }
+ ],
  "IniAutorDeputados": [
   {
    "GP": "PSD",
@@ -90,7 +95,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a63774d5459345a5441304c5459785a4759744e47517a4d7930344e3251304c5451784e7a4d7a593249794d4449795a4335775a47593d&fich=70168e04-61df-4d33-87d4-41733cb2022d.pdf&Inline=true",
+     "anexoNome": "Ofício de redistribuição"
+    }
+   ],
    "CodigoFase": "10",
    "Comissao": null,
    "DataFase": "2026-11-27",
@@ -113,7 +123,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a63774d5459345a5441304c5459785a4759744e47517a4d7930344e3251304c5451784e7a4d7a593249794d4449795a4335775a47593d&fich=70168e04-61df-4d33-87d4-41733cb2022d.pdf&Inline=true",
+     "anexoNome": "Ofício de redistribuição"
+    }
+   ],
    "CodigoFase": "20",
    "Comissao": null,
    "DataFase": "2026-12-03",
@@ -136,7 +151,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a63774d5459345a5441304c5459785a4759744e47517a4d7930344e3251304c5451784e7a4d7a593249794d4449795a4335775a47593d&fich=70168e04-61df-4d33-87d4-41733cb2022d.pdf&Inline=true",
+     "anexoNome": "Ofício de redistribuição"
+    }
+   ],
    "CodigoFase": "181",
    "Comissao": [
     {
@@ -144,7 +164,7 @@
      "AguardaAgendamentoPlenario": null,
      "Audicoes": null,
      "Audiencias": null,
-     "Competente": "S",
+     "Competente": "N",
      "DataAgendamentoDiscussao": null,
      "DataAgendamentoPlenario": "0001-01-01T00:00:00",
      "DataDistribuicao": "2026-12-03",
@@ -198,7 +218,12 @@
   {
    "ActId": null,
    "ActividadesConjuntas": null,
-   "AnexosFase": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a63774d5459345a5441304c5459785a4759744e47517a4d7930344e3251304c5451784e7a4d7a593249794d4449795a4335775a47593d&fich=70168e04-61df-4d33-87d4-41733cb2022d.pdf&Inline=true",
+     "anexoNome": "Ofício de redistribuição"
+    }
+   ],
    "CodigoFase": "21",
    "Comissao": null,
    "DataFase": "2026-12-04",
@@ -217,11 +242,78 @@
    "RecursoGP": null,
    "TextosAprovados": null,
    "Votacao": null
+  },
+  {
+   "ActId": null,
+   "ActividadesConjuntas": null,
+   "AnexosFase": [
+    {
+     "anexoFich": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c7a63774d5459345a5441304c5459785a4759744e47517a4d7930344e3251304c5451784e7a4d7a593249794d4449795a4335775a47593d&fich=70168e04-61df-4d33-87d4-41733cb2022d.pdf&Inline=true",
+     "anexoNome": "Ofício de redistribuição"
+    }
+   ],
+   "CodigoFase": "181",
+   "Comissao": [
+    {
+     "AccId": "120073",
+     "AguardaAgendamentoPlenario": null,
+     "Audicoes": null,
+     "Audiencias": null,
+     "Competente": "S",
+     "DataAgendamentoDiscussao": null,
+     "DataAgendamentoPlenario": "0001-01-01T00:00:00",
+     "DataDistribuicao": "2026-12-10",
+     "DataDistruibuicaoSubcomissao": null,
+     "DataEntrada": null,
+     "DataMotivoNaoParecer": null,
+     "DataRelatorio": null,
+     "DataRemessa": null,
+     "DataReqAgendamentoPlenario": null,
+     "DatafimApreciacaoPublica": null,
+     "DatainicioApreciacaoPublica": null,
+     "DistribuicaoSubcomissao": null,
+     "Documentos": null,
+     "GpAgendamentoPlenario": null,
+     "IdComissao": "8447",
+     "Legislatura": null,
+     "MotivoNaoParecer": null,
+     "Nome": "Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias ",
+     "Numero": "8447",
+     "Observacao": null,
+     "PareceresRecebidos": null,
+     "PedidosParecer": null,
+     "Prorrogado": null,
+     "Publicacao": null,
+     "PublicacaoRelatorio": null,
+     "Relatores": null,
+     "RemessaRedaccaoFinal": null,
+     "Remessas": null,
+     "Sessao": null,
+     "Sigla": null,
+     "Votacao": null
+    }
+   ],
+   "DataFase": "2026-12-10",
+   "EvtId": "126",
+   "Fase": "Baixa comissão para discussão",
+   "IniciativasConjuntas": null,
+   "Intervencoesdebates": null,
+   "Links": null,
+   "ObsFase": null,
+   "OevId": "1755068",
+   "OevTextId": null,
+   "PcpublicasConjuntas": null,
+   "PeticoesConjuntas": null,
+   "PublicacaoFase": null,
+   "RecursoDeputados": null,
+   "RecursoGP": null,
+   "TextosAprovados": null,
+   "Votacao": null
   }
  ],
  "IniId": "377434",
  "IniLeg": "XVII",
- "IniLinkTexto": "http://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063484d364c793968636d356c6443397a6158526c63793959566b6c4a5447566e4c305276593356745a57353062334e4a626d6c6a6157463061585a684c325a6a596d51325a5463344c5446684d7a41744e444e6d597931684f4467774c574935597a63794d574e6859574d335953356b62324e34&fich=fcbd6e78-1a30-43fc-a880-b9c721caac7a.docx&Inline=true",
+ "IniLinkTexto": "",
  "IniNr": "1362",
  "IniObs": null,
  "IniSel": "2",

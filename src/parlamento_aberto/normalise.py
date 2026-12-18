@@ -137,6 +137,8 @@ def normalise(
     path: str | None = None,
 ) -> dict[str, bytes]:
     if layout == "records":
+        if id_key is None:
+            raise LayoutError("records layout needs an id key")
         files = records_layout(data, id_key, path)
     elif layout == "tables":
         files = tables_layout(data, ids, names or {}, bucket)
@@ -172,7 +174,7 @@ def drop_null_ids(data, layout: str, id_key: str | None, ids: dict, path: str | 
         found = [(recs, ids[name]) for name, recs in tables(data) if ids.get(name)]
     dropped = 0
     for recs, key in found:
-        if not isinstance(recs, list):
+        if not isinstance(recs, list) or key is None:
             continue
         keep = [r for r in recs if not (isinstance(r, dict) and get_path(r, key) is None)]
         dropped += len(recs) - len(keep)
@@ -207,7 +209,9 @@ def upsert(
     for fname in sorted(old.keys() | new.keys()):
         key = table_file_key(fname, ids, names)
         if key is None:
-            merged[fname] = new.get(fname, old.get(fname))
+            body = new.get(fname, old.get(fname))
+            assert body is not None
+            merged[fname] = body
             continue
         rows: dict[int, str] = {}
         from_ar: set[int] = set()

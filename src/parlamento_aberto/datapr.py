@@ -78,7 +78,9 @@ def plan(event: str, schedule: str | None, inputs: dict | None = None, *, now: d
     if schedule in (FULL_SUMMER, FULL_WINTER):
         # Two UTC crons cover summer and winter time. Only the one that lands on
         # 06:30 Lisbon today runs; checking the offset copes with late crons.
-        offset_hours = local.utcoffset() / dt.timedelta(hours=1)
+        delta = local.utcoffset()
+        assert delta is not None
+        offset_hours = delta / dt.timedelta(hours=1)
         wanted = 1 if schedule == FULL_SUMMER else 0
         if offset_hours != wanted:
             return {"mode": "skip", "reason": "the other full-sync cron covers this season"}

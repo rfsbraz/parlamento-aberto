@@ -85,18 +85,20 @@ def _mask(obj) -> tuple[object, int]:
     if isinstance(obj, str):
         return mask_text(obj)
     if isinstance(obj, list):
-        out, total = [], 0
+        items: list[object] = []
+        total = 0
         for v in obj:
             v, n = _mask(v)
-            out.append(v)
+            items.append(v)
             total += n
-        return out, total
+        return items, total
     if isinstance(obj, dict):
-        out, total = {}, 0
+        mapped: dict[object, object] = {}
+        total = 0
         for k, v in obj.items():
-            out[k], n = _mask(v)
+            mapped[k], n = _mask(v)
             total += n
-        return out, total
+        return mapped, total
     return obj, 0
 
 

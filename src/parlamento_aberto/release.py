@@ -206,9 +206,11 @@ def excluded_rows(con: duckdb.DuckDBPyConnection) -> dict:
         for mart in marts():
             cols = [c[0] for c in con.execute(f"describe {mart}").fetchall()]
             if "source" in cols:
-                (n,) = con.execute(
+                row = con.execute(
                     f"select count(*) from {mart} where source = ?", [source]
                 ).fetchone()
+                assert row is not None
+                (n,) = row
                 if n:
                     rows[mart] = n
         out[source] = {**terms, "rows": rows}
@@ -216,7 +218,9 @@ def excluded_rows(con: duckdb.DuckDBPyConnection) -> dict:
 
 
 def row_counts(con: duckdb.DuckDBPyConnection, mart: str) -> tuple[int, dict | None]:
-    (total,) = con.execute(f"select count(*) from {mart}").fetchone()
+    total_row = con.execute(f"select count(*) from {mart}").fetchone()
+    assert total_row is not None
+    (total,) = total_row
     cols = [c[0] for c in con.execute(f"describe {mart}").fetchall()]
     if "legislature" not in cols:
         return total, None
@@ -333,7 +337,7 @@ def write_csv_gz(con: duckdb.DuckDBPyConnection, mart: str, path: Path, header: 
 
 
 def export(con, out: Path, tag: str, sha: str, updated: str) -> dict:
-    entries = {}
+    entries: dict[str, dict[str, object]] = {}
     for mart in marts():
         view = published(con, mart)
         parquet = out / f"{mart}.parquet"
@@ -344,7 +348,7 @@ def export(con, out: Path, tag: str, sha: str, updated: str) -> dict:
         header = f"{attribution}. {licence}. {REPO} {tag}, data commit {sha}, mart {mart}."
         write_csv_gz(con, view, csv_gz, header)
         total, by = row_counts(con, view)
-        entries[mart] = {
+        entry: dict[str, object] = {
             "rows": total,
             "rows_by_legislature": by,
             "licence": licence,
@@ -358,9 +362,10 @@ def export(con, out: Path, tag: str, sha: str, updated: str) -> dict:
         source = election_source(mart)
         if source:
             # The file date only when the file carries one (see the scripts).
-            entries[mart]["source_files"] = [
+            entry["source_files"] = [
                 {k: v for k, v in f.items() if k != "downloaded"} for f in source[1]
             ]
+        entries[mart] = entry
     return entries
 
 

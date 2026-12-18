@@ -31,7 +31,7 @@ def detail_items(detail: str) -> list[dict]:
         parsed = parse_detalhe(detail)
     except VoteDetailError as e:
         return [{"detail": detail, "item_number": 0, "error": str(e)}]
-    rows = [
+    rows: list[dict[str, object]] = [
         {"kind": "group", "group_acronym": g.group, "position": g.position} for g in parsed.groups
     ]
     rows += [

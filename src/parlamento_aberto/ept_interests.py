@@ -387,7 +387,7 @@ def parse_declaration(rec: dict, ranges: Ranges, source_file: str) -> tuple[dict
     submitted = lisbon_day(rec.get("submitedDate"))
     legislature = legislature_on(start or submitted, ranges)
     items = _items(rec.get("tab4"), key, legislature, source_file)
-    decl = {k: None for k in DECLARATION_COLUMNS}
+    decl: dict[str, object] = {k: None for k in DECLARATION_COLUMNS}
     decl.update(
         declaration_key=key,
         format_version="EPT",
@@ -419,7 +419,7 @@ def parse_declaration(rec: dict, ranges: Ranges, source_file: str) -> tuple[dict
 def parse_fields(rec: dict, legislature: str | None, source_file: str) -> list[dict]:
     """One row per stored cell of tabs 2 and 3, in file order."""
     ept.assert_clean(rec)
-    rows = []
+    rows: list[dict] = []
     for tab in ("tab2", "tab3"):
         for f in rec.get(tab) or []:
             rows.append(

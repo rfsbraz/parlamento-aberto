@@ -30,6 +30,7 @@ A CI corre estas verificações em cada pull request. Corra-as localmente antes 
 ```sh
 uv run ruff check .
 uv run ruff format --check .
+uv run mypy src
 uv run pytest
 uv run python -m parlamento_aberto.dictionary --check
 uv run python scripts/check_file_size.py
@@ -46,6 +47,7 @@ uv run python -m parlamento_aberto.release source-drops --lock data/_meta/source
 ```
 
 - `ruff` verifica o estilo e a formatação (`uv run ruff format .` corrige a formatação).
+- `mypy` verifica os tipos em `src`.
 - `pytest` corre todos os testes, incluindo os testes de dados sobre as fixtures.
 - `dictionary --check` falha se `docs/dictionary` não corresponder a `src/parlamento_aberto/models/schema.yml`. O dicionário é gerado: não edite essas páginas à mão. Altere as descrições no `schema.yml` e gere de novo com `uv run python -m parlamento_aberto.dictionary`.
 - `data-hold` falha se uma fonte central perder mais de 5% dos registos numa legislatura face a `main`. Se a AR publicou um ficheiro parcial, reponha-o a partir do histórico do git e não mexa nos pins dos testes. Se a queda estiver correta, registe-a com `- drift: <dataset> <legislature>: motivo` em `docs/data-changelog.md`.

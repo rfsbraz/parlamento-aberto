@@ -551,7 +551,8 @@ class Client:
         raise AssertionError("unreachable")
 
     def paged(self, path: str, body: dict) -> list[dict]:
-        items, n = [], 1
+        items: list[dict] = []
+        n = 1
         while True:
             data = self.call(
                 path, {**body, "pageNumber": n, "sortBy": None, "pageSize": self.page_size}
@@ -654,15 +655,17 @@ def run(
             log(f"searched {n}/{len(pairs)}")
     wanted = set(pairs)
     seen = {r["id"] for r in index.values() if (r["entityId"], r["holderId"]) in wanted}
-    report = {
+    failed: list[dict[str, object]] = []
+    fetched = 0
+    report: dict[str, object] = {
         "titularidades": len(tits),
         "by_entity": by_entity,
         "pairs": len(pairs),
         "declarations": len(seen),
         "states": dict(sorted(Counter(index[i]["stateType"] for i in seen).items())),
         "to_fetch": len(todo),
-        "fetched": 0,
-        "failed": [],
+        "fetched": fetched,
+        "failed": failed,
     }
     log(f"{report['declarations']} declarations, {len(todo)} new or changed")
     if dry_run:
@@ -672,20 +675,21 @@ def run(
         try:
             rec = strip(client.declaration(row["id"]))
         except ApiError as err:
-            report["failed"].append({"id": row["id"], "error": str(err)})
+            failed.append({"id": row["id"], "error": str(err)})
             index[row["id"]] = old.get(row["id"], {**row, "stateType": None})
             continue
         if rec["id"] != row["id"]:
             raise ShapeError(f"asked for {row['id']}, got another id")
         rec["retrieved_at"] = today()
         write_json(decl_path(root, row["entityId"], row["id"]), rec)
-        report["fetched"] += 1
+        fetched += 1
+        report["fetched"] = fetched
         if n % 50 == 0:
             log(f"fetched {n}/{len(todo)}")
     if limit is None:
         write_ndjson(root / "titularidades.ndjson", sorted(tits, key=lambda r: r["id"]))
     write_ndjson(root / "declarations.ndjson", [index[i] for i in sorted(index)])
-    log(f"fetched {report['fetched']}, failed {len(report['failed'])}")
+    log(f"fetched {fetched}, failed {len(failed)}")
     return report
 
 

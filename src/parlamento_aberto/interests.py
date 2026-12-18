@@ -188,7 +188,7 @@ def _v12_items(rgi: dict) -> list[dict]:
     return items
 
 
-def _v12(version: str, body: dict) -> tuple[int, list[tuple[dict, list[dict]]]]:
+def _v12(version: str, body: dict) -> tuple[int | None, list[tuple[dict, list[dict]]]]:
     _check_keys(body, CAD_KEYS, version)
     cadastro_id = _id(body.get("cadId"))
     out = []
@@ -281,7 +281,7 @@ def _v3_items(ri: dict) -> list[dict]:
     return items
 
 
-def _v3(body: dict, legislature: str) -> tuple[int, list[tuple[dict, list[dict]]]]:
+def _v3(body: dict, legislature: str) -> tuple[int | None, list[tuple[dict, list[dict]]]]:
     _check_keys(body, V3_KEYS, "RegistoInteressesV3")
     exclusive = _yes_no(body.get("Exclusivity"))
     out = []
@@ -392,7 +392,7 @@ def _v5_items(body: dict) -> list[dict]:
     return items
 
 
-def _v5(body: dict) -> tuple[int, list[tuple[dict, list[dict]]]]:
+def _v5(body: dict) -> tuple[int | None, list[tuple[dict, list[dict]]]]:
     _check_keys(body, V5_KEYS, "RegistoInteressesV5")
     fact = body.get("FactoDeclaracao") or {}
     decl = {
@@ -439,6 +439,7 @@ def read_file(path: Path, legislature: str, source_file: str):
             cadastro_id, parsed = parse_record(record, legislature)
             people += cadastro_id is not None
             for n, (decl, decl_items) in enumerate(parsed, 1):
+                assert version is not None
                 key = f"{legislature}-{cadastro_id}-{n}"
                 declarations.append(
                     {

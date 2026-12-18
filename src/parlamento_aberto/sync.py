@@ -100,6 +100,7 @@ def copy_flags(src: Source, data, data_dir: Path) -> list[str]:
     A record outside it means the AR now publishes real data for this
     legislature, so the data PR is held for review.
     """
+    assert src.copy_of is not None and src.id_key is not None
     theirs = stored_ids(data_dir / src.dataset / src.copy_of)
     if not theirs:
         return [f"copy not checked: no stored {src.copy_of} copy"]
@@ -175,6 +176,7 @@ def sync_source(
             "stale_since": entry["stale_since"],
         }
 
+    assert resp is not None
     entry = {
         "sha256": sha,
         "bytes": len(resp.body),
@@ -191,6 +193,7 @@ def sync_source(
         lock[src.key] = {**entry, "stored": False}
         return {**report, "status": status, "records": verdict.records, "flags": verdict.flags}
 
+    assert files is not None
     root = data_dir / src.key
     old = read_tree(root)
     extra = {}

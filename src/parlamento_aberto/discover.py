@@ -140,7 +140,10 @@ def _fich(url: str) -> str | None:
 def scan(get=http_get, sleep=time.sleep, ignore_pages=()) -> dict:
     """Read the open data pages. Returns the dataset pages, every file link and the
     pages it could not read."""
-    out = {"top_ok": True, "pages": [], "links": [], "problems": []}
+    pages: list[str] = []
+    links: list[dict] = []
+    problems: list[dict] = []
+    out: dict[str, object] = {"top_ok": True, "pages": pages, "links": links, "problems": problems}
     top = _parse(_page(get, sleep, TOP))
     names = []
     for href in top.links:
@@ -150,15 +153,15 @@ def scan(get=http_get, sleep=time.sleep, ignore_pages=()) -> dict:
             names.append(match.group(1))
     if not names:
         out["top_ok"] = False
-        out["problems"].append(
+        problems.append(
             {"kind": "layout", "detail": f"{TOP} links no dataset page (Paginas/DA*.aspx)."}
         )
         return out
-    seen = set()
+    seen: set[str] = set()
     for name in names:
         if name in ignore_pages:
             continue
-        out["pages"].append(name)
+        pages.append(name)
         _crawl(get, sleep, name, f"{SITE}/Cidadania/Paginas/{name}.aspx", None, 0, seen, out)
     return out
 
@@ -233,11 +236,11 @@ def diff(sources_path: Path, scan_result: dict) -> dict:
         if ident not in found:
             detail = f"{s.key}: {ident[1]} is no longer listed under {ident[0]}."
             problems.append({"kind": "removed", "detail": detail})
-    added = []
+    added: list[dict] = []
     for link in scan_result["links"]:
         url, file = link["url"], link["file"]
-        ident = (_legislature(link["folder"]), file)
-        if ident in known or (link["page"], link["folder"], file) in ignored:
+        found_ident = (_legislature(link["folder"]), file)
+        if found_ident in known or (link["page"], link["folder"], file) in ignored:
             continue
         parsed = stem(file)
         if parsed is None:
@@ -366,7 +369,9 @@ def plan(event: str, schedule: str | None, *, now: dt.datetime) -> dict:
         raise ValueError(f"unknown schedule {schedule!r}")
     # Two UTC crons cover summer and winter time; only the one that lands on 08:00
     # Lisbon today runs. Checking the offset copes with late crons.
-    offset = now.astimezone(LISBON).utcoffset() / dt.timedelta(hours=1)
+    delta = now.astimezone(LISBON).utcoffset()
+    assert delta is not None
+    offset = delta / dt.timedelta(hours=1)
     if offset != (1 if schedule == SUMMER else 0):
         return {"run": False, "reason": "the other cron covers this season"}
     return {"run": True, "reason": "Monday 08:00 Lisbon"}

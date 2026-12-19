@@ -24,7 +24,10 @@ select
             'is_extended': d.prorrogado = 'S',
             'is_returned': d.devolvido = 'S',
             'is_withdrawn': d.retirado = 'S',
-            'answer_dates': list_transform(d.respostas, r -> cast(r.dataResposta as date))
+            'answer_dates': list_transform(d.respostas, r -> cast(r.dataResposta as date)),
+            'extension_date': cast(d.dataProrrogacao as date),
+            'extension_days': try_cast(d.prazoProrrogacao as integer),
+            'resent_date': cast(d.dataReenvio as date)
         }
     ) as recipients,
     len(RespostasSPerguntas) as question_level_answers,
@@ -46,7 +49,7 @@ from read_json(
         DataEnvio: 'VARCHAR',
         Ficheiro: 'VARCHAR',
         Autores: 'STRUCT(idCadastro VARCHAR, nome VARCHAR, GP VARCHAR)[]',
-        Destinatarios: 'STRUCT(nomeEntidade VARCHAR, dataEnvio VARCHAR, prorrogado VARCHAR, devolvido VARCHAR, retirado VARCHAR, respostas STRUCT(dataResposta VARCHAR)[])[]',
+        Destinatarios: 'STRUCT(nomeEntidade VARCHAR, dataEnvio VARCHAR, prorrogado VARCHAR, dataProrrogacao VARCHAR, prazoProrrogacao VARCHAR, dataReenvio VARCHAR, devolvido VARCHAR, retirado VARCHAR, respostas STRUCT(dataResposta VARCHAR)[])[]',
         RespostasSPerguntas: 'STRUCT(dataResposta VARCHAR)[]'
     }
 )

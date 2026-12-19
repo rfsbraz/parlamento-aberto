@@ -6,7 +6,7 @@ Texto em português de Portugal. Os nomes de marts e de colunas estão em inglê
 
 ## Estado atual
 
-- Schema dos dados publicados: schema 1.8.0 em main. Cada publicação indica a sua versão em `schema_version` no `manifest.json`. A versão major muda numa alteração incompatível (uma coluna removida ou renomeada, um tipo alterado).
+- Schema dos dados publicados: schema 1.9.0 em main. Cada publicação indica a sua versão em `schema_version` no `manifest.json`. A versão major muda numa alteração incompatível (uma coluna removida ou renomeada, um tipo alterado).
 - Cada publicação é uma GitHub Release com a tag `data-AAAA-MM-DD` (`-2`, `-3` para a segunda ou terceira do dia).
 - A publicação mais recente fica sempre em https://github.com/rfsbraz/parlamento-aberto/releases/latest/download/<mart>.parquet e https://github.com/rfsbraz/parlamento-aberto/releases/latest/download/<mart>.csv.gz. Troque `latest/download` por `download/<tag>` para fixar uma publicação.
 - Cada publicação tem ainda o `manifest.json` (tag, commit de dados, linhas por mart e por legislatura, licença e hashes dos ficheiros) e o `CHANGELOG.md`.
@@ -85,7 +85,7 @@ Para construir os ficheiros de uma publicação em local, com o uv: `uv run pyth
 - Exceção, EpT: os dados da Entidade para a Transparência (registo de interesses da XVI e da XVII) ficam fora da CC BY e citam a EpT como fonte. Isto vale para `data/ept_*`, para os marts derivados e para as linhas com source = ept.
 - Exceção, listas eleitorais: `ballot_list_seats` vem dos ficheiros da CNE e da SGMAI e `ballot_list_elected` das relações do Diário da República digitalizadas pela CNE. Estão reutilizados ao abrigo da Lei n.º 26/2016, e a CC BY 4.0 cobre só a compilação.
 - Os dados brutos em `data/` são reutilizados nos termos da AR, não sob CC BY. O código é MIT.
-- O repositório republica apenas o que a AR publica. O sync substitui por `[removido]` os NIF e números de beneficiário reconhecidos em texto livre, mas isto não cobre todos os identificadores possíveis e o histórico do git não é reescrito: os commits anteriores mantêm os dados tal como a AR os publicou.
+- O repositório republica o que a AR publica e, em `data/ept_registo_interesses`, o registo de interesses da XVI e da XVII da Entidade para a Transparência (EpT), com a EpT como fonte, ao abrigo da Lei n.º 52/2019, art. 15.º, n.º 1, e da Lei n.º 26/2016 (LADA), art. 21.º, n.º 1. Fica excluído apenas o NIF dos titulares. O sync substitui por `[removido]` os NIF e números de beneficiário reconhecidos em texto livre, mas isto não cobre todos os identificadores possíveis e o histórico do git não é reescrito: os commits anteriores mantêm os dados tal como a AR os publicou.
 - [LICENSE-DATA](https://github.com/rfsbraz/parlamento-aberto/blob/main/LICENSE-DATA): as regras de licença dos dados.
 
 ## Optional

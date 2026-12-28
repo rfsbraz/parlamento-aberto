@@ -193,6 +193,11 @@ def table_file_key(fname: str, ids: dict, names: dict) -> str | None:
     return None
 
 
+def _blank(value: object) -> bool:
+    """None, a missing value, "" and a whitespace-only string."""
+    return value is None or (isinstance(value, str) and not value.strip())
+
+
 def keep_text_link(old: bytes, new: bytes) -> bytes:
     """An initiative whose IniLinkTexto AR now publishes empty keeps the stored link (#188).
 
@@ -202,7 +207,7 @@ def keep_text_link(old: bytes, new: bytes) -> bytes:
     before, after = json.loads(old), json.loads(new)
     if not isinstance(before, dict) or not isinstance(after, dict):
         return new
-    if after.get("IniLinkTexto") or not before.get("IniLinkTexto"):
+    if not _blank(after.get("IniLinkTexto")) or _blank(before.get("IniLinkTexto")):
         return new
     after["IniLinkTexto"] = before["IniLinkTexto"]
     return dump_record(after)

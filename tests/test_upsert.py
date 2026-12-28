@@ -353,3 +353,20 @@ def test_empty_text_link_stays_empty_when_nothing_was_stored(srcs, tmp_path):
     run(src, tmp_path, {INI: ok([{"IniId": 377001, "IniTitulo": "a", "IniLinkTexto": ""}])})
     run(src, tmp_path, {INI: ok([{"IniId": 377002, "IniTitulo": "b", "IniLinkTexto": ""}])})
     assert stored_ini(tmp_path, 377001)["IniLinkTexto"] == ""
+
+
+@pytest.mark.parametrize(
+    "incoming",
+    [
+        pytest.param({"IniLinkTexto": None}, id="null"),
+        pytest.param({}, id="missing-key"),
+        pytest.param({"IniLinkTexto": "   "}, id="whitespace"),
+    ],
+)
+def test_blank_text_link_from_ar_keeps_the_stored_link(srcs, tmp_path, incoming):
+    src = sources.select(srcs, dataset="iniciativas")
+    run(src, tmp_path, {INI: ok([{"IniId": 377001, "IniTitulo": "a", "IniLinkTexto": LINK}])})
+    run(src, tmp_path, {INI: ok([{"IniId": 377001, "IniTitulo": "b", **incoming}])})
+    rec = stored_ini(tmp_path, 377001)
+    assert rec["IniLinkTexto"] == LINK
+    assert rec["IniTitulo"] == "b"

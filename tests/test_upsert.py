@@ -315,3 +315,58 @@ def test_data_pr_body_lists_records_missing_from_the_ar_file():
     assert "iniciativas/XVII: 0" not in body
     clean = datapr.render_body({}, [], {}, ["data"], mode="nightly", today=dt.date(2026, 10, 27))
     assert "## Kept, missing from AR's file\n\nNone.\n" in clean
+
+
+# IniLinkTexto emptied by AR (#188): data-2026-12-18 lost the document link of 5,968
+# initiatives because AR published them with IniLinkTexto "" and the merge took it.
+
+LINK = "https://example.invalid/texto-1"
+
+
+def stored_ini(tmp_path, rid):
+    return json.loads((tmp_path / f"iniciativas/XVII/{rid // 1000}/{rid}.json").read_text())
+
+
+def test_empty_text_link_from_ar_keeps_the_stored_link(srcs, tmp_path):
+    src = sources.select(srcs, dataset="iniciativas")
+    run(src, tmp_path, {INI: ok([{"IniId": 377001, "IniTitulo": "a", "IniLinkTexto": LINK}])})
+    run(
+        src,
+        tmp_path,
+        {INI: ok([{"IniId": 377001, "IniTitulo": "b", "IniLinkTexto": ""}])},
+    )
+    rec = stored_ini(tmp_path, 377001)
+    assert rec["IniLinkTexto"] == LINK
+    assert rec["IniTitulo"] == "b"
+
+
+def test_new_text_link_from_ar_replaces_the_stored_link(srcs, tmp_path):
+    src = sources.select(srcs, dataset="iniciativas")
+    run(src, tmp_path, {INI: ok([{"IniId": 377001, "IniTitulo": "a", "IniLinkTexto": LINK}])})
+    new = "https://example.invalid/texto-2"
+    run(src, tmp_path, {INI: ok([{"IniId": 377001, "IniTitulo": "a", "IniLinkTexto": new}])})
+    assert stored_ini(tmp_path, 377001)["IniLinkTexto"] == new
+
+
+def test_empty_text_link_stays_empty_when_nothing_was_stored(srcs, tmp_path):
+    src = sources.select(srcs, dataset="iniciativas")
+    run(src, tmp_path, {INI: ok([{"IniId": 377001, "IniTitulo": "a", "IniLinkTexto": ""}])})
+    run(src, tmp_path, {INI: ok([{"IniId": 377002, "IniTitulo": "b", "IniLinkTexto": ""}])})
+    assert stored_ini(tmp_path, 377001)["IniLinkTexto"] == ""
+
+
+@pytest.mark.parametrize(
+    "incoming",
+    [
+        pytest.param({"IniLinkTexto": None}, id="null"),
+        pytest.param({}, id="missing-key"),
+        pytest.param({"IniLinkTexto": "   "}, id="whitespace"),
+    ],
+)
+def test_blank_text_link_from_ar_keeps_the_stored_link(srcs, tmp_path, incoming):
+    src = sources.select(srcs, dataset="iniciativas")
+    run(src, tmp_path, {INI: ok([{"IniId": 377001, "IniTitulo": "a", "IniLinkTexto": LINK}])})
+    run(src, tmp_path, {INI: ok([{"IniId": 377001, "IniTitulo": "b", **incoming}])})
+    rec = stored_ini(tmp_path, 377001)
+    assert rec["IniLinkTexto"] == LINK
+    assert rec["IniTitulo"] == "b"

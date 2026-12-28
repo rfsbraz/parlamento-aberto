@@ -193,17 +193,41 @@ def table_file_key(fname: str, ids: dict, names: dict) -> str | None:
     return None
 
 
+def _blank(value: object) -> bool:
+    """None, a missing value, "" and a whitespace-only string."""
+    return value is None or (isinstance(value, str) and not value.strip())
+
+
+def keep_text_link(old: bytes, new: bytes) -> bytes:
+    """An initiative whose IniLinkTexto AR now publishes empty keeps the stored link (#188).
+
+    AR emptied IniLinkTexto on thousands of initiatives in December 2026 and later
+    filled many of them again. A new non-empty link from AR still replaces the stored one.
+    """
+    before, after = json.loads(old), json.loads(new)
+    if not isinstance(before, dict) or not isinstance(after, dict):
+        return new
+    if not _blank(after.get("IniLinkTexto")) or _blank(before.get("IniLinkTexto")):
+        return new
+    after["IniLinkTexto"] = before["IniLinkTexto"]
+    return dump_record(after)
+
+
 def upsert(
     old: dict[str, bytes], new: dict[str, bytes], layout: str, ids: dict, names: dict
 ) -> tuple[dict[str, bytes], int]:
     """Merge a normalised AR file into the stored files by record id.
 
-    AR's records replace stored ones with the same id and add new ones. Stored
+    AR's records replace stored ones with the same id and add new ones, except that
+    an empty IniLinkTexto keeps the stored link (keep_text_link). Stored
     records AR left out stay. Files of tables without an id are replaced.
     Returns the merged files and how many stored records AR left out.
     """
     if layout == "records":
-        return {**old, **new}, len(old.keys() - new.keys())
+        records = {**old, **new}
+        for path in old.keys() & new.keys():
+            records[path] = keep_text_link(old[path], new[path])
+        return records, len(old.keys() - new.keys())
     merged: dict[str, bytes] = {}
     kept = 0
     for fname in sorted(old.keys() | new.keys()):
